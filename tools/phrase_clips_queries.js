@@ -40,6 +40,14 @@ const add = q => { q = String(q || '').replace(/["“”]/g, '').replace(/\s+/g,
   vm.runInContext(R('docs/assets/clip-player.js'), c); vm.runInContext(R('docs/tools/vocab-index-data.js'), c);
   for (const r of c.window.VOCAB_INDEX.rows) add(c.window.ClipPlayer.clean(r[0]));
 }
+// 3c. Phrasal verbs & Collocations in Use + 4500 collocations (docs/tools/phrasal-verbs-collocations-in-use.html): nút 🎬 → ClipPlayer.clean()
+{
+  const c = { window: {}, document: { currentScript: null, addEventListener() {} } }; vm.createContext(c);
+  vm.runInContext(R('docs/assets/clip-player.js'), c); vm.runInContext(R('docs/tools/pv-ciu-data.js'), c); vm.runInContext(R('docs/tools/colloc/index.js'), c);
+  const cl = c.window.ClipPlayer.clean;
+  for (const d of c.window.PVCIU) { add(cl(d.pv)); for (const x of d.c) add(cl(x[0])); }
+  for (const r of c.window.COLLOC.c45) add(cl(r[0]));
+}
 // 4. dạng khác / cụm ngắn trong câu / phần lõi của cụm (trình phát bù khi chưa đủ clip nguyên văn) — dùng chính parts() của clip-player.js
 {
   const ctx = { window: {}, document: { currentScript: null, addEventListener() {} } }; vm.createContext(ctx);

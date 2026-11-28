@@ -37,6 +37,8 @@
     .h .vi { font-size:15px; }
     .say { border:0; background:none; cursor:pointer; font-size:15px; padding:2px 4px; border-radius:6px; color:inherit; }
     .say:hover { background:var(--accentbg); }
+    .clipb { text-decoration:none; font-size:14px; padding:2px 4px; border-radius:6px; }
+    .clipb:hover { background:var(--accentbg); }
     .kind, .tag { font-size:11.5px; padding:0 7px; border-radius:999px; border:1px solid var(--line); color:var(--muted); white-space:nowrap; }
     .tag.t5 { border-color:#d97706; color:#b45309; }
     .tag.ets { border-color:#dc2626; color:#dc2626; }
@@ -125,6 +127,7 @@
   </div>
   <p class="foot">Nguồn: <i>Oxford Collocations Dictionary for students of English</i> (OCR, có thể còn lỗi chữ); <i>4500 English Collocations and Idioms</i> (OCR, nghĩa tiếng Việt theo sách; bản lọc TOEIC 990 đã sửa chính tả các cụm giữ lại); Michael McCarthy, Felicity O’Dell, <i>English Collocations in Use</i> Intermediate &amp; Advanced (INT/ADV = sách, số = Unit). Các trang cũ vẫn mở được: <a href="../#/Oxford%20Collocations%20Dictionary">Oxford</a> · <a href="../#/Collocations">dạng cụm</a> · <a href="../#/Collocations5000">5000 từ</a> · <a href="../#/CollocationsNot5000">ngoài 5000</a> · <a href="../#/4500-collocations-idioms">4500</a> · <a href="../#/4500-collocations-toeic-990">TOEIC 990</a> · <a href="../#/120-thanh-ngu-cum-tu-toeic">120 thành ngữ TOEIC</a>.</p>
 </main>
+<script src="../assets/clip-player.js?v=10"></script>
 <script src="pv-ciu-data.js"></script>
 <script src="colloc/index.js"></script>
 <script>
@@ -175,6 +178,8 @@
     return s;
   };
   const say = t => `<button class="say" data-t="${esc(String(t).replace(/[()]/g, '').replace(/\bsth\b/g, 'something').replace(/\bsb\b/g, 'somebody'))}" title="Nghe">🔊</button>`;
+  // 🎬 người bản xứ nói cụm này (assets/clip-player.js — kho clip từ phụ đề YouTube); Ctrl/⌘ + bấm: tìm trên YouTube
+  const clip = t => { const q = window.ClipPlayer ? ClipPlayer.clean(t) : t; return `<a class="clipb" data-clip="${esc(q)}" href="${esc('https://www.youtube.com/results?search_query=' + encodeURIComponent('"' + q + '"'))}" target="_blank" rel="noopener" title="Xem người bản xứ nói “${esc(q)}”">🎬</a>`; };
 
   // ---- dạng cụm: ghép từ mục với collocate theo nhãn nhóm (absorb + quickly → "absorb quickly")
   // nhãn nhóm có khớp từ mục không (OCR đôi khi gắn nhóm của từ bên cạnh: "ADJ." trong mục tính từ, "VERB + ANGER" trong mục angry)
@@ -225,15 +230,15 @@
     return `<section class="card ox"><div class="h">${say(o.w)}<span class="w">${hiQ(o.w, qs)}</span><span class="kind">${esc(o.pos)}</span>${badges}</div>${body}${note}</section>`;
   }
   function c45Item(r, qs, showTopic) {
-    return `<li>${say(r.p)}<span class="p">${hiQ(r.p, qs)}</span><span class="m">${hiQ(r.vi, qs)}</span>`
+    return `<li>${say(r.p)}${clip(r.p)}<span class="p">${hiQ(r.p, qs)}</span><span class="m">${hiQ(r.vi, qs)}</span>`
       + `<span class="kind">${r.k === 'i' ? 'idiom' : 'collocation'}</span>${r.lv ? `<span class="tag ${LV[r.lv][1]}">${LV[r.lv][0]}</span>` : ''}`
       + (showTopic ? `<span class="src">${esc(C.topics[r.t])}</span>` : '')
       + (r.ets ? `<span class="e">${hiQ(r.ets.replace(/\*/g, ''), qs)}</span>` : '') + '</li>';
   }
   const BK = { int:'INT', adv:'ADV' };
   function pvCard(d, qs) {
-    return `<section class="card ${d.t}"><div class="h">${say(d.pv)}<span class="w">${hiQ(d.pv, qs)}</span><span class="kind">${d.t === 'pv' ? 'phrasal verb' : 'động từ + giới từ'}</span><span class="vi">${hiQ(d.vi, qs)}</span></div>
-      <ul class="cols">${d.c.map(c => `<li>${say(c[0])}<b>${hiQ(c[0], qs)}</b><span class="src"><i>${BK[c[1]]}</i> Unit ${c[2].join(', ')}${c[3] ? ' · ' + esc(c[3]) : ''}</span></li>`).join('')}</ul>
+    return `<section class="card ${d.t}"><div class="h">${say(d.pv)}${clip(d.pv)}<span class="w">${hiQ(d.pv, qs)}</span><span class="kind">${d.t === 'pv' ? 'phrasal verb' : 'động từ + giới từ'}</span><span class="vi">${hiQ(d.vi, qs)}</span></div>
+      <ul class="cols">${d.c.map(c => `<li>${say(c[0])}${clip(c[0])}<b>${hiQ(c[0], qs)}</b><span class="src"><i>${BK[c[1]]}</i> Unit ${c[2].join(', ')}${c[3] ? ' · ' + esc(c[3]) : ''}</span></li>`).join('')}</ul>
       ${d.ex.length ? `<div class="ex">${d.ex.map(e => `<div>${hiQ(e, qs)}</div>`).join('')}</div>` : ''}</section>`;
   }
 
@@ -379,6 +384,7 @@
   // ---- sự kiện
   $('tabs').addEventListener('click', e => { const b = e.target.closest('[data-tab]'); if (!b) return; st.tab = b.dataset.tab; save(); render(); });
   $('out').addEventListener('click', e => {
+    if (e.target.closest('[data-clip]')) return;   // clip-player.js tự mở khung phát
     const s = e.target.closest('.say');
     if (s) { if (!window.speechSynthesis) return; const u = new SpeechSynthesisUtterance(s.dataset.t); u.lang = 'en-GB'; u.rate = 0.95; speechSynthesis.cancel(); speechSynthesis.speak(u); return; }
     const go = e.target.closest('[data-go]'); if (go) { st.tab = go.dataset.go; save(); render(); return; }
