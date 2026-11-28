@@ -1,0 +1,1764 @@
+# Từ vựng ẩm thực Việt Nam cho hướng dẫn viên (tools/word_topics_vi.py chèn sau chủ đề THỰC PHẨM & ẨM THỰC).
+# Dòng "## TÊN CHỦ ĐỀ" mở chủ đề mới; mỗi dòng: tiếng Anh<TAB>tiếng Việt
+## ẨM THỰC VIỆT: MÓN NƯỚC & BÚN PHỞ
+beef noodle soup	phở bò
+chicken noodle soup	phở gà
+rare beef pho	phở tái
+well-done beef pho	phở chín
+pho with rare and well-done beef	phở tái chín
+pho with beef brisket	phở nạm
+pho with beef tendon	phở gân
+pho with beef meatballs	phở bò viên
+stir-fried pho noodles	phở xào
+pho rolls	phở cuốn
+fried pho pillows	phở chiên phồng
+mixed pho (dry pho)	phở trộn
+Hue spicy beef noodle soup	bún bò Huế
+grilled pork with rice vermicelli	bún chả
+rice vermicelli with fried tofu and shrimp paste	bún đậu mắm tôm
+crab paste noodle soup	bún riêu cua
+snail noodle soup	bún ốc
+fish noodle soup	bún cá
+rice vermicelli with grilled pork and spring rolls	bún thịt nướng chả giò
+Southern-style beef noodle salad	bún bò Nam Bộ
+fermented fish noodle soup	bún mắm
+duck and bamboo shoot noodle soup	bún măng vịt
+Hanoi noodle soup with chicken, egg and pork	bún thang
+chicken vermicelli soup	bún gà / miến gà
+glass noodle soup with eel	miến lươn
+glass noodles	miến
+rice vermicelli	bún
+flat rice noodles	bánh phở
+thick tapioca noodle soup	bánh canh
+crab tapioca noodle soup	bánh canh cua
+Hoi An noodles	cao lầu
+Quang Nam turmeric noodles	mì Quảng
+Phnom Penh-style pork noodle soup	hủ tiếu Nam Vang
+egg noodle soup	mì trứng / mì nước
+wonton noodle soup	mì hoành thánh
+rice porridge	cháo
+chicken rice porridge	cháo gà
+duck porridge	cháo vịt
+fish porridge	cháo cá
+Hue baby clam rice	cơm hến
+clam noodles	bún hến
+hot pot	lẩu
+seafood hot pot	lẩu hải sản
+sour fish hot pot	lẩu cá chua
+goat hot pot	lẩu dê
+mushroom hot pot	lẩu nấm
+Thai-style hot pot	lẩu Thái
+sour soup	canh chua
+sour fish soup	canh chua cá
+crab and jute leaf soup	canh cua rau đay
+gourd soup with shrimp	canh bầu nấu tôm
+pumpkin soup	canh bí đỏ
+pork bone broth	nước dùng xương heo
+broth	nước dùng
+Vietnamese soup (light broth eaten with rice)	canh
+Nam Dinh-style beef pho	phở bò Nam Định
+sour pho from Lang Son	phở chua Lạng Sơn
+crab noodle soup with brown rice noodles (Hai Phong)	bánh đa cua Hải Phòng
+fish noodle soup (Hai Phong style)	bún cá Hải Phòng
+pork meatball noodle soup	bún mọc
+fish cake noodle soup	bún chả cá
+jellyfish noodle soup	bún sứa
+fish noodle soup from Chau Doc	bún cá Châu Đốc
+Khmer fish noodle soup (Soc Trang)	bún nước lèo Sóc Trăng
+red noodle soup from Buon Ma Thuot	bún đỏ Buôn Ma Thuột
+noodle soup with fermented anchovy sauce	bún mắm nêm
+crab paste and beef hot pot	lẩu riêu cua bắp bò
+fermented fish hot pot (Mekong)	lẩu mắm
+chicken hot pot with e leaves (Da Lat)	lẩu gà lá é
+goby fish hot pot	lẩu cá kèo
+fish hot pot with sesbania flowers	lẩu cá linh bông điên điển
+beef dipped in vinegar hot pot	bò nhúng giấm
+My Tho noodle soup	hủ tiếu Mỹ Tho
+dry noodles with broth on the side	hủ tiếu khô / mì khô
+stir-fried noodles	mì xào / hủ tiếu xào
+crispy fried noodles	mì xào giòn
+instant noodles	mì tôm / mì gói
+glass noodles with crab	miến xào cua
+tapioca noodle soup with fish cake	bánh canh chả cá
+pork rib porridge	cháo sườn
+offal porridge	cháo lòng
+oyster porridge	cháo hàu
+eel porridge	cháo lươn
+plain rice porridge	cháo trắng
+Vietnamese beef stew	bò kho
+Vietnamese chicken curry	cà ri gà
+offal stew (Saigon)	phá lấu
+Hmong horse meat stew	thắng cố
+noodles	mì; sợi (nói chung)
+egg noodles	mì (sợi vàng)
+rice noodles	bánh phở; hủ tiếu (sợi gạo nói chung)
+fresh noodles	sợi tươi
+dried noodles	sợi khô
+a bowl of pho	một bát phở / một tô phở
+small bowl / large bowl	bát nhỏ / bát to (tô nhỏ / tô lớn)
+special bowl (with everything)	tô đặc biệt
+extra noodles	thêm bánh / thêm bún
+extra meat	thêm thịt
+extra broth	thêm nước dùng
+blanched egg in pho	trứng chần (trứng trần)
+deep-fried breadsticks for dipping	quẩy chấm phở
+## ẨM THỰC VIỆT: CƠM, BÁNH & MÓN KHÁC
+broken rice with grilled pork chop	cơm tấm sườn
+broken rice	cơm tấm
+steamed rice	cơm trắng
+fried rice	cơm chiên / cơm rang
+chicken rice	cơm gà
+Hoi An chicken rice	cơm gà Hội An
+clay pot rice	cơm niêu
+sticky rice	xôi
+sticky rice with mung beans	xôi xéo
+sticky rice with peanuts	xôi lạc
+sticky rice with chicken	xôi gà
+Vietnamese baguette sandwich	bánh mì
+pork belly banh mi	bánh mì thịt
+grilled pork banh mi	bánh mì thịt nướng
+egg banh mi	bánh mì trứng
+banh mi with pate	bánh mì pa-tê
+fried spring rolls	nem rán / chả giò
+fresh spring rolls	gỏi cuốn
+summer rolls	gỏi cuốn
+steamed rice rolls	bánh cuốn
+Vietnamese sizzling pancake	bánh xèo
+mini savory pancakes	bánh khọt
+steamed rice cakes (water fern cakes)	bánh bèo
+square sticky rice cake	bánh chưng
+cylindrical sticky rice cake	bánh tét
+pyramid rice dumpling	bánh giò
+tapioca dumplings	bánh bột lọc
+flat steamed rice dumplings	bánh nậm
+grilled rice paper	bánh tráng nướng
+rice paper salad	bánh tráng trộn
+rice paper	bánh tráng / bánh đa nem
+rice crackers	bánh đa
+shrimp crackers	bánh phồng tôm
+fried dough sticks	quẩy
+steamed bun	bánh bao
+fried rice cake	bột chiên
+grilled fermented pork roll	nem nướng
+fermented pork roll	nem chua
+Vietnamese pork sausage	giò lụa / chả lụa
+turmeric fish with dill	chả cá Lã Vọng
+fish cakes	chả cá
+grilled shrimp paste on sugarcane	chạo tôm
+caramelized fish in clay pot	cá kho tộ
+caramelized pork and eggs	thịt kho trứng
+braised pork belly	thịt kho
+grilled pork skewers	thịt xiên nướng
+grilled chicken	gà nướng
+boiled chicken	gà luộc
+lemongrass chicken	gà xào sả ớt
+shaking beef	bò lúc lắc
+beef wrapped in betel leaves	bò lá lốt
+beef steak on a sizzling plate	bò bít tết
+stir-fried morning glory with garlic	rau muống xào tỏi
+boiled morning glory	rau muống luộc
+tofu with tomato sauce	đậu sốt cà chua
+fried tofu	đậu phụ rán
+green papaya salad	gỏi đu đủ
+lotus stem salad	gỏi ngó sen
+banana flower salad	nộm hoa chuối
+chicken salad	gỏi gà
+salad (Vietnamese style)	gỏi / nộm
+balut (fertilized duck egg)	trứng vịt lộn
+grilled squid	mực nướng
+steamed clams with lemongrass	nghêu hấp sả
+tamarind crab	cua rang me
+salt and pepper shrimp	tôm rang muối
+grilled snails	ốc nướng
+snails	ốc
+frog legs	ếch
+street food	đồ ăn đường phố
+home-cooked meal	cơm nhà
+family-style meal	bữa cơm gia đình
+vegetarian food	đồ chay
+vegetarian restaurant	quán chay
+Thanh Tri steamed rice rolls	bánh cuốn Thanh Trì
+ragworm omelet (Hanoi, autumn)	chả rươi
+fried rice with pickled mustard greens and beef	cơm rang dưa bò
+square crab spring rolls (Hai Phong)	nem cua bể
+crispy pancake with jumping shrimp (Quy Nhon)	bánh xèo tôm nhảy
+cylindrical sticky rice cake dyed purple	bánh tét lá cẩm
+caramelized pork dip with boiled vegetables	kho quẹt chấm rau luộc
+leaf salad (Kon Tum)	gỏi lá Kon Tum
+crispy rice crust	cơm cháy
+bamboo tube rice	cơm lam
+broken rice with pork chop, shredded pork skin and egg meatloaf	cơm tấm sườn bì chả
+steamed egg meatloaf	chả trứng
+shredded pork skin	bì (bì heo thái sợi)
+Yangzhou fried rice	cơm chiên Dương Châu
+rice with mixed dishes (pick-and-point rice)	cơm bình dân / cơm phần
+smashed clay pot rice	cơm niêu đập
+sticky rice with Chinese sausage and pork floss	xôi mặn
+sticky rice with corn	xôi ngô / xôi bắp
+black sticky rice	xôi nếp cẩm
+five-color sticky rice	xôi ngũ sắc
+fried sticky rice puffs	xôi chiên phồng
+sizzling pan banh mi	bánh mì chảo
+fish cake banh mi	bánh mì chả cá
+meatball banh mi	bánh mì xíu mại
+Hoi An banh mi	bánh mì Hội An
+Hai Phong baguette sticks with pate and chili sauce	bánh mì que
+woven rice vermicelli	bánh hỏi
+small savory crepes (Central)	bánh khoái
+mini rice pancakes cooked in clay molds	bánh căn
+steamed rice sheets	bánh ướt
+steamed rice sheets with chicken (Da Lat)	bánh ướt lòng gà
+smashed rice cracker with rice sheet	bánh đập
+rice paper rolls with pork belly (Da Nang)	bánh tráng cuốn thịt heo
+dew-soaked rice paper (Tay Ninh)	bánh tráng phơi sương
+jicama spring rolls	bò bía
+grilled lemongrass pork skewers	nem lụi
+fried pillow dumplings	bánh gối
+shrimp and sweet potato fritters	bánh tôm Hồ Tây
+mung bean and pork fritters	bánh cống
+small steamed rice cakes in saucers (Hue)	bánh bèo chén
+silky rice noodle sheets with shredded pork skin	bánh tằm bì
+plain rice cake (with minced pork or tofu)	bánh đúc
+Dalat pizza (grilled rice paper)	bánh tráng nướng Đà Lạt
+roasted veal (Cau Mong)	bê thui Cầu Mống
+smoked buffalo jerky	thịt trâu gác bếp
+dried beef	bò khô
+green papaya salad with dried beef	nộm bò khô
+raw fish salad	gỏi cá
+crispy elephant ear fish	cá tai tượng chiên xù
+grilled snakehead fish (cooked in straw)	cá lóc nướng trui
+seven courses of beef	bò bảy món
+roast pork (crispy skin)	thịt quay / heo quay
+roast duck	vịt quay
+barbecued pork (char siu)	xá xíu
+grilled pork with lemongrass	thịt nướng sả
+grilled chicken feet	chân gà nướng
+chicken feet with lime leaves	chân gà sả tắc / chân gà ngâm
+salted egg yolk	lòng đỏ trứng muối
+fried quail eggs	trứng cút chiên
+steamed egg	trứng hấp
+omelet	trứng chiên / trứng tráng
+fried egg	trứng ốp la
+stir-fried beef with vegetables	bò xào rau
+stir-fried water spinach with beef	rau muống xào thịt bò
+mixed stir-fried vegetables	rau xào thập cẩm
+stuffed tofu with tomato sauce	đậu nhồi thịt sốt cà chua
+stuffed bitter melon soup	canh khổ qua nhồi thịt
+stuffed snails steamed with ginger leaves	ốc nhồi hấp lá gừng
+crab cakes	chả cua
+grilled field rat (Mekong)	chuột đồng nướng
+dog meat	thịt chó
+raw blood pudding (duck or pork)	tiết canh
+fried silkworm pupae	nhộng chiên
+fried insects	côn trùng chiên
+Chinese sausage	lạp xưởng
+pork floss	ruốc / chà bông
+pork paste	giò sống
+spring roll wrapper	vỏ bánh đa nem / bánh tráng
+## ẨM THỰC VIỆT: THỊT, HẢI SẢN & NGUYÊN LIỆU
+pork	thịt lợn / thịt heo
+pork belly	thịt ba chỉ
+pork shoulder	thịt nạc vai
+pork ribs	sườn heo
+pork chop	sườn cốt lết
+minced pork	thịt băm
+pork skin	bì lợn
+pork liver	gan lợn
+pig's trotters	chân giò
+pork blood	tiết lợn
+lard	mỡ lợn
+cracklings	tóp mỡ
+beef	thịt bò
+beef brisket	nạm bò
+beef flank	nạm bò (phần bụng)
+beef tendon	gân bò
+tripe	lá sách / dạ dày bò
+oxtail	đuôi bò
+beef shank	bắp bò
+beef balls	bò viên
+chicken	thịt gà
+chicken breast	ức gà
+chicken thigh	đùi gà
+chicken wings	cánh gà
+chicken feet	chân gà
+free-range chicken	gà ta
+duck	vịt
+goose	ngỗng
+goat meat	thịt dê
+eel	lươn
+offal	nội tạng, lòng
+pork intestines	lòng lợn
+seafood	hải sản
+shrimp	tôm
+prawns	tôm (to)
+lobster	tôm hùm
+crab	cua
+mud crab	cua bùn / cua biển
+field crab	cua đồng
+squid	mực ống
+cuttlefish	mực nang
+octopus	bạch tuộc
+clams	nghêu / ngao
+mussels	vẹm
+oysters	hàu
+scallops	sò điệp
+blood cockles	sò huyết
+river snails	ốc nhồi / ốc bươu
+catfish	cá trê / cá basa
+snakehead fish	cá lóc / cá quả
+tilapia	cá rô phi
+mackerel	cá thu
+tuna	cá ngừ
+anchovies	cá cơm
+dried shrimp	tôm khô
+dried squid	mực khô
+fish balls	cá viên
+egg	trứng
+duck egg	trứng vịt
+quail eggs	trứng cút
+century egg	trứng bắc thảo
+salted egg	trứng muối
+tofu	đậu phụ
+fried tofu puffs	đậu phụ chiên phồng
+rice	gạo; cơm
+jasmine rice	gạo thơm (gạo lài)
+glutinous rice	gạo nếp
+rice flour	bột gạo
+tapioca starch	bột năng
+tapioca pearls	trân châu
+mung beans	đậu xanh
+black beans	đậu đen
+peanuts	lạc / đậu phộng
+sesame seeds	vừng / mè
+cashew nuts	hạt điều
+lotus seeds	hạt sen
+coconut milk	nước cốt dừa
+coconut water	nước dừa
+bamboo shoots	măng
+wood ear mushrooms	mộc nhĩ / nấm mèo
+shiitake mushrooms	nấm hương
+straw mushrooms	nấm rơm
+enoki mushrooms	nấm kim châm
+bean sprouts	giá đỗ
+buffalo meat	thịt trâu
+veal	thịt bê
+lamb	thịt cừu
+rabbit	thịt thỏ
+pigeon	chim bồ câu
+quail	chim cút
+pork neck	thịt cổ heo / thịt nọng
+pork tenderloin	thăn lợn / thịt thăn
+lean meat	thịt nạc
+fatty meat	thịt mỡ
+bone-in	có xương
+boneless	không xương
+cartilage	sụn
+spare ribs	sườn non
+chicken gizzard	mề gà
+beef tenderloin	thăn bò
+beef heart / beef liver	tim bò / gan bò
+duck blood	tiết vịt
+crab roe / crab paste	gạch cua
+shrimp roe	trứng tôm
+river prawn	tôm càng
+mantis shrimp	tôm tít / bề bề
+tiger prawn	tôm sú
+whiteleg shrimp	tôm thẻ
+sea snails	ốc biển
+sweet snails	ốc hương
+sea urchin	nhum / cầu gai
+jellyfish	sứa
+abalone	bào ngư
+geoduck / razor clams	ốc vòi voi / ốc móng tay
+grouper	cá mú
+red snapper	cá hồng
+pomfret	cá chim
+salmon	cá hồi
+carp	cá chép
+goby	cá bống / cá kèo
+pangasius (basa fish)	cá basa / cá tra
+anchovy fish sauce	nước mắm cá cơm
+dried fish	cá khô
+sun-dried squid (one-sun squid)	mực một nắng
+fish fillet	phi lê cá
+fish bones	xương cá
+fish head	đầu cá
+live seafood (in tanks)	hải sản tươi sống (trong bể)
+farmed	nuôi
+wild-caught	đánh bắt tự nhiên
+frozen	đông lạnh
+chicken egg	trứng gà
+egg yolk	lòng đỏ trứng
+egg white	lòng trắng trứng
+silken tofu	đậu phụ non / tàu hũ non
+fermented tofu	chao
+fermented soybean paste	tương (tương bần)
+brown rice	gạo lứt
+black glutinous rice	nếp cẩm
+toasted rice powder	thính
+wheat flour	bột mì
+cornstarch	bột bắp / bột ngô
+coconut flesh	cùi dừa
+coconut cream	kem dừa / nước cốt dừa đặc
+jicama	củ đậu / củ sắn
+water chestnut	củ năng / mã thầy
+jackfruit seeds	hạt mít
+butter	bơ (lạt)
+mayonnaise	sốt mayonnaise / bơ trứng
+cheese	phô mai
+pâté	pa-tê
+cold cuts	thịt nguội
+honey	mật ong
+## ẨM THỰC VIỆT: RAU, THẢO MỘC & GIA VỊ
+fresh herbs	rau thơm
+herb platter	đĩa rau sống
+lettuce	rau xà lách
+mint	bạc hà / húng lủi
+Vietnamese coriander (Vietnamese mint)	rau răm
+Thai basil	húng quế
+perilla leaves	tía tô
+fish mint	diếp cá
+sawtooth coriander	ngò gai / mùi tàu
+coriander	rau mùi / ngò
+cilantro	rau mùi / ngò rí
+dill	thì là
+lemongrass	sả
+betel leaves	lá lốt
+banana leaves	lá chuối
+pandan leaves	lá dứa
+makrut (kaffir) lime leaves	lá chanh
+spring onions	hành lá
+shallots	hành tím / hành khô
+fried shallots	hành phi
+garlic	tỏi
+pickled garlic	tỏi ngâm
+ginger	gừng
+galangal	riềng
+turmeric	nghệ
+chili	ớt
+bird's eye chili	ớt hiểm / ớt chỉ thiên
+chili sauce	tương ớt
+chili paste	ớt sa tế
+black pepper	tiêu đen
+Phu Quoc pepper	tiêu Phú Quốc
+star anise	hoa hồi
+cinnamon	quế
+cloves	đinh hương
+black cardamom	thảo quả
+coriander seeds	hạt mùi
+five-spice powder	ngũ vị hương
+annatto oil	dầu điều
+salt	muối
+sugar	đường
+rock sugar	đường phèn
+palm sugar	đường thốt nốt
+MSG (monosodium glutamate)	bột ngọt / mì chính
+fish sauce	nước mắm
+dipping fish sauce	nước mắm chấm (pha)
+fermented shrimp paste	mắm tôm
+fermented fish	mắm cá
+fermented anchovy sauce	mắm nêm
+soy sauce	xì dầu / nước tương
+hoisin sauce	tương đen
+oyster sauce	dầu hào
+tamarind	me
+lime	chanh
+vinegar	giấm
+rice vinegar	giấm gạo
+fermented cooked rice (souring agent)	mẻ
+pickles	đồ chua / dưa muối
+pickled mustard greens	dưa cải chua
+pickled carrots and daikon	đồ chua (cà rốt củ cải)
+salt, pepper and lime dip	muối tiêu chanh
+chili salt	muối ớt
+peanut sauce	tương đậu phộng
+sweet and sour sauce	nước sốt chua ngọt
+cooking oil	dầu ăn
+sesame oil	dầu mè / dầu vừng
+water spinach / morning glory	rau muống
+mustard greens	cải bẹ xanh
+bok choy	cải thìa
+Chinese cabbage	cải thảo
+cabbage	bắp cải
+kohlrabi	su hào
+chayote	su su
+bitter melon	mướp đắng / khổ qua
+luffa (sponge gourd)	mướp
+winter melon	bí đao
+pumpkin	bí đỏ
+bottle gourd	quả bầu
+sweet potato	khoai lang
+taro	khoai môn
+cassava	sắn / khoai mì
+purple yam	khoai mỡ
+lotus root	củ sen
+lotus stems	ngó sen
+banana blossom	hoa chuối
+water celery	rau cần
+jute leaves	rau đay
+Malabar spinach	mồng tơi
+sweet leaf	rau ngót
+okra	đậu bắp
+green beans	đậu cove
+eggplant	cà tím
+small round eggplant	cà pháo
+tomato	cà chua
+cucumber	dưa chuột / dưa leo
+carrot	cà rốt
+daikon radish	củ cải trắng
+corn	ngô / bắp
+young jackfruit	mít non
+green papaya	đu đủ xanh
+green banana	chuối xanh
+Vietnamese balm	kinh giới
+rice paddy herb	ngò om / rau om
+pennywort	rau má
+watercress	cải xoong
+sweet potato leaves	rau lang
+garlic chives	hẹ
+celery	cần tây
+lettuce and herbs for wrapping	rau sống để cuốn
+banana stem (shredded)	thân chuối bào
+water lily stems	bông súng
+sesbania flowers	bông điên điển
+pumpkin flowers	bông bí
+squash shoots	ngọn bí
+chayote shoots	ngọn su su
+neem leaves (sau dau)	lá sầu đâu
+ginger leaves	lá gừng
+sour leaves (la giang)	lá giang
+betel leaf (for chewing)	lá trầu
+areca nut	quả cau
+white pepper	tiêu trắng
+ground pepper	tiêu xay
+chili flakes	ớt bột
+fresh chili slices	ớt tươi thái lát
+pickled chili	ớt ngâm giấm
+chili oil	dầu ớt
+garlic chili sauce	tương ớt tỏi
+garlic vinegar	giấm tỏi
+fish sauce with garlic and chili	nước mắm tỏi ớt
+fish sauce with ginger	nước mắm gừng
+shrimp paste with lime and chili	mắm tôm vắt chanh, thêm ớt
+fermented shrimp sauce	mắm ruốc
+fermented fish from Chau Doc	mắm Châu Đốc
+seasoning powder (chicken/pork stock powder)	hạt nêm
+Maggi seasoning sauce	xì dầu Maggi
+scallion oil	mỡ hành
+caramel sauce (for braising)	nước màu (nước hàng)
+crushed roasted peanuts	lạc rang giã / đậu phộng rang
+crispy fried garlic	tỏi phi
+lime wedge	miếng chanh
+condiments	đồ chấm, gia vị trên bàn
+condiment tray	khay gia vị
+fish sauce from Phu Quoc	nước mắm Phú Quốc
+fish sauce from Phan Thiet	nước mắm Phan Thiết
+first-press fish sauce	nước mắm nhĩ / nước mắm cốt
+## ẨM THỰC VIỆT: TRÁI CÂY
+tropical fruit	trái cây nhiệt đới
+seasonal fruit	trái cây theo mùa
+fruit platter	đĩa hoa quả
+mango	xoài
+green mango	xoài xanh
+ripe mango	xoài chín
+dragon fruit	thanh long
+durian	sầu riêng
+jackfruit	mít
+rambutan	chôm chôm
+lychee	vải
+longan	nhãn
+mangosteen	măng cụt
+star apple (milk fruit)	vú sữa
+papaya	đu đủ
+pineapple	dứa / thơm
+banana	chuối
+coconut	dừa
+young coconut	dừa xiêm / dừa non
+pomelo	bưởi
+green-skin pomelo	bưởi da xanh
+orange	cam
+mandarin	quýt
+kumquat	quất / tắc
+guava	ổi
+passion fruit	chanh leo / chanh dây
+sugar apple / custard apple	na / mãng cầu ta
+soursop	mãng cầu xiêm
+sapodilla	hồng xiêm / sapôchê
+persimmon	quả hồng
+water apple	roi / mận (miền Nam)
+plum	mận
+starfruit	khế
+avocado	bơ
+watermelon	dưa hấu
+cantaloupe	dưa lưới
+sugarcane	mía
+lotus seed pod	đài sen
+gac fruit	gấc
+tamarind pod	quả me
+jujube	táo ta
+ambarella	cóc
+salted dried fruit	ô mai
+fruit in season	trái cây đang mùa
+in season	đang mùa
+out of season	trái mùa
+ripe	chín
+unripe	chưa chín, còn xanh
+overripe	chín nẫu
+seedless	không hạt
+peel	vỏ; gọt vỏ
+flesh (of fruit)	cùi, thịt quả
+pit / seed	hạt
+strawberry	dâu tây
+grapes	nho
+Ninh Thuan grapes	nho Ninh Thuận
+apple	táo tây
+pear	lê
+peach	đào
+apricot	mơ
+mulberry	dâu tằm
+red dragon fruit / white dragon fruit	thanh long ruột đỏ / ruột trắng
+Ri6 durian / Monthong durian	sầu riêng Ri6 / Monthong
+Hoa Loc mango	xoài cát Hòa Lộc
+Hung Yen longan	nhãn lồng Hưng Yên
+Thieu lychee (Luc Ngan)	vải thiều Lục Ngạn
+Nam Roi pomelo	bưởi Năm Roi
+wax coconut (Tra Vinh)	dừa sáp Trà Vinh
+coconut candy from Ben Tre	kẹo dừa Bến Tre
+langsat / longkong	bòn bon
+Burmese grape	dâu da đất / dâu Hạ Châu
+lemon	chanh vàng
+green-skin orange	cam sành
+Cao Phong orange	cam Cao Phong
+fruit orchard	vườn trái cây / miệt vườn
+fruit-picking	hái trái cây
+fruit with chili salt	trái cây chấm muối ớt
+shaken mango with chili salt	xoài lắc
+mixed fruit cocktail (fruit with yogurt and condensed milk)	hoa quả dầm / trái cây dầm
+dried fruit	trái cây sấy
+dried mango	xoài sấy
+dried jackfruit chips	mít sấy
+candied ginger	mứt gừng
+segment	múi
+core	lõi
+rind / skin	vỏ
+thorny	có gai
+juicy and sweet	mọng và ngọt
+by the kilo	theo cân / theo ký
+## ẨM THỰC VIỆT: CÁCH CHẾ BIẾN
+cook	nấu
+boil	luộc; đun sôi
+simmer	ninh, hầm lửa nhỏ
+stew	hầm; món hầm
+braise	om, kho
+caramelize	kho (với nước màu), thắng đường
+steam	hấp
+fry	chiên, rán
+deep-fry	chiên ngập dầu
+pan-fry	áp chảo
+stir-fry	xào
+sauté	xào nhanh, phi
+grill	nướng (vỉ)
+barbecue	nướng than; tiệc nướng
+roast	quay, nướng (lò)
+charcoal-grilled	nướng than hoa
+bake	nướng (lò bánh)
+smoke	hun khói
+blanch	chần
+poach	luộc nhẹ, chần
+toast	nướng giòn
+marinate	ướp
+season	nêm, nêm nếm
+seasoning	gia vị
+coat	tẩm, phủ
+batter	bột nhúng (để chiên)
+breaded	tẩm bột chiên xù
+stuff	nhồi
+wrap	cuốn, gói
+roll	cuộn
+dip	chấm
+dipping sauce	nước chấm
+pour	rưới, đổ
+sprinkle	rắc
+garnish	trang trí (món ăn)
+top with	rắc/phủ lên trên
+mix	trộn
+toss	trộn đều
+stir	khuấy, đảo
+whisk	đánh (trứng)
+knead	nhào (bột)
+chop	chặt, băm
+dice	thái hạt lựu
+slice	thái lát
+thinly sliced	thái mỏng
+shred	thái sợi, xé sợi
+mince	băm nhỏ
+grind	xay
+crush	đập dập
+pound	giã
+mash	nghiền
+peel	gọt vỏ, bóc vỏ
+debone	lọc xương
+gut (a fish)	mổ, làm (cá)
+soak	ngâm
+rinse	rửa sạch
+drain	để ráo
+squeeze	vắt
+ferment	lên men
+pickle	muối chua, ngâm chua
+cure	ướp muối
+dry	phơi khô, sấy
+sun-dried	phơi khô dưới nắng
+reduce (a sauce)	cô (nước sốt)
+thicken	làm sánh
+skim	hớt bọt
+reheat	hâm nóng
+serve	dọn ra, phục vụ
+serve hot	ăn nóng
+serve cold	ăn lạnh
+homemade	nhà làm
+handmade	làm thủ công
+freshly made	mới làm
+slow-cooked	nấu chậm, ninh lâu
+simmered for hours	ninh nhiều giờ
+cooked over charcoal	nấu/nướng trên than
+recipe	công thức nấu ăn
+ingredient	nguyên liệu
+cook rice	nấu cơm
+scald (in boiling water)	trụng
+dunk (in hot pot)	nhúng
+ladle out	múc
+flip	lật
+char	nướng cháy xém
+sear	áp chảo lửa lớn
+roast whole	quay nguyên con
+fry until golden	chiên vàng
+fry until crispy	chiên giòn
+grill on skewers	xiên que nướng
+fan the charcoal	quạt than
+wrap in banana leaves	gói lá chuối
+steam in banana leaves	hấp lá chuối
+cut with scissors	cắt bằng kéo
+tear (by hand)	xé
+pick herbs (off the stem)	nhặt rau
+shell (shrimp)	bóc vỏ (tôm)
+crack (a crab claw)	đập (càng cua)
+pick out (snail meat)	khêu (ốc)
+suck out	mút, hút (ốc)
+crumble	bóp vụn
+fold	gấp
+spread	phết
+melt	tan chảy; làm tan
+dissolve	hòa tan
+infuse	ngâm cho ra mùi
+brew (coffee)	pha (cà phê)
+steep (tea)	hãm (trà)
+filter	lọc
+blend	xay
+shake	lắc
+chill	làm lạnh, ướp lạnh
+freeze	đông đá
+thaw / defrost	rã đông
+taste as you go	vừa nấu vừa nếm
+bring to a boil	đun sôi
+turn down the heat	vặn nhỏ lửa
+over high heat	lửa lớn
+over low heat	lửa nhỏ
+until fragrant	đến khi thơm
+tenderize	dần (thịt) cho mềm
+skewer	xiên; que xiên
+leftovers	đồ ăn thừa
+## ẨM THỰC VIỆT: HƯƠNG VỊ & KẾT CẤU
+taste	vị; nếm
+flavor	hương vị
+aroma	mùi thơm
+fragrant	thơm
+aromatic	thơm nức
+sweet	ngọt
+sour	chua
+salty	mặn
+bitter	đắng
+spicy	cay
+hot (spicy)	cay
+mild	nhẹ, không cay lắm
+savory	mặn mà, đậm vị (không ngọt)
+umami	vị umami, vị ngọt thịt
+sweet and sour	chua ngọt
+tangy	chua nhẹ, chua thanh
+zesty	thơm chua (vỏ chanh)
+peppery	cay tiêu
+garlicky	nhiều tỏi
+herby	nhiều rau thơm
+smoky	mùi khói
+rich	đậm đà, béo
+light	thanh, nhẹ
+fresh	tươi; thanh mát
+refreshing	mát, sảng khoái
+greasy	ngấy mỡ
+oily	nhiều dầu
+fatty	béo
+creamy	béo ngậy, mịn
+bland	nhạt
+balanced	cân bằng (vị)
+well-seasoned	vừa miệng
+delicious	ngon
+tasty	ngon
+mouth-watering	thèm chảy nước miếng
+flavorful	đậm hương vị
+pungent	hăng, nồng
+strong-smelling	mùi nồng
+an acquired taste	vị phải quen mới thích
+crispy	giòn
+crunchy	giòn sần sật
+tender	mềm
+soft	mềm
+chewy	dai
+sticky	dẻo, dính
+fluffy	xốp, bông
+juicy	mọng nước
+moist	ẩm, mềm
+tough	dai, cứng (thịt)
+smooth	mịn
+silky	mượt
+gelatinous	dẻo quánh, nhiều chất keo (gân, bì)
+springy	dai giòn (chả, giò)
+melt in your mouth	tan trong miệng
+hot (temperature)	nóng
+warm	ấm
+cold	lạnh
+iced	có đá
+lukewarm	âm ấm
+raw	sống
+rare	tái
+medium	vừa chín
+well-done	chín kỹ
+undercooked	chưa chín
+overcooked	chín quá
+burnt	cháy
+the five flavors	ngũ vị (chua, cay, mặn, ngọt, đắng)
+yin and yang balance in food	cân bằng âm dương trong ăn uống
+cooling food	đồ ăn tính mát
+warming food	đồ ăn tính nóng
+nutty	bùi
+rich and creamy	béo ngậy
+astringent	chát
+fishy	tanh
+gamey	mùi hôi (đặc trưng của thịt dê, cừu...)
+earthy	mùi đất, mùi bùn
+sour and spicy	chua cay
+salty and sweet	mặn ngọt
+sweet and salty	vừa mặn vừa ngọt
+burning hot (very spicy)	cay xé lưỡi
+numbing	tê (lưỡi)
+heavy	nặng bụng
+filling	no lâu, chắc bụng
+light and refreshing	thanh mát
+hearty	no nê, đầy đặn
+piping hot	nóng hổi
+ice-cold	lạnh buốt
+chilled	ướp lạnh
+clear broth	nước dùng trong
+thick (sauce, soup)	đặc, sánh
+thin (watery)	loãng
+crumbly	bở
+flaky	xốp, bong từng lớp
+mushy	nhão
+soggy	ỉu, mềm nhũn
+stale	ôi, cũ, không còn giòn
+spoiled	thiu, hỏng
+slimy	nhớt
+rubbery	dai như cao su
+bouncy	dai giòn, đàn hồi
+puffy	phồng
+golden brown	vàng ruộm
+bite-sized	vừa ăn một miếng
+addictive	gây nghiện, ăn là ghiền
+simple but tasty	đơn giản mà ngon
+unique	độc đáo
+too salty	mặn quá
+too sweet	ngọt quá
+too spicy	cay quá
+too sour	chua quá
+too oily	nhiều dầu quá
+not salty enough	chưa đủ mặn
+just right	vừa miệng
+the sweetness comes from the bones	vị ngọt tự nhiên từ xương
+## ẨM THỰC VIỆT: ĐỒ UỐNG & TRÁNG MIỆNG
+Vietnamese iced coffee	cà phê đá
+iced milk coffee	cà phê sữa đá
+black coffee	cà phê đen
+egg coffee	cà phê trứng
+coconut coffee	cà phê cốt dừa
+salt coffee	cà phê muối
+yogurt coffee	sữa chua cà phê
+condensed milk	sữa đặc
+phin filter	phin cà phê
+robusta coffee	cà phê Robusta (vối)
+civet coffee (weasel coffee)	cà phê chồn
+green tea	trà xanh
+iced tea	trà đá
+lotus tea	trà sen
+jasmine tea	trà nhài
+artichoke tea	trà atisô
+lemon tea	trà chanh
+milk tea	trà sữa
+sugarcane juice	nước mía
+fresh coconut water	nước dừa tươi
+fruit smoothie	sinh tố
+avocado smoothie	sinh tố bơ
+fresh juice	nước ép
+salted pickled lime drink	chanh muối
+kumquat juice	nước tắc / quất
+soy milk	sữa đậu nành
+herbal cooling drink	nước sâm, nước mát
+rice wine	rượu gạo / rượu nếp
+snake wine	rượu rắn
+local beer	bia địa phương
+fresh draft beer (bia hoi)	bia hơi
+beer on ice	bia đá
+Cheers! ("one, two, three, drink!")	Một, hai, ba, dô!
+dessert	món tráng miệng
+sweet soup	chè
+three-color dessert	chè ba màu
+mung bean sweet soup	chè đậu xanh
+black bean sweet soup	chè đậu đen
+corn sweet soup	chè bắp
+banana coconut sweet soup	chè chuối
+floating rice cakes	bánh trôi / chè trôi nước
+grass jelly	thạch đen / sương sáo
+jelly	thạch
+flan (caramel custard)	bánh flan / kem caramen
+yogurt	sữa chua
+coconut ice cream	kem dừa
+sticky rice with mango	xôi xoài
+grilled banana with sticky rice	chuối nếp nướng
+fried bananas	chuối chiên
+cake / pastry	bánh ngọt
+mooncake	bánh trung thu
+green rice flakes	cốm
+steamed layer cake (pandan and mung bean)	bánh da lợn
+cassava cake	bánh khoai mì
+sesame candy	kẹo mè
+coconut candy	kẹo dừa
+peanut brittle	kẹo lạc / kẹo cu đơ
+candied fruit (Tet sweets)	mứt Tết
+roasted watermelon seeds	hạt dưa
+pennywort juice	nước rau má
+pennywort juice with mung beans	rau má đậu xanh
+corn milk	sữa bắp
+cooling sweet soup with longan and seaweed	sâm bổ lượng
+aloe vera drink	nước nha đam
+coconut jelly in the shell	thạch dừa nguyên trái
+soursop tea	trà mãng cầu
+black tea	hồng trà
+tea leaves	lá trà
+corn wine	rượu ngô
+rice wine drunk from a jar through bamboo straws	rượu cần
+apricot wine	rượu mơ
+plum wine	rượu mận
+home-brewed liquor	rượu tự nấu
+craft beer	bia thủ công
+beer garden / beer hall	quán bia
+draft beer corner	góc phố bia hơi
+drinking session with friends	cuộc nhậu
+non-alcoholic	không cồn
+silken tofu in ginger syrup	tào phớ / tàu hũ nước đường
+sweet soup with pomelo pith	chè bưởi
+mixed sweet soup	chè thập cẩm
+Thai-style fruit sweet soup	chè Thái
+taro sweet soup	chè khoai môn
+water chestnut rubies in coconut milk	chè sương sa hạt lựu / chè hạt lựu
+Hue sweet soups	chè Huế
+yogurt with black sticky rice	sữa chua nếp cẩm
+ice cream with sticky rice	kem xôi
+frozen banana ice cream	kem chuối
+Trang Tien ice cream	kem Tràng Tiền
+avocado ice cream	kem bơ
+honeycomb cake	bánh bò
+banana cake	bánh chuối
+hollow donut	bánh tiêu
+sesame balls	bánh cam / bánh rán
+durian pastry (Soc Trang)	bánh pía
+mung bean cake (Hai Duong)	bánh đậu xanh
+green rice cake	bánh cốm
+black leaf sticky rice cake	bánh gai
+small sticky rice cakes	bánh ít
+pull candy	kẹo kéo
+chewy sesame peanut candy (Hue)	mè xửng
+pandan waffle	bánh kẹp lá dứa
+## ẨM THỰC VIỆT: BÀN ĂN, NHÀ HÀNG & GỌI MÓN
+chopsticks	đũa
+spoon	thìa / muỗng
+soup spoon	thìa canh
+fork	nĩa
+knife	dao
+bowl	bát / chén
+plate	đĩa
+dipping bowl	chén nước chấm
+napkin	khăn giấy
+wet towel	khăn ướt
+toothpick	tăm
+tray	mâm, khay
+clay pot	niêu đất
+wok	chảo
+pot	nồi
+steamer	xửng hấp
+grill (charcoal stove)	bếp nướng than
+portable gas stove	bếp ga mini
+plastic stool	ghế nhựa
+low plastic table	bàn nhựa thấp
+street stall	quán vỉa hè
+food stall	sạp hàng ăn
+food cart	xe đẩy đồ ăn
+street vendor	người bán hàng rong
+eatery	quán ăn
+noodle shop	quán phở / quán bún
+rice shop (com binh dan)	quán cơm bình dân
+restaurant	nhà hàng
+seafood restaurant	nhà hàng hải sản
+food court	khu ẩm thực
+night market	chợ đêm
+wet market	chợ (đồ tươi sống)
+food tour	tour ẩm thực
+local specialty	đặc sản địa phương
+signature dish	món đặc trưng
+must-try dish	món nhất định phải thử
+the house special	món đặc biệt của quán
+menu	thực đơn
+set menu	thực đơn cố định
+à la carte	gọi món riêng
+portion	phần ăn
+small / medium / large	nhỏ / vừa / lớn
+side dish	món ăn kèm
+main course	món chính
+starter / appetizer	món khai vị
+snack	món ăn vặt
+order	gọi món
+waiter / waitress	người phục vụ
+chef	đầu bếp
+cook (person)	người nấu
+host	chủ nhà, chủ quán
+reservation	đặt bàn
+table for two	bàn cho hai người
+takeaway	mang đi
+to go	mang đi
+eat in / dine in	ăn tại chỗ
+refill	thêm (đồ uống)
+the bill / the check	hóa đơn
+split the bill	chia hóa đơn
+pay in cash	trả tiền mặt
+tip	tiền boa
+service charge	phí phục vụ
+price per kilo	giá mỗi cân / mỗi ký
+it's cheap	rẻ
+reasonably priced	giá phải chăng
+expensive	đắt
+bargain	mặc cả
+hygiene	vệ sinh
+clean	sạch sẽ
+busy (crowded) place	quán đông khách
+queue	xếp hàng
+locals eat here	người địa phương ăn ở đây
+ladle	muôi / vá
+tongs	kẹp gắp
+scissors	kéo
+serving chopsticks	đũa chung (đũa gắp)
+chopstick rest	gác đũa
+cup	cốc / ly
+glass	ly thủy tinh
+mug	cốc có quai
+teapot	ấm trà
+teacup	chén trà
+kettle	ấm đun nước
+cutting board	thớt
+cleaver	dao phay / dao chặt
+mortar and pestle	cối và chày
+sieve / strainer	cái rây / cái vợt
+rice cooker	nồi cơm điện
+frying pan	chảo rán
+charcoal stove	bếp than
+bamboo skewer	que tre
+bamboo tray	mẹt
+basket	rổ / thúng
+shoulder pole	đòn gánh
+conical hat	nón lá
+tissue box	hộp khăn giấy
+takeaway box	hộp mang về / hộp xốp
+plastic bag	túi ni lông
+trash can	thùng rác
+bucket for shells	xô đựng vỏ
+sink	bồn rửa
+hand sanitizer	nước rửa tay khô
+air conditioning	điều hòa / máy lạnh
+fan	quạt
+smoke (noun)	khói
+seat	chỗ ngồi
+inside / outside	trong nhà / ngoài trời
+upstairs / downstairs	trên lầu / dưới nhà
+private room	phòng riêng
+buffet	tiệc đứng / buffet
+all-you-can-eat	ăn thỏa thích (buffet)
+barbecue restaurant	quán nướng
+hot pot restaurant	quán lẩu
+snail restaurant	quán ốc
+drinking restaurant (beer and snacks)	quán nhậu
+bakery	tiệm bánh
+banh mi stall	xe bánh mì
+fine dining	nhà hàng cao cấp
+fixed price	giá cố định
+menu with prices	thực đơn có giá
+seasonal price (market price)	giá theo thời giá
+per person	mỗi người
+per plate / per portion	mỗi đĩa / mỗi phần
+order number	số thứ tự
+pay first	trả tiền trước
+pay at the counter	trả tiền ở quầy
+cashier	thu ngân
+owner	chủ quán
+staff	nhân viên
+call the waiter	gọi phục vụ
+"Excuse me!" (to call staff)	"Em ơi!" / "Anh ơi!" / "Chị ơi!"
+sold out	hết hàng, hết món
+open early / close early	mở cửa sớm / đóng cửa sớm
+opening hours	giờ mở cửa
+closed on Mondays	nghỉ thứ Hai
+wet towels are not free	khăn lạnh tính tiền
+peanuts on the table are charged	lạc trên bàn có tính tiền
+## ẨM THỰC VIỆT: CHẾ ĐỘ ĂN & DỊ ỨNG
+vegetarian	người ăn chay; chay
+vegan	thuần chay
+no meat	không thịt
+no pork	không thịt lợn
+halal	halal (hợp chuẩn Hồi giáo)
+gluten-free	không gluten
+dairy-free	không sữa
+allergy	dị ứng
+allergic to peanuts	dị ứng đậu phộng
+allergic to shellfish	dị ứng hải sản có vỏ
+allergic to seafood	dị ứng hải sản
+food poisoning	ngộ độc thực phẩm
+upset stomach	đau bụng, rối loạn tiêu hóa
+not spicy	không cay
+a little spicy	hơi cay
+very spicy	rất cay
+less sugar	ít đường
+no sugar	không đường
+less ice	ít đá
+no ice	không đá
+no MSG	không bột ngọt
+no coriander	không rau mùi
+no fish sauce	không nước mắm
+on the side	để riêng
+bottled water	nước đóng chai
+tap water	nước máy
+boiled water	nước đun sôi
+filtered water	nước lọc
+is it safe to eat?	ăn có an toàn không?
+wash the vegetables	rửa rau
+peel the fruit	gọt vỏ trái cây
+fresh ingredients	nguyên liệu tươi
+contains	có chứa
+pescatarian	ăn chay nhưng ăn hải sản
+lactose intolerant	không dung nạp lactose
+no egg	không trứng
+egg allergy	dị ứng trứng
+nut allergy	dị ứng các loại hạt
+tree nuts	các loại hạt (hạt điều, óc chó...)
+sesame allergy	dị ứng mè
+soy allergy	dị ứng đậu nành
+shrimp allergy	dị ứng tôm
+no beef	không thịt bò
+no alcohol	không cồn
+diabetic	bị tiểu đường
+low salt	ít muối
+less oil	ít dầu
+pregnant	đang mang thai
+kosher	kosher (hợp chuẩn Do Thái)
+cross-contamination	nhiễm chéo
+cooked in the same oil	chiên chung dầu
+cooked separately	nấu riêng
+The broth is made with meat.	Nước dùng nấu bằng thịt/xương.
+The broth is made with vegetables only.	Nước dùng chỉ nấu từ rau củ.
+vegetarian fish sauce	nước mắm chay
+mock meat	đồ chay giả thịt (giả mặn)
+Buddhist vegetarian food	đồ chay nhà Phật
+Many people eat vegetarian on the 1st and 15th of the lunar month.	Nhiều người ăn chay vào mùng một và ngày rằm âm lịch.
+Soy sauce contains wheat.	Xì dầu có lúa mì.
+Rice noodles are naturally gluten-free.	Bún, phở làm từ gạo nên tự nhiên không có gluten.
+Most Vietnamese desserts are dairy-free; they use coconut milk.	Đa số chè Việt không có sữa bò, dùng nước cốt dừa.
+Banh mi usually contains pork pate.	Bánh mì thường có pa-tê heo.
+Can you make it without peanuts?	Làm không có đậu phộng được không?
+Please don't add fish sauce.	Đừng cho nước mắm nhé.
+No shrimp paste, please.	Không mắm tôm nhé.
+I can't eat this.	Tôi không ăn được món này.
+She has a severe allergy.	Cô ấy bị dị ứng nặng.
+Even a small amount can make him sick.	Chỉ một chút thôi cũng có thể làm anh ấy phát bệnh.
+I've told the kitchen about your allergy.	Tôi đã báo bếp về chuyện dị ứng của bạn.
+## ẨM THỰC VIỆT: VÙNG MIỀN & VĂN HÓA
+Northern cuisine	ẩm thực miền Bắc
+Central cuisine	ẩm thực miền Trung
+Southern cuisine	ẩm thực miền Nam
+regional specialty	đặc sản vùng miền
+Hanoi's Old Quarter	phố cổ Hà Nội
+imperial cuisine of Hue	ẩm thực cung đình Huế
+royal court dishes	món ăn cung đình
+Mekong Delta	đồng bằng sông Cửu Long
+floating market	chợ nổi
+Hoi An ancient town	phố cổ Hội An
+Northern food is lighter and less sweet	đồ ăn miền Bắc thanh, ít ngọt
+Central food is spicier and saltier	đồ ăn miền Trung cay và mặn hơn
+Southern food is sweeter, with more herbs	đồ ăn miền Nam ngọt hơn, nhiều rau thơm
+Tet (Lunar New Year)	Tết Nguyên Đán
+Tet holiday food	món ăn ngày Tết
+five-fruit tray	mâm ngũ quả
+ancestor altar	bàn thờ tổ tiên
+offering	đồ cúng
+Mid-Autumn Festival	Tết Trung thu
+death anniversary feast	đám giỗ
+wedding banquet	tiệc cưới
+family meal	bữa cơm gia đình
+shared dishes	món ăn chung
+communal eating	ăn chung (mâm chung)
+rice is the staple food	cơm là lương thực chính
+rice culture	văn hóa lúa nước
+paddy field	cánh đồng lúa
+terraced rice fields	ruộng bậc thang
+street food culture	văn hóa ẩm thực đường phố
+sidewalk coffee culture	văn hóa cà phê vỉa hè
+breakfast	bữa sáng
+lunch	bữa trưa
+dinner	bữa tối
+late-night snack	ăn đêm
+drinking snacks	đồ nhắm
+eating out	ăn ngoài
+table manners	phép lịch sự khi ăn
+invite someone to eat	mời ăn ("mời cả nhà ăn cơm")
+the eldest eats first	người lớn tuổi ăn trước
+pick up food for others	gắp thức ăn cho người khác
+don't stick chopsticks upright in rice	đừng cắm đũa thẳng đứng vào bát cơm
+lift the bowl close to your mouth	nâng bát lên gần miệng
+slurping is okay	húp xì xụp cũng được
+share the bill / treat	chia tiền / khao
+it's my treat	để tôi khao
+hospitality	lòng hiếu khách
+French influence	ảnh hưởng Pháp
+Chinese influence	ảnh hưởng Trung Hoa
+colonial period	thời thuộc địa
+fusion	kết hợp, giao thoa
+authentic	chính gốc, đúng vị
+traditional	truyền thống
+local	địa phương
+family recipe	công thức gia truyền
+passed down for generations	truyền qua nhiều thế hệ
+UNESCO heritage	di sản UNESCO
+famous for	nổi tiếng về
+originated in	có nguồn gốc từ
+national dish	món ăn quốc dân
+comfort food	món ăn quen thuộc làm ấm lòng
+hangover food	món giải rượu
+healthy	tốt cho sức khỏe
+nutritious	bổ dưỡng
+low in fat	ít chất béo
+balanced meal	bữa ăn cân bằng
+fresh vegetables at every meal	bữa nào cũng có rau tươi
+Central Highlands	Tây Nguyên
+Northwest mountains	vùng núi Tây Bắc
+hill tribe / ethnic minority	dân tộc thiểu số
+Khmer influence	ảnh hưởng Khmer
+Cham influence	ảnh hưởng Chăm
+Nguyen dynasty	triều Nguyễn
+Hung Kings	các vua Hùng
+the legend of Lang Lieu	truyền thuyết Lang Liêu
+round cake symbolizes the sky	bánh giầy tròn tượng trưng cho trời
+Kitchen Gods' Day	ngày ông Công ông Táo
+lunar calendar	âm lịch
+full moon day	ngày rằm
+lucky food	món ăn mang lại may mắn
+lantern	đèn lồng
+betel and areca nut tradition	tục ăn trầu
+drinking culture	văn hóa nhậu
+make a toast	nâng ly, chúc rượu
+bottoms up! (100%)	trăm phần trăm!
+pour drinks for others	rót cho người khác
+use both hands	dùng hai tay
+elders	người lớn tuổi
+host family	gia đình chủ nhà
+take off your shoes	cởi giày
+leave a little food	để lại một chút thức ăn
+seasonal dish	món theo mùa
+best in winter	ngon nhất vào mùa đông
+rainy season	mùa mưa
+harvest season	mùa gặt
+Ba Le well (Hoi An)	giếng Bá Lễ
+protected geographical indication	chỉ dẫn địa lý được bảo hộ
+## ẨM THỰC VIỆT: MẪU CÂU HƯỚNG DẪN VIÊN
+Welcome to our food tour!	Chào mừng đến với tour ẩm thực!
+Today we're going to try some local specialties.	Hôm nay chúng ta sẽ thử vài đặc sản địa phương.
+Are you hungry?	Mọi người đói chưa?
+Do you have any food allergies?	Có ai bị dị ứng đồ ăn không?
+Is anyone vegetarian?	Có ai ăn chay không?
+Can you eat spicy food?	Bạn ăn cay được không?
+This is one of the most famous dishes in Vietnam.	Đây là một trong những món nổi tiếng nhất Việt Nam.
+This dish is a specialty of Hanoi.	Món này là đặc sản Hà Nội.
+This dish comes from the central region.	Món này đến từ miền Trung.
+It's usually eaten for breakfast.	Món này thường ăn vào bữa sáng.
+Locals eat this any time of the day.	Người địa phương ăn món này bất cứ lúc nào.
+It's made from rice flour.	Nó được làm từ bột gạo.
+It's made with pork, herbs and rice noodles.	Nó gồm thịt lợn, rau thơm và bún.
+The broth is simmered for hours with beef bones.	Nước dùng được ninh nhiều giờ với xương bò.
+The secret is in the broth.	Bí quyết nằm ở nước dùng.
+The meat is marinated in lemongrass and fish sauce.	Thịt được ướp sả và nước mắm.
+It's grilled over charcoal, so it has a smoky flavor.	Nó được nướng than nên có mùi khói thơm.
+It's a bit like a sandwich, but with a French baguette.	Nó hơi giống sandwich nhưng dùng bánh mì kiểu Pháp.
+It's similar to a crepe, but crispier.	Nó giống bánh crepe nhưng giòn hơn.
+You can think of it as Vietnamese tapas.	Bạn có thể coi nó như tapas kiểu Việt.
+Let me show you how to eat it.	Để tôi chỉ cách ăn nhé.
+First, add some herbs.	Đầu tiên, cho thêm ít rau thơm.
+Squeeze some lime on top.	Vắt ít chanh lên trên.
+Add chili if you like it spicy.	Thêm ớt nếu bạn thích cay.
+Dip it in the sauce.	Chấm nó vào nước chấm.
+Wrap it in a lettuce leaf.	Cuốn nó trong lá xà lách.
+Roll it up like this.	Cuộn lại như thế này.
+Mix everything together.	Trộn đều mọi thứ.
+Eat it while it's hot.	Ăn khi còn nóng nhé.
+Use your chopsticks and spoon together.	Dùng đũa và thìa cùng lúc.
+You can eat it with your hands.	Bạn có thể ăn bằng tay.
+Try the broth first.	Hãy nếm nước dùng trước.
+Be careful, it's very hot.	Cẩn thận, nó rất nóng.
+Be careful, this chili is very spicy.	Cẩn thận, ớt này rất cay.
+Don't worry, it's not spicy.	Đừng lo, món này không cay.
+The sauce is a little salty, so just dip lightly.	Nước chấm hơi mặn, chỉ chấm nhẹ thôi.
+It smells strong, but it tastes great.	Mùi hơi nồng nhưng vị rất ngon.
+Give it a try!	Thử đi!
+How do you like it?	Bạn thấy thế nào?
+Is it too spicy for you?	Có cay quá không?
+Would you like some more?	Bạn có muốn thêm không?
+Help yourself.	Cứ tự nhiên nhé.
+Enjoy your meal!	Chúc ngon miệng!
+This is my favorite dish.	Đây là món tôi thích nhất.
+I recommend the grilled pork.	Tôi gợi ý món thịt nướng.
+You should try this at least once.	Bạn nên thử món này ít nhất một lần.
+This place has been open for over 50 years.	Quán này đã mở hơn 50 năm.
+This restaurant is very popular with locals.	Quán này rất được người địa phương ưa chuộng.
+This stall only sells one dish.	Quán này chỉ bán một món.
+It's cheap, only about 40,000 dong.	Rẻ lắm, chỉ khoảng 40.000 đồng.
+That's about one and a half US dollars.	Khoảng một đô rưỡi.
+The price is per person.	Giá tính theo đầu người.
+We can share several dishes.	Chúng ta có thể ăn chung vài món.
+Let's order a few dishes to share.	Gọi vài món ăn chung nhé.
+I'll order for everyone.	Để tôi gọi món cho cả nhóm.
+Let me ask them to make it less spicy.	Để tôi bảo quán làm ít cay.
+Let me ask if it contains peanuts.	Để tôi hỏi xem có đậu phộng không.
+There is no pork in this dish.	Món này không có thịt lợn.
+This one is vegetarian.	Món này là đồ chay.
+It contains seafood.	Món này có hải sản.
+It's made fresh every morning.	Món này được làm mới mỗi sáng.
+It's safe to eat, everything is cooked.	Ăn an toàn, mọi thứ đều được nấu chín.
+The ice here is made from filtered water.	Đá ở đây làm từ nước lọc.
+Vietnamese people usually eat rice at every meal.	Người Việt thường ăn cơm mỗi bữa.
+We usually share dishes in the middle of the table.	Chúng tôi thường để món ở giữa bàn ăn chung.
+Fish sauce is used in almost every dish.	Nước mắm có trong hầu hết các món.
+Fresh herbs are very important in Vietnamese food.	Rau thơm rất quan trọng trong món Việt.
+Vietnamese food balances sweet, sour, salty and spicy.	Món Việt cân bằng ngọt, chua, mặn, cay.
+The name "banh mi" simply means bread.	Tên "bánh mì" đơn giản nghĩa là bánh mì.
+Pho is pronounced "fuh", not "foe".	"Phở" đọc là "fuh", không phải "foe".
+This place became famous after President Obama ate bun cha here in 2016.	Quán này nổi tiếng sau khi Tổng thống Obama ăn bún chả ở đây năm 2016.
+It's a must-try when you're in Hue.	Món phải thử khi đến Huế.
+In the south, people add more sugar and herbs.	Ở miền Nam người ta cho nhiều đường và rau hơn.
+In the north, the taste is lighter.	Ở miền Bắc vị thanh hơn.
+This dish is eaten during Tet.	Món này được ăn dịp Tết.
+Its square shape symbolizes the earth.	Hình vuông của bánh chưng tượng trưng cho đất.
+Let's go to the next stop.	Đi đến điểm tiếp theo nhé.
+Our next stop is a famous coffee shop.	Điểm tiếp theo là một quán cà phê nổi tiếng.
+Please save some room for dessert.	Nhớ chừa bụng ăn tráng miệng nhé.
+Are you full?	Bạn no chưa?
+I'm full.	Tôi no rồi.
+I'm stuffed.	Tôi no căng bụng.
+It was delicious!	Ngon quá!
+Can I have the bill, please?	Cho tôi xin hóa đơn.
+Do you have any questions about the food?	Mọi người có câu hỏi gì về món ăn không?
+What would you like to drink?	Mọi người muốn uống gì?
+Would you like it hot or iced?	Bạn muốn nóng hay đá?
+How many people?	Bao nhiêu người?
+Balut is eaten with Vietnamese coriander, ginger and salt-pepper-lime.	Trứng vịt lộn ăn với rau răm, gừng và muối tiêu chanh.
+This is called "bun cha" in Vietnamese.	Món này tiếng Việt gọi là "bún chả".
+It literally means "broken rice".	Nghĩa đen là "gạo tấm".
+The name comes from the sound it makes when it's cooked.	Tên gọi bắt nguồn từ tiếng xèo xèo khi đổ bánh.
+It's a type of noodle soup.	Đây là một loại bún/phở nước.
+It's served with fresh herbs and dipping sauce.	Món này ăn kèm rau sống và nước chấm.
+It's usually eaten as a snack.	Món này thường ăn như món ăn vặt.
+It's similar to ramen, but the broth is lighter.	Nó giống ramen nhưng nước dùng thanh hơn.
+It's a bit like a burrito.	Nó hơi giống món burrito.
+This stall opens at 6 a.m. and sells out by 10.	Quán mở lúc 6 giờ sáng và hết hàng trước 10 giờ.
+It's only sold in the evening.	Món này chỉ bán buổi tối.
+It's popular with students because it's cheap.	Món này được sinh viên ưa chuộng vì rẻ.
+It's a seasonal dish, so we're lucky to find it.	Đây là món theo mùa, mình may mắn mới gặp.
+It's best in winter.	Món này ăn mùa đông là ngon nhất.
+Some people find the smell strong, but most people love it.	Có người thấy mùi hơi nồng, nhưng phần lớn đều thích.
+If you don't like it, that's totally fine.	Không thích cũng không sao cả.
+Just try a small bite.	Thử một miếng nhỏ thôi.
+No pressure.	Không ép đâu.
+You can skip the shrimp paste if you prefer.	Bạn có thể bỏ mắm tôm nếu muốn.
+Let me ask the owner.	Để tôi hỏi chủ quán.
+I'll translate for you.	Tôi sẽ dịch cho bạn.
+The owner says it's her grandmother's recipe.	Chủ quán nói đây là công thức của bà cô ấy.
+Watch how she makes it.	Hãy xem cô ấy làm nhé.
+Can I take a photo?	Tôi chụp ảnh được không?
+Please ask before taking photos of people.	Hãy hỏi trước khi chụp ảnh người khác nhé.
+How spicy would you like it?	Bạn muốn cay mức nào?
+Would you like to try it?	Bạn có muốn thử không?
+What would you like to eat?	Bạn muốn ăn gì?
+Is there anything you don't eat?	Có món gì bạn không ăn không?
+Have you tried Vietnamese food before?	Bạn đã ăn món Việt bao giờ chưa?
+What's your favorite so far?	Tới giờ bạn thích món nào nhất?
+We have about 20 minutes here.	Chúng ta có khoảng 20 phút ở đây.
+Please stay together.	Mọi người đi sát nhau nhé.
+Let's meet back here in 15 minutes.	15 phút nữa gặp lại ở đây nhé.
+Follow me, please.	Mọi người đi theo tôi nhé.
+It's just around the corner.	Ngay góc phố thôi.
+It's a five-minute walk.	Đi bộ năm phút.
+We'll take a taxi to the next place.	Mình sẽ đi taxi đến điểm tiếp theo.
+Before eating, Vietnamese people invite everyone to eat.	Trước khi ăn, người Việt mời mọi người cùng ăn.
+Use the serving chopsticks to take food from shared plates.	Dùng đũa chung để gắp từ đĩa chung.
+Put the bones on the side plate.	Để xương ra đĩa riêng.
+At some street stalls, people drop used napkins on the floor.	Ở một số quán vỉa hè, người ta vứt giấy ăn xuống đất.
+When someone toasts, everyone drinks together.	Khi có người nâng ly, mọi người uống cùng.
+Wait for the host to start.	Chờ chủ nhà bắt đầu.
+Pho originated in Northern Vietnam in the early 20th century.	Phở có nguồn gốc ở miền Bắc vào đầu thế kỷ 20.
+Pho spread to the South after 1954.	Phở lan vào miền Nam sau năm 1954.
+The French brought coffee to Vietnam in the 19th century.	Người Pháp đưa cà phê vào Việt Nam thế kỷ 19.
+Vietnam is the world's largest exporter of Robusta coffee.	Việt Nam là nước xuất khẩu cà phê Robusta lớn nhất thế giới.
+Vietnam is one of the world's biggest rice exporters.	Việt Nam là một trong những nước xuất khẩu gạo lớn nhất thế giới.
+Fish sauce is made from anchovies and salt, fermented for about a year.	Nước mắm làm từ cá cơm và muối, ủ khoảng một năm.
+Banh mi was added to the Oxford English Dictionary in 2011.	"Banh mi" được đưa vào từ điển Oxford năm 2011.
+Salt coffee comes from Hue.	Cà phê muối bắt nguồn từ Huế.
+Real cao lau is only made in Hoi An.	Cao lầu chính gốc chỉ có ở Hội An.
+Hue was the capital under the Nguyen dynasty, so its food is very refined.	Huế từng là kinh đô triều Nguyễn nên ẩm thực rất cầu kỳ.
+Mekong food uses a lot of fresh fish, coconut and fruit.	Món miền Tây dùng nhiều cá tươi, dừa và trái cây.
+Northerners use less sugar than Southerners.	Người Bắc nấu ít đường hơn người Nam.
+Every family has its own recipe.	Mỗi nhà có công thức riêng.
+The same dish has different names in the North and the South.	Cùng một món mà miền Bắc và miền Nam gọi khác nhau.
+In the North it's called "nem ran", in the South "cha gio".	Miền Bắc gọi là "nem rán", miền Nam gọi là "chả giò".
+Leave a little if you're full; nobody will mind.	No rồi thì để lại chút cũng được, không ai phiền đâu.
+Thank you for coming on the tour!	Cảm ơn mọi người đã tham gia tour!
+I hope you enjoyed the food.	Mong là mọi người thích các món ăn.
+## ẨM THỰC VIỆT: QUÁN NƯỚC & QUÁN CÀ PHÊ
+coffee shop / café	quán cà phê
+sidewalk café	quán cà phê vỉa hè
+tea stall	quán trà đá / quán nước
+juice bar	quán sinh tố, nước ép
+milk tea shop	quán trà sữa
+rooftop café	cà phê sân thượng
+hidden café	quán cà phê "ẩn" (trong hẻm, trên lầu)
+apartment café (café in an old building)	cà phê chung cư cũ
+railway café (Train Street)	cà phê phố đường tàu
+drinks menu	menu đồ uống
+barista	nhân viên pha chế
+hot coffee	cà phê nóng
+iced coffee	cà phê đá
+iced black coffee	cà phê đen đá
+hot black coffee	cà phê đen nóng
+hot milk coffee	cà phê sữa nóng
+milk with a little coffee (Saigon-style "bac xiu")	bạc xỉu
+Hanoi milk coffee ("nau")	nâu đá / nâu nóng
+black coffee (Hanoi)	đen đá / đen nóng
+blended coconut coffee	cà phê cốt dừa đá xay
+cocoa	ca cao
+iced cocoa	ca cao đá
+hot chocolate	sô-cô-la nóng
+espresso	cà phê espresso
+cappuccino	cappuccino
+latte	cà phê latte
+Americano	cà phê Americano
+cold brew	cà phê ủ lạnh
+drip coffee	cà phê phin
+slow drip	nhỏ giọt chậm
+strong coffee	cà phê đậm
+weak coffee	cà phê nhạt
+decaf	cà phê không caffeine
+ground coffee	cà phê bột
+coffee beans	hạt cà phê
+roasted coffee	cà phê rang
+Arabica	cà phê Arabica (chè)
+peaberry (Culi) beans	hạt cà phê Culi
+Central Highlands coffee	cà phê Tây Nguyên
+Buon Ma Thuot coffee	cà phê Buôn Ma Thuột
+caffeine	caffeine
+free iced tea (served with coffee)	trà đá miễn phí (kèm cà phê)
+hot tea	trà nóng
+peach orange lemongrass tea	trà đào cam sả
+peach tea	trà đào
+lychee tea	trà vải
+oolong tea	trà ô long
+Thai Nguyen green tea	chè Thái Nguyên
+fruit tea	trà hoa quả
+honey lemon tea	trà chanh mật ong
+ginger tea	trà gừng
+kumquat tea	trà tắc / trà quất
+brown sugar boba milk	sữa tươi trân châu đường đen
+taro milk tea	trà sữa khoai môn
+matcha latte	matcha latte
+pearl milk tea / bubble tea	trà sữa trân châu
+toppings	topping (đồ thêm)
+tapioca pearls (boba)	trân châu
+white pearls	trân châu trắng
+cheese foam	kem cheese / kem mặn
+salted cream	kem muối
+pudding	pudding
+coconut jelly	thạch dừa
+aloe vera	nha đam
+fruit jelly	thạch trái cây
+popping boba	trân châu nổ
+sugar level	mức đường
+100% sugar	100% đường
+50% sugar	50% đường
+less sweet	ít ngọt
+not too sweet	đừng ngọt quá
+sweetened	có đường
+unsweetened	không đường
+ice level	mức đá
+normal ice	đá bình thường
+ice on the side	để đá riêng
+crushed ice	đá đập (đá nhỏ)
+shaved ice	đá bào
+ice cubes	đá viên
+size M / size L	size M / size L
+regular or large?	cỡ thường hay lớn?
+a cup of	một ly / một cốc
+a glass of	một ly
+a pot of tea	một ấm trà
+a bottle of	một chai
+a can of	một lon
+plastic cup	cốc nhựa
+straw	ống hút
+paper straw	ống hút giấy
+bamboo straw	ống hút tre
+grass straw	ống hút cỏ
+lid	nắp
+cup holder / carrier bag	túi đựng ly
+reusable cup	cốc dùng lại
+fresh orange juice	nước cam
+lime juice	nước chanh
+passion fruit juice	nước chanh leo
+watermelon juice	nước ép dưa hấu
+carrot juice	nước ép cà rốt
+mango smoothie	sinh tố xoài
+soursop smoothie	sinh tố mãng cầu
+coconut smoothie	sinh tố dừa / dừa đá xay
+yogurt smoothie	sữa chua đá / sữa chua xay
+blended ice drink	đá xay
+iced sweet soup drink	chè uống lạnh
+soda	nước có ga
+soft drink	nước ngọt
+sparkling water	nước khoáng có ga
+mineral water	nước khoáng
+salted plum soda	soda xí muội
+lemon soda	soda chanh
+fresh milk	sữa tươi
+sunflower seeds	hạt hướng dương
+roasted peanuts (snack)	lạc rang
+dried fruit snack	hoa quả sấy
+sitting on tiny stools	ngồi ghế đẩu nhỏ
+people-watching	ngắm người qua lại
+hang out	đi chơi, ngồi cà phê
+chill / relax	thư giãn
+working café (with Wi-Fi)	cà phê làm việc (có Wi-Fi)
+What's the Wi-Fi password?	Mật khẩu Wi-Fi là gì?
+Is there air conditioning?	Có điều hòa không?
+Can we sit upstairs?	Ngồi trên lầu được không?
+One iced milk coffee, please.	Cho một cà phê sữa đá.
+Two black coffees, less sugar.	Hai cà phê đen, ít đường.
+Can I have it less sweet?	Làm ít ngọt được không?
+Without ice, please.	Không đá nhé.
+For here or to go?	Uống tại chỗ hay mang đi?
+To go, please.	Mang đi nhé.
+I'll have the same.	Cho tôi giống vậy.
+What do you recommend?	Bạn gợi ý món gì?
+What's the most popular drink here?	Món nào được gọi nhiều nhất ở đây?
+Vietnamese coffee is very strong.	Cà phê Việt rất đậm.
+It's made with a phin filter and condensed milk.	Pha bằng phin và sữa đặc.
+Wait for the coffee to drip through.	Chờ cà phê nhỏ giọt xong.
+Stir it well before drinking.	Khuấy đều trước khi uống.
+Vietnam is the world's second-largest coffee exporter.	Việt Nam là nước xuất khẩu cà phê lớn thứ hai thế giới.
+Coffee culture is a big part of daily life here.	Văn hóa cà phê là một phần lớn trong đời sống ở đây.
+Egg coffee was invented in Hanoi in the 1940s.	Cà phê trứng ra đời ở Hà Nội những năm 1940.
+It tastes a bit like tiramisu.	Vị hơi giống tiramisu.
+coffee with fresh milk	cà phê sữa tươi
+milk on the side	sữa để riêng
+less condensed milk	ít sữa
+extra shot	thêm một shot
+whipped cream	kem tươi (whipping cream)
+oat milk	sữa yến mạch
+almond milk	sữa hạnh nhân
+plant-based milk	sữa thực vật
+sweetener	chất tạo ngọt
+syrup	si-rô
+hot water	nước nóng
+more hot water, please	cho thêm nước nóng
+roasted milk tea	trà sữa nướng
+fresh milk tea	trà sữa tươi / sữa tươi trà
+cream cheese milk tea	trà sữa kem phô mai
+fruit tea with jelly	trà trái cây thạch
+pennywort smoothie	rau má xay
+egg cocoa	ca cao trứng
+coffee to take home (beans or ground)	cà phê mua về (hạt hoặc bột)
+Please grind it for a phin filter.	Xay giúp tôi để pha phin nhé.
+coffee farm	trang trại cà phê
+coffee harvest	mùa thu hoạch cà phê
+coffee roaster	lò rang cà phê
+butter-roasted coffee	cà phê rang bơ
+The coffee here is roasted with butter.	Cà phê ở đây rang với bơ.
+Robusta has about twice as much caffeine as Arabica.	Robusta có lượng caffeine gấp khoảng đôi Arabica.
+Condensed milk was used because fresh milk was hard to find.	Người ta dùng sữa đặc vì ngày xưa khó kiếm sữa tươi.
+Coffee here is strong, so ask for a lighter one if you're sensitive to caffeine.	Cà phê ở đây đậm, nếu nhạy cảm với caffeine thì gọi loại nhẹ hơn.
+If you can't handle caffeine, try bac xiu.	Nếu không chịu được caffeine, hãy thử bạc xỉu.
+Take your time; people sit here for hours.	Cứ từ từ, người ta ngồi đây cả mấy tiếng.
+
+## ẨM THỰC VIỆT: CHỢ & MUA BÁN
+market	chợ
+fish market	chợ cá
+fruit stall	sạp trái cây
+meat stall	sạp thịt
+vegetable stall	sạp rau
+dry goods	đồ khô
+souvenir	quà lưu niệm
+local products to bring home	đặc sản mang về
+vacuum-packed	hút chân không
+gift box	hộp quà
+vendor	người bán
+customer	khách hàng
+scale	cái cân
+weigh	cân
+kilogram (kilo)	ki-lô-gam (cân / ký)
+half a kilo	nửa cân / nửa ký (5 lạng)
+100 grams	1 lạng
+gram	gam
+a bunch of	một bó / một nải (chuối)
+a handful of	một nắm
+a piece of	một miếng / một cái
+a slice of	một lát
+a bag of	một túi
+a box of	một hộp
+a pair of	một đôi
+"chuc" (a group of ten, sometimes more in markets)	một chục
+per piece	mỗi cái
+How much is this?	Cái này bao nhiêu tiền?
+How much per kilo?	Bao nhiêu một cân/ký?
+How much for two?	Hai cái bao nhiêu?
+It's too expensive.	Đắt quá.
+Can you lower the price?	Bớt chút được không?
+Can you give me a discount?	Giảm giá cho tôi được không?
+What's your best price?	Giá thấp nhất là bao nhiêu?
+I'll take it.	Tôi lấy cái này.
+I'll take two.	Tôi lấy hai cái.
+Just looking, thanks.	Tôi chỉ xem thôi, cảm ơn.
+Can I try it?	Cho tôi nếm thử được không?
+Is it fresh?	Có tươi không?
+When was it caught?	Bắt lúc nào?
+Can you cut it for me?	Cắt giúp tôi được không?
+Can you peel it for me?	Gọt giúp tôi được không?
+Can you pack it to take away?	Gói mang đi giúp tôi nhé.
+Bargaining is normal at markets, but not in supermarkets.	Ở chợ trả giá là bình thường, còn siêu thị thì không.
+Prices are fixed here.	Ở đây giá cố định.
+Always check the price before you order.	Luôn hỏi giá trước khi gọi.
+Smile when you bargain.	Mặc cả thì cứ vui vẻ.
+dong (Vietnamese currency)	đồng (tiền Việt)
+thousand	nghìn / ngàn
+"k" means thousand (50k = 50,000 dong)	"k" là nghìn (50k = 50.000 đồng)
+ten thousand	mười nghìn
+twenty thousand	hai mươi nghìn
+fifty thousand	năm mươi nghìn
+one hundred thousand	một trăm nghìn
+two hundred thousand	hai trăm nghìn
+five hundred thousand	năm trăm nghìn
+one million	một triệu
+banknote	tờ tiền
+small notes	tiền lẻ
+large note	tờ tiền mệnh giá lớn
+change	tiền thừa / tiền thối
+Keep the change.	Không cần thối lại đâu.
+Do you have change for 500,000?	Có tiền lẻ để đổi tờ 500 nghìn không?
+The 20,000 and 500,000 notes are both blue, so check carefully.	Tờ 20 nghìn và 500 nghìn đều màu xanh, nên xem kỹ nhé.
+supermarket	siêu thị
+convenience store	cửa hàng tiện lợi
+## ẨM THỰC VIỆT: THANH TOÁN
+pay by card	trả bằng thẻ
+Do you take cards?	Có nhận thẻ không?
+cash only	chỉ nhận tiền mặt
+card machine	máy quẹt thẻ
+card fee	phí quẹt thẻ
+QR code payment	thanh toán bằng mã QR
+scan to pay	quét mã để trả
+bank transfer	chuyển khoản
+e-wallet	ví điện tử
+ATM	cây ATM
+currency exchange	đổi tiền
+exchange rate	tỷ giá
+US dollars	đô la Mỹ
+receipt	biên lai, hóa đơn
+VAT invoice	hóa đơn VAT (hóa đơn đỏ)
+pay separately	trả riêng
+pay together	trả chung
+I'll pay for everyone.	Để tôi trả cho cả nhóm.
+The meal is included in the tour.	Bữa ăn đã bao gồm trong tour.
+Drinks are not included.	Đồ uống không bao gồm.
+Tipping is not expected, but it's appreciated.	Không bắt buộc boa, nhưng nếu boa thì người ta rất vui.
+I think the bill is wrong.	Tôi nghĩ hóa đơn bị sai.
+We didn't order this.	Chúng tôi không gọi món này.
+We were overcharged.	Họ tính tiền quá lên.
+Can you check the bill again?	Kiểm tra lại hóa đơn giúp nhé.
+## ẨM THỰC VIỆT: SỰ CỐ & SỨC KHỎE
+toilet / restroom	nhà vệ sinh
+Where is the toilet?	Nhà vệ sinh ở đâu?
+squat toilet	bồn cầu xổm
+toilet paper	giấy vệ sinh
+bidet sprayer	vòi xịt
+Please bring some tissues.	Mọi người nên mang theo khăn giấy.
+There's a toilet at the next stop.	Điểm tiếp theo có nhà vệ sinh.
+wash your hands	rửa tay
+Is the ice safe?	Đá có an toàn không?
+Don't drink tap water.	Đừng uống nước máy.
+Is the water safe to drink?	Nước này uống được không?
+The ice is factory-made from purified water.	Đá được sản xuất từ nước tinh khiết trong nhà máy.
+Avoid raw vegetables if you have a sensitive stomach.	Nếu dạ dày yếu thì tránh rau sống.
+Only eat fruit you can peel.	Chỉ ăn trái cây bóc vỏ được.
+Choose busy stalls where food is cooked fresh.	Chọn quán đông khách, đồ nấu tại chỗ.
+diarrhea	tiêu chảy
+nausea	buồn nôn
+vomit	nôn
+stomachache	đau bụng
+I feel sick.	Tôi thấy mệt / buồn nôn.
+pharmacy	nhà thuốc
+oral rehydration salts	oresol (muối bù nước)
+anti-diarrhea medicine	thuốc cầm tiêu chảy
+antacid	thuốc dạ dày
+allergic reaction	phản ứng dị ứng
+rash	phát ban
+swelling	sưng
+difficulty breathing	khó thở
+EpiPen (epinephrine)	bút tiêm epinephrine
+hospital	bệnh viện
+Call an ambulance! (115)	Gọi cấp cứu! (115)
+This is too spicy for me.	Món này cay quá với tôi.
+Drink some milk or eat rice, it helps with the spice.	Uống chút sữa hoặc ăn cơm cho đỡ cay.
+Water doesn't help much with chili.	Uống nước không đỡ cay mấy đâu.
+There's a hair in my food.	Có sợi tóc trong đồ ăn.
+This is not cooked enough.	Món này chưa chín.
+This is cold.	Món này nguội rồi.
+This isn't what I ordered.	Đây không phải món tôi gọi.
+It's taking too long.	Lâu quá.
+Could you change it, please?	Đổi giúp tôi được không?
+Could you heat it up?	Hâm nóng lại giúp nhé.
+I'm sorry about that, let me talk to the owner.	Xin lỗi về chuyện đó, để tôi nói với chủ quán.
+They'll make a new one for you.	Họ sẽ làm lại món mới cho bạn.
+flies	ruồi
+mosquitoes	muỗi
+insect repellent	thuốc chống muỗi
+Watch out for motorbikes.	Cẩn thận xe máy.
+Keep your bag in front of you.	Để túi phía trước người.
+Watch your step.	Cẩn thận bước chân.
+The stools are low, be careful when you sit down.	Ghế thấp, ngồi xuống cẩn thận.
+It's very hot today, drink plenty of water.	Hôm nay nóng lắm, uống nhiều nước nhé.
+Durian is not allowed in most hotels.	Hầu hết khách sạn cấm mang sầu riêng vào.
+You can't take fish sauce on most planes.	Hầu hết hãng bay không cho mang nước mắm lên máy bay.
+Avoid homemade rice wine, it may be unsafe.	Tránh rượu tự nấu, có thể không an toàn.
+tourist trap	chỗ chặt chém khách du lịch

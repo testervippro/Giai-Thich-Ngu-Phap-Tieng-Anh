@@ -154,6 +154,19 @@ def main():
             print(tn + "\t" + w)
         print(len(miss), "từ thiếu nghĩa", file=sys.stderr)
         return
+    # chủ đề ẩm thực Việt cho hướng dẫn viên (tools/data/food_vn.tsv) — chèn ngay sau THỰC PHẨM & ẨM THỰC, không lọc
+    food, cur = [], None
+    for l in (ROOT / "tools/data/food_vn.tsv").read_text(encoding="utf-8").splitlines():
+        if l.startswith("## "):
+            cur = dict(name=l[3:].strip(), words=[], vi=[], wide=True); food.append(cur)
+        elif cur is not None and "\t" in l and not l.startswith("#"):
+            en, v = l.split("\t", 1)
+            if en.strip() and en.strip() not in cur["words"]:
+                cur["words"].append(en.strip()); cur["vi"].append(v.strip())
+    for t in food:
+        t["count"] = len(t["words"])
+    at = next((i + 1 for i, t in enumerate(T) if t["name"].startswith("THỰC PHẨM")), len(T))
+    T[at:at] = food
     data = json.dumps(T, ensure_ascii=False)
     html = html[: m.start(2)] + data + html[m.end(2):]
     PAGE.write_text(html, encoding="utf-8")
