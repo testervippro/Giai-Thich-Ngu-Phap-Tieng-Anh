@@ -27,15 +27,17 @@
   main { padding:16px clamp(16px,4vw,32px) 60px; max-width:1100px; margin:0 auto; }
   .section-title { font-size:1.05rem; font-weight:700; margin:22px 0 8px; display:flex; align-items:baseline; gap:8px; }
   .section-title .cnt { font-weight:400; color:var(--muted); font-size:.8rem; }
-  .wordwrap { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:8px; }
-  .w { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:8px 11px; cursor:pointer;
-    display:flex; flex-direction:column; gap:2px; min-width:0; transition:border-color .15s; }
-  .w:hover { border-color:var(--accent); }
+  .wordwrap { background:var(--panel); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .w { display:grid; grid-template-columns:3.2em minmax(90px, 150px) 1fr; gap:12px; align-items:baseline;
+    padding:7px 14px; border-top:1px solid var(--border); cursor:pointer; }
+  .w:first-child { border-top:0; }
+  .w:hover { background:var(--chip); }
+  .w .n { color:var(--muted); font-size:.75rem; text-align:right; font-variant-numeric:tabular-nums; }
   .w b { font-size:.95rem; font-weight:600; overflow-wrap:anywhere; }
-  .w .vi { color:var(--muted); font-size:.8rem; line-height:1.35; overflow-wrap:anywhere; }
-  .w.nov { opacity:.55; }
+  .w .vi { color:var(--text); opacity:.8; font-size:.88rem; line-height:1.4; overflow-wrap:anywhere; }
+  .w.nov .vi { opacity:.4; }
   .w.nov .vi::before { content:'—'; }
-  @media (max-width:480px) { .wordwrap { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:6px; } .w { padding:7px 9px; } }
+  @media (max-width:560px) { .w { grid-template-columns:2.4em 1fr; gap:2px 10px; padding:7px 10px; } .w .vi { grid-column:2; } }
   .w mark { background:#ffe58a; color:#3a2e00; border-radius:3px; padding:0 2px; }
   @media (prefers-color-scheme: dark) { .w mark { background:#7a5c00; color:#fff3cf; } }
   .empty { text-align:center; color:var(--muted); padding:40px 0; }
@@ -104,7 +106,7 @@ function render(){
     shown += idx.length;
     html += `<div class="section-title">${escapeHtml(t.name)} <span class="cnt">${idx.length}${q ? ' / ' + t.words.length : ''} từ</span></div>`;
     html += '<div class="wordwrap">' + idx.map(i => { const w = t.words[i], v = t.vi[i] || '';
-      return `<div class="w${v ? '' : ' nov'}" data-say="${escapeHtml(w)}" title="Nghe phát âm"><b>${highlight(w, q)}</b><span class="vi">${escapeHtml(v)}</span></div>`; }).join('') + '</div>';
+      return `<div class="w${v ? '' : ' nov'}" data-say="${escapeHtml(w)}" title="Nghe phát âm"><span class="n">${i + 1}</span><b>${highlight(w, q)}</b><span class="vi">${escapeHtml(v)}</span></div>`; }).join('') + '</div>';
   });
   if (!html){
     html = '<div class="empty">Không tìm thấy từ nào khớp.</div>';
