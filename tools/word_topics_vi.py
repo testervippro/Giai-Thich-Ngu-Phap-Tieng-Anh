@@ -20,7 +20,9 @@ SRC = ROOT / "tools/data/topic_words_src.json"   # danh sách gốc 10.000 từ 
 VN = re.compile(r"[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]", re.I)
 DROP = set("wv nc sd sf hong sao kong lanka rica puerto los las francisco diego orleans ma dc usc cfr ada dem uc usps irs usgs ncaa dod smithsonian pokemon madonna acm ieee hdtv xerox olympus canon hp amazon newton".split())
 NAME = re.compile(r"^[A-Z][\w']*(?: [A-Z][\w']*)? \((?:tên|họ)[^)]*\);\s*")   # "Mike (tên nam); micro" → "micro"
-COUNTRY = set("singapore israel iraq cuba chile peru nepal kenya brunei monaco liechtenstein andorra".split())
+COUNTRY = set("hiv dna rna html xml css sql javascript java linux unix http ftp iso bluetooth wikipedia google microsoft shakespeare "
+              "norway zealand palestine dominican sri lanka compilation xbox playstation "
+              "singapore israel iraq cuba chile peru nepal kenya brunei monaco liechtenstein andorra".split())
 
 
 def drop(w, v):
@@ -31,7 +33,7 @@ def drop(w, v):
         return True
     if w in COUNTRY:
         return False
-    out = re.sub(r"\([^)]*\)", "", v).strip()
+    out = re.sub(r"\([^)]*\)", "", v).strip() or v.strip("() ")
     if re.match(r"bang [A-Z]", out):
         return True
     if VN.search(out) or re.search(r"\w-\w", out) or re.search(r"(^|[;,]\s*)[a-zđ]", out):

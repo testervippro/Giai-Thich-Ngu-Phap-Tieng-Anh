@@ -48,6 +48,11 @@ const add = q => { q = String(q || '').replace(/["“”]/g, '').replace(/\s+/g,
   for (const d of c.window.PVCIU) { add(cl(d.pv)); for (const x of d.c) add(cl(x[0])); }
   for (const r of c.window.COLLOC.c45) add(cl(r[0]));
 }
+// 3d. Từ vựng theo chủ đề (docs/tools/word-families-by-topic.html): nút 🎬 hỏi đúng từ
+{
+  const html = R('docs/tools/word-families-by-topic.html');
+  for (const t of JSON.parse(grab(html, /<script id="data" type="application\/json">[\s\S]*?<\/script>/).replace(/^<script[^>]*>|<\/script>$/g, ''))) for (const w of t.words) add(w);
+}
 // 4. dạng khác / cụm ngắn trong câu / phần lõi của cụm (trình phát bù khi chưa đủ clip nguyên văn) — dùng chính parts() của clip-player.js
 {
   const ctx = { window: {}, document: { currentScript: null, addEventListener() {} } }; vm.createContext(ctx);
