@@ -1,0 +1,2982 @@
+# Nghĩa tiếng Việt cho trang 10.000 từ theo chủ đề (tools/word_topics_vi.py). từ<TAB>nghĩa ("-" = để trống)
+et	và (tiếng Latin: et al. = và cộng sự)
+en	tiếng Anh (viết tắt); trong (tiếng Pháp)
+according	theo (according to)
+pre	trước (tiền tố)
+eg	ví dụ (e.g.)
+ie	tức là (i.e.)
+el	mạo từ "the" (tiếng Tây Ban Nha)
+prev	trước (previous)
+etc	vân vân
+th	đuôi số thứ tự (4th, 5th…)
+vs	đấu với, so với (versus)
+der	mạo từ "the" (tiếng Đức)
+ha	ha (tiếng cười); hecta
+dont	không (don't)
+que	rằng, gì (tiếng Tây Ban Nha/Pháp)
+si	nếu; vâng (tiếng Tây Ban Nha)
+von	của, từ (tiếng Đức)
+para	cho, để (tiếng Tây Ban Nha)
+ing	đuôi -ing
+pl	số nhiều (plural)
+td	-
+sb	ai đó (somebody)
+ns	-
+ja	vâng (tiếng Đức)
+bs	cử nhân khoa học (B.S.); chuyện nhảm
+bi	hai (tiền tố bi-)
+sur	trên (tiếng Pháp)
+rev	bản sửa đổi (revision); mục sư (Rev.)
+ll	sẽ ('ll = will)
+cl	xentilít (cl)
+ho	-
+gt	-
+sh	suỵt
+ae	-
+herein	trong văn bản này, ở đây
+ot	ngoài giờ (OT = overtime)
+zus	-
+ent	tai mũi họng (ENT)
+mx	-
+ext	số máy lẻ (extension)
+ts	-
+ng	-
+tt	-
+aka	còn gọi là (also known as)
+thru	qua, xuyên qua (through)
+thereof	của nó, của cái đó
+thy	của ngươi (cổ)
+um	ừm (ngập ngừng)
+ye	các ngươi (cổ)
+unto	tới, cho (cổ)
+das	mạo từ "the" (tiếng Đức)
+por	bởi, vì (tiếng Tây Ban Nha)
+thee	ngươi (cổ)
+cant	không thể (can't); lời đạo đức giả
+ur	của bạn (your, viết tắt)
+ou	hoặc (tiếng Pháp)
+ve	có ('ve = have)
+hereby	bằng văn bản này, nay
+aye	vâng, có
+gotta	phải (got to)
+yea	vâng, phải
+eh	hả, nhỉ
+dans	trong (tiếng Pháp)
+sans	không có
+uh	ờ
+til	cho đến khi (until)
+qui	ai, người mà (tiếng Pháp)
+mary	Mary (tên nữ)
+richard	Richard (tên nam)
+ed	Ed (tên nam); giáo dục (ed.)
+martin	Martin (tên nam)
+mike	Mike (tên nam); micro (khẩu ngữ)
+tom	Tom (tên nam)
+jack	Jack (tên nam); cái kích; giắc cắm
+chris	Chris (tên)
+lee	Lee (tên)
+charles	Charles (tên nam)
+bob	Bob (tên nam); nhấp nhô
+steve	Steve (tên nam)
+scott	Scott (tên nam)
+johnson	Johnson (họ)
+jones	Jones (họ)
+jim	Jim (tên nam)
+miller	thợ xay; Miller (họ)
+eric	Eric (tên nam)
+taylor	Taylor (họ/tên)
+tim	Tim (tên nam)
+wilson	Wilson (họ)
+dick	Dick (tên nam)
+stephen	Stephen (tên nam)
+elizabeth	Elizabeth (tên nữ)
+jeff	Jeff (tên nam)
+ben	Ben (tên nam)
+kevin	Kevin (tên nam)
+anderson	Anderson (họ)
+tony	Tony (tên nam)
+edward	Edward (tên nam)
+matt	Matt (tên nam); mờ, không bóng
+lewis	Lewis (họ/tên)
+howard	Howard (tên/họ)
+sam	Sam (tên)
+allen	Allen (tên/họ)
+adam	Adam (tên nam)
+ya	bạn (you, khẩu ngữ)
+roberts	Roberts (họ)
+billy	Billy (tên nam)
+craig	Craig (tên nam)
+johnny	Johnny (tên nam)
+nancy	Nancy (tên nữ)
+carter	Carter (họ)
+marc	Marc (tên nam)
+kate	Kate (tên nữ)
+karen	Karen (tên nữ)
+albert	Albert (tên nam)
+jimmy	Jimmy (tên nam)
+graham	Graham (tên/họ)
+margaret	Margaret (tên nữ)
+samuel	Samuel (tên nam)
+wright	Wright (họ); thợ (đóng tàu…)
+barry	Barry (tên nam)
+warren	Warren (tên); khu hang thỏ
+marie	Marie (tên nữ)
+charlie	Charlie (tên)
+dennis	Dennis (tên nam)
+francis	Francis (tên)
+packard	Packard (họ; hãng HP)
+philip	Philip (tên nam)
+collins	Collins (họ)
+parker	Parker (họ)
+kennedy	Kennedy (họ)
+cooper	thợ đóng thùng; Cooper (họ)
+vincent	Vincent (tên nam)
+duke	công tước
+walter	Walter (tên nam)
+carl	Carl (tên nam)
+mitchell	Mitchell (họ)
+ralph	Ralph (tên nam)
+warner	Warner (họ; hãng phim)
+morris	Morris (họ/tên)
+eminem	Eminem (rapper)
+roy	Roy (tên nam)
+evans	Evans (họ)
+alice	Alice (tên nữ)
+jefferson	Jefferson (họ)
+michelle	Michelle (tên nữ)
+amy	Amy (tên nữ)
+aaron	Aaron (tên nam)
+thou	ngươi (cổ)
+murray	Murray (họ)
+neil	Neil (tên nam)
+robin	chim cổ đỏ; Robin (tên)
+robinson	Robinson (họ)
+sharon	Sharon (tên nữ)
+hispanic	gốc Tây Ban Nha / Mỹ Latin
+pal	bạn thân
+aboriginal	thổ dân, bản địa
+whore	-
+ex	người yêu cũ, vợ/chồng cũ
+younger	trẻ hơn
+lovers	những người yêu nhau
+lover	người yêu
+bridal	thuộc cô dâu, cưới
+maternity	thai sản
+mistress	tình nhân; bà chủ
+elder	người lớn tuổi; lớn tuổi hơn
+clan	thị tộc, dòng họ
+roommate	bạn cùng phòng
+toddler	trẻ mới biết đi
+granny	bà (khẩu ngữ)
+housewives	các bà nội trợ
+roommates	các bạn cùng phòng
+maiden	thiếu nữ; đầu tiên (maiden voyage)
+anal	thuộc hậu môn
+pussy	-
+phentermine	phentermine (thuốc giảm cân)
+dr	bác sĩ, tiến sĩ (Dr.)
+iv	truyền tĩnh mạch (IV); số 4 La Mã
+doc	bác sĩ (khẩu ngữ); tài liệu
+viagra	Viagra (thuốc)
+hiv	HIV
+boobs	-
+hairy	có nhiều lông
+penis	dương vật
+busty	-
+cialis	Cialis (thuốc)
+butt	mông; báng súng
+metabolism	sự trao đổi chất
+booty	chiến lợi phẩm; mông (lóng)
+pee	đi tiểu (khẩu ngữ)
+facial	thuộc mặt; chăm sóc da mặt
+tit	-
+pissing	-
+tramadol	tramadol (thuốc giảm đau)
+medicare	bảo hiểm y tế (Mỹ, người già)
+gp	bác sĩ đa khoa (GP)
+bp	huyết áp (BP)
+std	bệnh lây qua đường tình dục
+herbal	thảo dược
+fda	Cục Quản lý Thực phẩm và Dược phẩm Mỹ
+receptor	thụ thể
+boob	-
+peeing	đi tiểu
+xanax	Xanax (thuốc an thần)
+ejaculation	sự xuất tinh
+calcium	canxi
+dying	đang chết, hấp hối
+mortality	tỷ lệ tử vong; sự chết
+butts	mông; đầu mẩu thuốc lá
+levitra	Levitra (thuốc)
+rx	đơn thuốc (Rx)
+pathology	bệnh học
+hormone	hoóc-môn
+valium	Valium (thuốc an thần)
+abs	cơ bụng
+adipex	Adipex (thuốc giảm cân)
+nhs	Dịch vụ Y tế Quốc gia Anh
+medicaid	bảo hiểm y tế cho người nghèo (Mỹ)
+belly	bụng
+soma	thân tế bào; Soma (thuốc)
+chubby	mũm mĩm
+hydrocodone	hydrocodone (thuốc giảm đau)
+ambien	Ambien (thuốc ngủ)
+acne	mụn trứng cá
+insulin	insulin
+prostate	tuyến tiền liệt
+pediatric	nhi khoa
+sperm	tinh trùng
+serum	huyết thanh
+vagina	âm đạo
+propecia	Propecia (thuốc)
+reproductive	sinh sản
+marijuana	cần sa
+cardiac	thuộc tim
+hepatitis	viêm gan
+bacterial	do vi khuẩn
+masturbation	-
+orgasm	-
+fioricet	Fioricet (thuốc)
+paxil	Paxil (thuốc)
+psychiatry	tâm thần học
+prozac	Prozac (thuốc chống trầm cảm)
+sexually	về mặt tình dục
+glucose	glucozơ, đường huyết
+receptors	thụ thể
+zoloft	Zoloft (thuốc)
+ultram	Ultram (thuốc)
+forgot	đã quên (quá khứ của forget)
+forgotten	bị lãng quên
+noble	cao quý; quý tộc
+horny	-
+geek	người mê công nghệ, mọt
+naughty	nghịch ngợm
+merry	vui vẻ
+disposition	tính khí; sự sắp xếp
+proudly	một cách tự hào
+dumb	ngốc; câm
+savage	hoang dã, dã man
+jan	tháng 1 (Jan)
+dec	tháng 12 (Dec)
+oct	tháng 10 (Oct)
+nov	tháng 11 (Nov)
+feb	tháng 2 (Feb)
+sep	tháng 9 (Sep)
+mar	tháng 3 (Mar); làm hỏng
+calendar	lịch
+aug	tháng 8 (Aug)
+apr	tháng 4 (Apr)
+jul	tháng 7 (Jul)
+jun	tháng 6 (Jun)
+mon	thứ Hai (Mon)
+fri	thứ Sáu (Fri)
+tue	thứ Ba (Tue)
+thu	thứ Năm (Thu)
+gmt	giờ GMT
+longer	lâu hơn, dài hơn
+min	phút (min); tối thiểu
+pst	giờ Thái Bình Dương (PST)
+older	già hơn, cũ hơn
+sec	giây (sec)
+earlier	sớm hơn, trước đó
+bc	trước Công nguyên (BC)
+utc	giờ UTC
+pdt	giờ mùa hè Thái Bình Dương
+pt	điểm; phần (pt)
+edt	giờ mùa hè miền Đông Mỹ
+anytime	bất cứ lúc nào
+cst	giờ miền Trung Mỹ
+eve	đêm trước (Christmas Eve)
+hrs	giờ (hours)
+quarterly	hằng quý
+calendars	lịch
+mins	phút
+sept	tháng 9 (Sept)
+ist	giờ Ấn Độ (IST)
+millennium	thiên niên kỷ
+cet	giờ Trung Âu (CET)
+hourly	hằng giờ
+timer	đồng hồ hẹn giờ
+soonest	sớm nhất
+periodic	định kỳ
+cdt	giờ mùa hè miền Trung Mỹ
+yearly	hằng năm
+continuously	liên tục
+temporal	thuộc thời gian
+earliest	sớm nhất
+percent	phần trăm
+higher	cao hơn
+larger	lớn hơn
+max	tối đa
+mb	megabyte (MB)
+greater	lớn hơn
+mm	milimét
+mi	dặm (mi)
+highest	cao nhất
+kb	kilobyte (KB)
+largest	lớn nhất
+lowest	thấp nhất
+km	kilômét
+ft	foot (đơn vị đo, ~30 cm)
+cm	xentimét
+stats	số liệu thống kê
+oz	ounce (~28 g)
+mg	miligam
+avg	trung bình (avg)
+nm	nanomét; hải lý
+ml	mililít
+kg	kilôgam
+qty	số lượng (qty)
+semi	bán (tiền tố); bán kết
+lbs	pound (đơn vị khối lượng)
+mph	dặm/giờ
+sm	-
+bigger	to hơn
+cal	calo (cal)
+triple	gấp ba
+axis	trục
+median	trung vị
+integer	số nguyên
+pi	số pi
+diameter	đường kính
+sigma	sigma (chữ Hy Lạp)
+gr	gam (gr)
+xl	cỡ rất lớn (XL)
+lb	pound (đơn vị khối lượng)
+fewer	ít hơn
+approx	xấp xỉ
+sixth	thứ sáu
+mega	mega, cực lớn
+velocity	vận tốc
+baseline	mức cơ sở, đường gốc
+radius	bán kính
+vii	số 7 La Mã
+stat	số liệu; ngay lập tức (y khoa)
+differential	vi phân; chênh lệch
+aggregate	tổng hợp, gộp
+numerical	thuộc số
+calculators	máy tính bỏ túi
+pts	điểm (points)
+finite	hữu hạn
+sq	vuông (square)
+seventh	thứ bảy
+ix	số 9 La Mã
+minus	trừ, âm
+approximate	xấp xỉ
+quantitative	định lượng
+thickness	độ dày
+viii	số 8 La Mã
+cumulative	tích lũy
+shorter	ngắn hơn
+ppm	phần triệu (ppm)
+psi	pound trên inch vuông (áp suất)
+pct	phần trăm
+broader	rộng hơn
+estimation	sự ước lượng
+alot	nhiều (a lot, viết sai)
+decimal	thập phân
+mpg	dặm/gallon
+cubic	khối, lập phương
+longest	dài nhất
+variance	phương sai; sự chênh lệch
+numeric	thuộc số
+kw	kilowatt
+gage	thước đo (gauge)
+indices	các chỉ số
+blank	trống
+arc	cung tròn
+amber	hổ phách; màu hổ phách
+dimensional	thuộc chiều (3D…)
+bronze	đồng thiếc; màu đồng
+brunette	tóc nâu
+cube	hình lập phương
+ivory	ngà voi; màu ngà
+cylinder	hình trụ
+aqua	màu xanh nước biển
+metallic	ánh kim
+auburn	nâu đỏ (tóc)
+emerald	ngọc lục bảo
+sapphire	ngọc bích (xanh lam)
+vertex	đỉnh
+glow	ánh sáng rực; phát sáng
+jade	ngọc bích
+fuzzy	xù; mờ nhòe
+neon	đèn neon; khí neon
+redhead	người tóc đỏ
+creek	con lạch
+oak	cây sồi
+grove	lùm cây
+pine	cây thông
+clay	đất sét
+katrina	Katrina (tên bão)
+floral	thuộc hoa
+lotus	hoa sen
+maple	cây phong
+cedar	cây tuyết tùng
+oasis	ốc đảo
+prairie	đồng cỏ
+coral	san hô
+eclipse	nhật/nguyệt thực
+forestry	lâm nghiệp
+moisture	độ ẩm
+arctic	Bắc Cực
+wilderness	vùng hoang dã
+jungle	rừng rậm
+alpine	thuộc núi cao
+aurora	cực quang
+holly	cây nhựa ruồi
+reef	rạn san hô
+savannah	thảo nguyên xavan
+boulder	tảng đá lớn
+heath	bãi thạch nam
+vegetation	thảm thực vật
+aquatic	dưới nước
+brook	suối nhỏ
+watershed	lưu vực; bước ngoặt
+mold	nấm mốc; khuôn
+ozone	ôzôn
+reservoir	hồ chứa nước
+moss	rêu
+crest	đỉnh, chỏm; mào
+bloom	nở hoa
+oaks	cây sồi
+willow	cây liễu
+bouquet	bó hoa
+daisy	hoa cúc
+myrtle	cây sim
+groundwater	nước ngầm
+marsh	đầm lầy
+arbor	giàn cây
+fox	con cáo
+buffalo	con trâu
+tiger	con hổ
+zoo	sở thú
+deer	con hươu, nai
+beaver	con hải ly
+chicks	gà con
+veterinary	thú y
+doe	hươu cái, thỏ cái
+chick	gà con
+jaguar	báo đốm
+pest	sâu bọ, loài gây hại
+hawk	chim ưng
+kitty	mèo con
+ant	con kiến
+fin	vây cá
+penguin	chim cánh cụt
+bunny	thỏ con
+aquarium	bể cá, thủy cung
+turtle	con rùa
+pike	cá chó; giáo dài
+pie	bánh nướng nhân
+olive	quả ô liu
+mcdonald	McDonald's (chuỗi đồ ăn nhanh)
+berry	quả mọng
+nutritional	thuộc dinh dưỡng
+yeast	men
+carb	tinh bột (carbohydrate)
+walnut	quả óc chó
+vanilla	vani
+fatty	nhiều mỡ, béo
+lime	chanh xanh; vôi
+jean	vải jean
+womens	của phụ nữ
+thongs	dép xỏ ngón; quần lọt khe
+bikini	bikini
+nike	Nike (thương hiệu)
+tee	áo phông (T-shirt)
+ruby	hồng ngọc
+beads	hạt cườm
+pantyhose	quần tất
+gel	gel
+panties	quần lót nữ
+stockings	tất dài
+pendant	mặt dây chuyền
+adidas	Adidas (thương hiệu)
+ribbon	ruy băng
+thong	dép xỏ ngón; quần lọt khe
+satin	vải sa-tanh
+rouge	phấn hồng
+fleece	lông cừu; vải nỉ
+polyester	vải polyester
+jewel	đồ trang sức, đá quý
+velvet	nhung
+yarn	sợi len
+knit	đan
+knitting	việc đan len
+cologne	nước hoa nhẹ
+tape	băng dính; băng ghi
+wallpaper	giấy dán tường; hình nền
+holder	giá đỡ; người giữ
+wallpapers	giấy dán tường; hình nền
+den	hang; phòng riêng
+rod	thanh, que
+holders	giá đỡ; người nắm giữ
+basin	chậu; lưu vực
+toner	mực in; nước cân bằng da
+mat	tấm thảm chùi chân
+ceramic	gốm sứ
+stud	đinh tán; khuyên tai
+laundry	đồ giặt; tiệm giặt
+tub	bồn tắm
+decorative	để trang trí
+tile	ngói, gạch lát
+furnishings	đồ đạc nội thất
+porcelain	sứ
+tray	khay
+toolbox	hộp dụng cụ
+cooler	thùng giữ lạnh
+manor	trang viên
+burner	bếp đun; đầu đốt
+hose	ống mềm, vòi
+marble	đá cẩm thạch; bi
+sticker	nhãn dán
+cage	cái lồng
+lighter	bật lửa; nhẹ hơn
+pillow	cái gối
+apt	căn hộ (apt.); thích hợp
+drainage	hệ thống thoát nước
+casa	nhà (tiếng Tây Ban Nha)
+mats	thảm
+teddy	gấu bông
+dryer	máy sấy
+mixer	máy trộn
+wc	nhà vệ sinh (WC)
+washer	máy giặt; vòng đệm
+heater	máy sưởi
+cement	xi măng
+tiles	ngói, gạch lát
+hardwood	gỗ cứng
+asbestos	amiăng
+quilt	chăn bông
+cradle	cái nôi
+avenue	đại lộ
+ave	đại lộ (Ave.)
+tripadvisor	TripAdvisor (trang du lịch)
+metro	tàu điện ngầm
+honda	Honda (hãng xe)
+hilton	Hilton (khách sạn)
+toyota	Toyota (hãng xe)
+limousines	xe limousine
+dodge	né tránh; Dodge (hãng xe)
+bmw	BMW (hãng xe)
+diesel	dầu diesel
+chevrolet	Chevrolet (hãng xe)
+rv	xe nhà di động (RV)
+mercedes	Mercedes (hãng xe)
+nissan	Nissan (hãng xe)
+mitsubishi	Mitsubishi (hãng xe)
+marriott	Marriott (khách sạn)
+turbo	động cơ tăng áp
+yamaha	Yamaha (hãng xe)
+rider	người cưỡi, người đi xe
+jeep	xe jeep
+rover	người lang thang; xe tự hành
+audi	Audi (hãng xe)
+suzuki	Suzuki (hãng xe)
+chrysler	Chrysler (hãng xe)
+marina	bến du thuyền
+mazda	Mazda (hãng xe)
+volkswagen	Volkswagen (hãng xe)
+volvo	Volvo (hãng xe)
+maritime	thuộc hàng hải
+benz	Benz (hãng xe)
+hwy	đường cao tốc (Hwy)
+hull	thân tàu
+porsche	Porsche (hãng xe)
+ev	xe điện (EV)
+pontiac	Pontiac (hãng xe)
+gmc	GMC (hãng xe)
+harley	Harley (xe mô tô)
+cadillac	Cadillac (hãng xe)
+lexus	Lexus (hãng xe)
+expedia	Expedia (trang du lịch)
+ferrari	Ferrari (hãng xe)
+hyundai	Hyundai (hãng xe)
+quad	xe bốn bánh; bộ bốn
+riders	người cưỡi, người đi xe
+chassis	khung gầm xe
+mustang	ngựa hoang; Mustang (xe)
+bumper	cản xe
+chevy	Chevy (Chevrolet)
+navigator	hoa tiêu; trình điều hướng
+convertible	xe mui trần; chuyển đổi được
+flashers	đèn nháy
+subaru	Subaru (hãng xe)
+isbn	mã sách ISBN
+vol	tập (vol.)
+pp	trang (pp.)
+annotation	chú thích
+hardcover	bìa cứng
+glossary	bảng thuật ngữ
+appendix	phụ lục; ruột thừa
+cambridge	Cambridge (đại học)
+oxford	Oxford (đại học)
+tutorial	bài hướng dẫn
+tutorials	bài hướng dẫn
+hist	lịch sử (hist.)
+mit	MIT (Viện Công nghệ Massachusetts)
+intermediate	trung cấp
+hs	trung học (HS)
+bachelor	cử nhân; người độc thân
+enrollment	sự ghi danh, nhập học
+harvard	Harvard (đại học)
+quiz	câu đố, bài kiểm tra nhanh
+phd	tiến sĩ (PhD)
+bibliography	thư mục tham khảo
+berkeley	Berkeley (đại học)
+instructional	để giảng dạy
+stanford	Stanford (đại học)
+univ	đại học (univ.)
+fellowship	học bổng nghiên cứu; tình bằng hữu
+mba	thạc sĩ quản trị kinh doanh (MBA)
+registrar	phòng đào tạo; nhân viên đăng ký
+princeton	Princeton (đại học)
+geometry	hình học
+vocational	dạy nghề
+uc	Đại học California (UC)
+developmental	thuộc phát triển
+sociology	xã hội học
+britannica	Britannica (bách khoa toàn thư)
+howto	hướng dẫn cách làm
+algebra	đại số
+accreditation	sự kiểm định, công nhận
+cornell	Cornell (đại học)
+quizzes	câu đố, bài kiểm tra nhanh
+yale	Yale (đại học)
+beginners	người mới bắt đầu
+uni	đại học (khẩu ngữ)
+bibliographic	thuộc thư mục
+beginner	người mới bắt đầu
+learners	người học
+anthropology	nhân học
+grad	người tốt nghiệp
+introductory	nhập môn
+disciplinary	kỷ luật; thuộc ngành
+ebay	eBay (chợ trực tuyến)
+seller	người bán
+sellers	người bán
+ltd	công ty TNHH (Ltd)
+llc	công ty TNHH (LLC)
+affiliate	chi nhánh, đối tác liên kết
+admin	quản trị viên
+affiliates	chi nhánh, đối tác liên kết
+cvs	CVS (chuỗi nhà thuốc)
+wholesale	bán buôn
+hr	nhân sự (HR); giờ
+checkout	quầy thanh toán
+bureau	cục, văn phòng
+organisation	tổ chức
+consolidation	sự hợp nhất, củng cố
+ag	công ty cổ phần (Đức, AG); nông nghiệp
+siemens	Siemens (tập đoàn)
+organisations	tổ chức
+biz	kinh doanh (khẩu ngữ)
+maker	nhà sản xuất
+baker	thợ làm bánh
+rep	đại diện (representative)
+gm	tổng giám đốc (GM); General Motors
+crm	quản lý quan hệ khách hàng (CRM)
+makers	nhà sản xuất
+promotional	quảng bá, khuyến mãi
+florist	người bán hoa
+corp	tập đoàn (Corp.)
+advertisers	nhà quảng cáo
+bidder	người đấu giá
+dealtime	-
+temp	nhân viên thời vụ; nhiệt độ
+florists	người bán hoa
+ge	GE (General Electric)
+hewlett	Hewlett (hãng HP)
+bookstore	hiệu sách
+planner	người lập kế hoạch; sổ kế hoạch
+oem	nhà sản xuất thiết bị gốc (OEM)
+ecommerce	thương mại điện tử
+affiliated	liên kết
+plc	công ty cổ phần đại chúng (PLC)
+cv	sơ yếu lý lịch (CV)
+termination	sự chấm dứt; sa thải
+mart	chợ, siêu thị
+retailer	nhà bán lẻ
+collaborative	cộng tác
+expansys	-
+retailers	nhà bán lẻ
+realty	bất động sản
+mason	thợ nề
+pos	điểm bán hàng (POS)
+syndicate	tập đoàn, nghiệp đoàn
+advertiser	nhà quảng cáo
+pty	công ty TNHH (Úc, Pty)
+bizrate	-
+fisheries	ngư nghiệp
+kijiji	-
+butler	quản gia
+ppc	trả tiền mỗi lượt nhấp (PPC)
+reseller	đại lý bán lại
+guild	phường hội
+gmbh	công ty TNHH (Đức, GmbH)
+booth	gian hàng; buồng
+sku	mã hàng (SKU)
+kelkoo	-
+consortium	liên danh, tập đoàn
+treasurer	thủ quỹ
+vp	phó chủ tịch (VP)
+expo	triển lãm
+freelance	tự do (làm việc)
+realtors	người môi giới nhà đất
+consultancy	công ty tư vấn
+stakeholders	các bên liên quan
+promo	khuyến mãi
+dept	phòng, ban (dept.)
+exec	giám đốc điều hành (khẩu ngữ)
+trader	thương nhân
+realtor	người môi giới nhà đất
+llp	công ty hợp danh TNHH (LLP)
+cio	giám đốc công nghệ thông tin (CIO)
+cingular	-
+powerseller	người bán hàng lớn (eBay)
+qc	kiểm soát chất lượng (QC)
+usps	Bưu điện Mỹ (USPS)
+planners	người lập kế hoạch
+conf	hội nghị (conf.)
+auditor	kiểm toán viên
+mailman	người đưa thư
+movers	công ty chuyển nhà
+workflow	quy trình làm việc
+shepherd	người chăn cừu
+departmental	thuộc phòng ban
+eur	đồng euro (EUR)
+paypal	PayPal (ví điện tử)
+sterling	đồng bảng Anh; xuất sắc
+vat	thuế giá trị gia tăng (VAT)
+coupons	phiếu giảm giá
+payday	ngày lĩnh lương
+refinance	tái cấp vốn
+fy	năm tài chính (FY)
+gbp	bảng Anh (GBP)
+coupon	phiếu giảm giá
+holdings	cổ phần nắm giữ; tập đoàn
+fx	ngoại hối (FX)
+treasury	kho bạc
+cheapest	rẻ nhất
+cheaper	rẻ hơn
+mastercard	Mastercard (thẻ)
+taxation	sự đánh thuế
+rrp	giá bán lẻ đề xuất (RRP)
+nasdaq	Nasdaq (sàn chứng khoán)
+lenders	bên cho vay
+gdp	tổng sản phẩm quốc nội (GDP)
+lender	bên cho vay
+valuation	sự định giá
+insured	được bảo hiểm
+exemption	sự miễn (thuế…)
+rand	đồng rand (Nam Phi)
+gst	thuế hàng hóa và dịch vụ (GST)
+irs	Sở Thuế vụ Mỹ (IRS)
+listprice	giá niêm yết
+appropriations	khoản chi ngân sách
+tariff	thuế quan; biểu giá
+dow	chỉ số Dow Jones
+yen	đồng yên
+isa	tài khoản tiết kiệm miễn thuế (Anh)
+leu	đồng leu (Romania)
+vault	hầm, kho bạc
+vc	vốn mạo hiểm (VC)
+ira	tài khoản hưu trí cá nhân (IRA)
+disclaimer	lời từ chối trách nhiệm
+eu	Liên minh châu Âu (EU)
+census	cuộc điều tra dân số
+supreme	tối cao
+lincoln	Lincoln (tổng thống Mỹ)
+registry	cơ quan đăng ký; sổ đăng ký
+pursuant	theo, chiểu theo
+mp	nghị sĩ (MP)
+epa	Cơ quan Bảo vệ Môi trường Mỹ
+clinton	Clinton (tổng thống Mỹ)
+subsection	tiểu mục, khoản
+eligibility	tư cách hợp lệ, đủ điều kiện
+counsel	luật sư; lời khuyên
+federation	liên đoàn, liên bang
+republican	thuộc Đảng Cộng hòa; cộng hòa
+usc	Bộ luật Mỹ (U.S.C.)
+commonwealth	khối thịnh vượng chung
+democrats	đảng viên Đảng Dân chủ
+statutory	theo luật định
+litigation	sự kiện tụng
+voters	cử tri
+imperial	thuộc đế quốc
+advocacy	sự vận động, bênh vực
+governmental	thuộc chính phủ
+soviet	Xô Viết
+statute	đạo luật
+cfr	Bộ quy chuẩn liên bang Mỹ (CFR)
+saddam	Saddam (Hussein)
+statutes	đạo luật
+capitol	tòa nhà Quốc hội Mỹ
+subcommittee	tiểu ban
+colonial	thuộc địa
+stolen	bị đánh cắp
+cia	Cục Tình báo Trung ương Mỹ (CIA)
+republicans	đảng viên Đảng Cộng hòa
+disclaimers	lời từ chối trách nhiệm
+findlaw	-
+ada	Luật người khuyết tật Mỹ (ADA)
+plaintiff	nguyên đơn
+legally	một cách hợp pháp
+democrat	đảng viên Đảng Dân chủ
+dem	Đảng Dân chủ (viết tắt)
+fbi	Cục Điều tra Liên bang (FBI)
+pac	ủy ban hành động chính trị (PAC)
+fcc	Ủy ban Truyền thông Liên bang Mỹ
+oecd	Tổ chức Hợp tác và Phát triển Kinh tế (OECD)
+dui	lái xe khi say rượu (DUI)
+sheriff	cảnh sát trưởng (quận)
+usda	Bộ Nông nghiệp Mỹ
+wto	Tổ chức Thương mại Thế giới (WTO)
+emperor	hoàng đế
+malpractice	sơ suất nghề nghiệp
+nationally	trên toàn quốc
+waiver	sự miễn trừ
+secretariat	ban thư ký
+municipality	đô thị, thành phố tự trị
+westminster	Westminster (Quốc hội Anh)
+sen	thượng nghị sĩ (Sen.)
+chancellor	thủ tướng (Đức/Áo); hiệu trưởng
+yahoo	Yahoo (công ty)
+login	đăng nhập
+rss	RSS (nguồn tin web)
+faq	câu hỏi thường gặp
+microsoft	Microsoft
+url	địa chỉ web (URL)
+tech	công nghệ
+linux	Linux (hệ điều hành)
+wireless	không dây
+sony	Sony
+google	Google
+html	HTML (ngôn ngữ trang web)
+pdf	tệp PDF
+usr	người dùng (usr)
+com	đuôi .com
+homepage	trang chủ
+cnet	CNET (trang tin công nghệ)
+hp	HP (hãng máy tính); mã lực
+ip	địa chỉ IP; sở hữu trí tuệ
+nokia	Nokia
+amazon	Amazon; sông Amazon
+mac	máy Mac
+xml	XML (định dạng dữ liệu)
+java	Java (ngôn ngữ lập trình)
+usb	cổng USB
+php	PHP (ngôn ngữ lập trình)
+keywords	từ khóa
+msn	MSN
+dev	nhà phát triển (dev)
+os	hệ điều hành (OS)
+ringtones	nhạc chuông
+www	World Wide Web
+fi	-
+canon	Canon (hãng máy ảnh); quy tắc
+ibm	IBM
+keyword	từ khóa
+samsung	Samsung
+ipod	iPod
+motorola	Motorola
+xp	Windows XP
+computing	điện toán
+sitemap	sơ đồ trang web
+gamma	gamma (chữ Hy Lạp)
+lcd	màn hình LCD
+disc	đĩa
+pubmed	PubMed (thư viện y khoa)
+zoom	phóng to
+bytes	byte
+null	rỗng, vô hiệu
+gb	gigabyte (GB); nước Anh
+var	biến (var)
+font	phông chữ
+portal	cổng (thông tin)
+beta	bản thử nghiệm (beta)
+static	tĩnh
+dell	Dell (hãng máy tính)
+intel	Intel (hãng chip)
+matrix	ma trận
+cisco	Cisco (hãng mạng)
+bookmark	đánh dấu trang
+adobe	Adobe (hãng phần mềm)
+rom	bộ nhớ ROM
+panasonic	Panasonic
+permalink	liên kết cố định
+src	mã nguồn (src)
+trackback	liên kết dò ngược
+pda	thiết bị số cá nhân (PDA)
+dsl	đường truyền DSL
+webmaster	quản trị web
+dna	ADN
+diff	khác biệt (diff)
+sql	SQL (ngôn ngữ truy vấn)
+specs	thông số kỹ thuật
+javascript	JavaScript
+gps	định vị GPS
+gnu	GNU (phần mềm tự do)
+aol	AOL
+perl	Perl (ngôn ngữ lập trình)
+lib	thư viện (lib)
+cam	camera; cam (cơ khí)
+template	mẫu
+printable	in được
+mesh	lưới
+unix	Unix (hệ điều hành)
+ericsson	Ericsson
+bluetooth	Bluetooth
+explorer	nhà thám hiểm; trình duyệt
+mysql	MySQL (cơ sở dữ liệu)
+offline	ngoại tuyến
+converter	bộ chuyển đổi
+adapter	bộ chuyển đổi, bộ đổi nguồn
+node	nút (mạng)
+micro	vi mô, siêu nhỏ
+db	cơ sở dữ liệu (DB); đề-xi-ben
+ph	độ pH
+kernel	nhân (hệ điều hành); hạt
+lg	LG (hãng điện tử)
+avatar	ảnh đại diện
+iso	ISO (tiêu chuẩn)
+calculator	máy tính bỏ túi
+spyware	phần mềm gián điệp
+finder	người tìm; công cụ tìm
+const	hằng số (const)
+gateway	cổng vào
+cellular	di động; thuộc tế bào
+char	ký tự (char); cháy xém
+header	phần đầu trang
+cs	khoa học máy tính (CS)
+plasma	plasma; huyết tương
+voip	gọi thoại qua Internet (VoIP)
+nasa	NASA
+templates	mẫu
+tab	thẻ, tab
+router	bộ định tuyến
+css	CSS (định dạng trang web)
+toshiba	Toshiba
+uniprotkb	-
+controller	bộ điều khiển; kiểm soát viên
+unsubscribe	hủy đăng ký
+stainless	không gỉ
+sci	khoa học (sci.)
+pmid	-
+medline	MEDLINE (cơ sở dữ liệu y khoa)
+python	trăn; Python (ngôn ngữ lập trình)
+ftp	FTP (truyền tệp)
+hd	độ nét cao (HD)
+stereo	âm thanh nổi
+cache	bộ nhớ đệm
+oracle	nhà tiên tri; Oracle (công ty)
+voltage	điện áp
+gcc	GCC (trình biên dịch)
+ringtone	nhạc chuông
+asp	ASP (công nghệ web)
+dial	quay số; mặt đồng hồ
+apache	Apache (máy chủ web)
+debian	Debian (hệ điều hành)
+epson	Epson (hãng máy in)
+cpu	bộ xử lý (CPU)
+optimization	sự tối ưu hóa
+modem	modem
+vector	vectơ
+syntax	cú pháp
+ethernet	mạng Ethernet
+mercury	thủy ngân; sao Thủy
+graph	đồ thị
+firefox	Firefox (trình duyệt)
+vbulletin	-
+av	nghe nhìn (AV)
+wiki	wiki
+citysearch	-
+pci	khe PCI
+guestbook	sổ lưu bút
+mod	bản sửa đổi (mod)
+mpeg	MPEG (định dạng video)
+http	HTTP
+twiki	-
+shareware	phần mềm dùng thử
+configure	cấu hình
+thumbnail	ảnh thu nhỏ
+nova	sao mới (nova)
+api	giao diện lập trình (API)
+acrobat	diễn viên nhào lộn; Acrobat (phần mềm PDF)
+config	cấu hình
+lan	mạng nội bộ (LAN)
+nec	NEC (hãng điện tử)
+vista	quang cảnh; Windows Vista
+nikon	Nikon (hãng máy ảnh)
+rf	tần số vô tuyến (RF)
+fe	sắt (Fe)
+amp	bộ khuếch đại; ampe
+recorder	máy ghi âm; sáo dọc
+amd	AMD (hãng chip)
+functionality	chức năng
+compaq	Compaq (hãng máy tính)
+authentication	xác thực
+bandwidth	băng thông
+img	hình ảnh (img)
+rpm	vòng/phút (rpm)
+socket	ổ cắm; socket (mạng)
+mhz	megahertz
+meta	siêu, về chính nó (meta)
+analog	tương tự (analog)
+gnome	thần lùn; GNOME (giao diện Linux)
+ieee	Viện Kỹ sư Điện và Điện tử (IEEE)
+toolbar	thanh công cụ
+firewall	tường lửa
+struct	cấu trúc (struct)
+binary	nhị phân
+inkjet	in phun
+wizard	phù thủy; trình hướng dẫn
+peripherals	thiết bị ngoại vi
+antenna	ăng-ten
+lookup	tra cứu
+ion	ion
+ic	vi mạch (IC)
+xhtml	XHTML
+polyphonic	đa âm
+pentium	Pentium (chip Intel)
+quantum	lượng tử
+goto	lệnh nhảy (goto)
+pointer	con trỏ
+compatibility	khả năng tương thích
+netscape	Netscape (trình duyệt)
+cad	thiết kế bằng máy tính (CAD)
+tcp	giao thức TCP
+dir	thư mục (dir)
+valve	van
+flickr	Flickr (trang ảnh)
+freeware	phần mềm miễn phí
+ghz	gigahertz
+skype	Skype
+slideshow	trình chiếu ảnh
+tracker	thiết bị theo dõi
+headset	tai nghe có micro
+photoshop	Photoshop (phần mềm ảnh)
+rfc	tài liệu RFC (chuẩn Internet)
+seo	tối ưu hóa tìm kiếm (SEO)
+isp	nhà cung cấp Internet (ISP)
+jpg	ảnh JPG
+norton	Norton (phần mềm diệt virus)
+fusion	sự hợp nhất; nhiệt hạch
+ssl	bảo mật SSL
+proxy	ủy quyền; máy chủ proxy
+compression	sự nén
+encoding	mã hóa
+lycos	Lycos (công cụ tìm kiếm)
+ir	hồng ngoại (IR)
+zdnet	ZDNet (trang tin công nghệ)
+mozilla	Mozilla
+byte	byte
+locator	bộ định vị
+pixels	điểm ảnh
+saver	trình bảo vệ màn hình; người tiết kiệm
+macintosh	máy Macintosh
+projector	máy chiếu
+hacker	tin tặc
+hdtv	TV độ nét cao
+kodak	Kodak
+filename	tên tệp
+atomic	thuộc nguyên tử
+screenshots	ảnh chụp màn hình
+macro	vĩ mô; macro
+kde	KDE (giao diện Linux)
+signup	đăng ký
+vb	Visual Basic
+olympus	Olympus (hãng máy ảnh); núi Olympus
+spec	thông số kỹ thuật
+phpbb	phpBB (phần mềm diễn đàn)
+debug	gỡ lỗi
+ebook	sách điện tử
+newton	Newton (nhà vật lý); niutơn
+lt	-
+eq	bộ cân bằng âm (EQ); phương trình
+ebooks	sách điện tử
+composite	hỗn hợp, tổng hợp
+uv	tia cực tím (UV)
+utils	tiện ích (utils)
+phys	vật lý (phys.)
+antivirus	diệt virus
+membrane	màng
+chrome	mạ crôm; Chrome (trình duyệt)
+nav	điều hướng (nav)
+undefined	không xác định
+verizon	Verizon (nhà mạng)
+lambda	lambda (chữ Hy Lạp)
+silicon	silic
+petroleum	dầu mỏ
+electron	electron
+sys	hệ thống (sys)
+solaris	Solaris (hệ điều hành)
+icq	ICQ (phần mềm chat)
+encryption	mã hóa
+downloadable	tải về được
+scsi	chuẩn SCSI
+dns	hệ thống tên miền (DNS)
+thumbnails	ảnh thu nhỏ
+wordpress	WordPress
+foam	bọt; mút xốp
+tft	màn hình TFT
+jvc	JVC (hãng điện tử)
+unsigned	không dấu; chưa ký
+cgi	đồ họa máy tính (CGI)
+pixel	điểm ảnh
+gc	-
+ci	-
+macromedia	Macromedia (hãng phần mềm)
+nano	nano, siêu nhỏ
+compiler	trình biên dịch
+validation	sự xác nhận, kiểm tra hợp lệ
+bios	BIOS (máy tính)
+myspace	MySpace (mạng xã hội)
+theorem	định lý
+stylus	bút cảm ứng
+reload	tải lại
+mono	đơn (âm thanh mono)
+particles	hạt
+widescreen	màn ảnh rộng
+gsm	mạng di động GSM
+ddr	bộ nhớ DDR
+chem	hóa học (chem.)
+gif	ảnh GIF
+gpl	giấy phép GPL
+irc	kênh chat IRC
+particle	hạt
+configured	đã cấu hình
+amino	amino (axit amin)
+phi	phi (chữ Hy Lạp)
+inline	nội tuyến
+volt	vôn
+div	khối div (HTML)
+freebsd	FreeBSD (hệ điều hành)
+acer	Acer (hãng máy tính)
+sodium	natri
+proprietary	độc quyền
+avi	video AVI
+watt	oát
+ide	môi trường phát triển (IDE)
+cordless	không dây
+semiconductor	chất bán dẫn
+boolean	kiểu đúng/sai (boolean)
+identifier	mã định danh
+jpeg	ảnh JPEG
+ati	ATI (hãng card đồ họa)
+sim	thẻ SIM
+rna	ARN
+projectors	máy chiếu
+zope	-
+webshots	-
+genome	bộ gen
+msgid	-
+sap	nhựa cây; SAP (phần mềm)
+suse	SUSE (Linux)
+msgstr	-
+ict	công nghệ thông tin và truyền thông (ICT)
+disable	vô hiệu hóa
+screenshot	ảnh chụp màn hình
+symantec	Symantec (hãng bảo mật)
+hz	héc (Hz)
+ipaq	-
+watts	oát
+fujitsu	Fujitsu
+treo	-
+infrared	hồng ngoại
+wp	-
+powerpoint	PowerPoint
+dpi	điểm trên inch (dpi)
+gis	hệ thống thông tin địa lý (GIS)
+snapshot	ảnh chụp nhanh
+itunes	iTunes
+headphones	tai nghe
+viewpicture	-
+minolta	Minolta (hãng máy ảnh)
+gui	giao diện đồ họa (GUI)
+cg	đồ họa máy tính (CG)
+ascii	bảng mã ASCII
+href	liên kết (href)
+wifi	Wi-Fi
+endif	-
+lexmark	Lexmark (hãng máy in)
+hotmail	Hotmail
+tb	terabyte (TB); bệnh lao
+programmer	lập trình viên
+gba	Game Boy Advance
+screensaver	trình bảo vệ màn hình
+screensavers	trình bảo vệ màn hình
+sync	đồng bộ
+telephony	điện thoại học, hệ thống điện thoại
+graphical	thuộc đồ họa
+aerospace	hàng không vũ trụ
+shortcuts	phím tắt; đường tắt
+logitech	Logitech
+belkin	Belkin
+wav	tệp âm thanh WAV
+blackberry	quả mâm xôi đen; BlackBerry
+modular	theo mô-đun
+microphone	micro
+usgs	Cục Địa chất Mỹ (USGS)
+rca	RCA (hãng điện tử)
+mailto	-
+schema	lược đồ
+obj	đối tượng (obj)
+metadata	siêu dữ liệu
+floppy	đĩa mềm; mềm oặt
+aerial	trên không; ăng-ten
+erp	hoạch định nguồn lực doanh nghiệp (ERP)
+ui	giao diện người dùng (UI)
+vpn	mạng riêng ảo (VPN)
+geological	thuộc địa chất
+computational	thuộc tính toán
+enzyme	enzim
+amplifier	bộ khuếch đại
+titanium	titan
+shaft	trục; giếng (thang máy)
+recorders	máy ghi
+casio	Casio
+hitachi	Hitachi
+divx	video DivX
+extraction	sự chiết xuất
+calibration	sự hiệu chỉnh
+eval	đánh giá (eval)
+ping	kiểm tra kết nối (ping)
+flux	dòng chảy; thông lượng
+regression	hồi quy
+adsl	mạng ADSL
+induction	cảm ứng; sự nhập môn
+tuner	bộ dò kênh
+sagem	-
+eos	-
+catalyst	chất xúc tác
+vcr	đầu máy video (VCR)
+uri	định danh tài nguyên (URI)
+electro	điện (tiền tố); nhạc electro
+adaptor	bộ chuyển đổi
+nitrogen	nitơ
+xerox	Xerox; máy photocopy
+firewire	cổng FireWire
+nextel	-
+msie	trình duyệt Internet Explorer
+ccd	cảm biến CCD
+equilibrium	trạng thái cân bằng
+asus	Asus
+techrepublic	-
+io	vào/ra (I/O)
+js	JavaScript (JS)
+webpage	trang web
+nvidia	Nvidia
+motherboard	bo mạch chủ
+runtime	thời gian chạy
+focal	tiêu điểm
+hydraulic	thủy lực
+hash	băm; món thịt băm
+rotary	quay
+discrete	rời rạc
+kinase	kinase (enzim)
+pvc	nhựa PVC
+thinkpad	ThinkPad (máy tính)
+feof	-
+computed	được tính toán
+invision	-
+emacs	Emacs (trình soạn thảo)
+computation	sự tính toán
+sparc	-
+configuring	đang cấu hình
+token	mã thông báo; vật làm tin
+zinc	kẽm
+convergence	sự hội tụ
+basename	-
+valves	van
+optimize	tối ưu hóa
+namespace	không gian tên
+peripheral	ngoại vi
+changelog	nhật ký thay đổi
+alloy	hợp kim
+pgp	mã hóa PGP
+frontpage	trang nhất
+programmers	lập trình viên
+ntsc	chuẩn truyền hình NTSC
+apnic	-
+intranet	mạng nội bộ
+seq	trình tự (seq)
+wma	tệp âm thanh WMA
+looksmart	-
+oxide	ôxit
+acm	Hiệp hội Máy tính (ACM)
+playback	phát lại
+absorption	sự hấp thụ
+dsc	-
+neural	thần kinh
+ware	hàng hóa, đồ (kitchenware…)
+apollo	thần Apollo; tàu Apollo
+wan	mạng diện rộng (WAN); xanh xao
+gtk	-
+sanyo	Sanyo
+garmin	Garmin (thiết bị GPS)
+mrna	ARN thông tin (mRNA)
+toolkit	bộ công cụ
+dts	-
+qt	-
+organisms	sinh vật
+telescope	kính thiên văn
+cdna	ADN bổ sung (cDNA)
+soa	-
+smtp	giao thức gửi thư SMTP
+replication	sự sao chép, nhân bản
+refresh	làm mới
+firmware	phần sụn
+bool	kiểu boolean
+polymer	polime
+bbs	diễn đàn (BBS)
+adware	phần mềm quảng cáo
+cursor	con trỏ chuột
+compute	tính toán
+telecharger	tải về (tiếng Pháp)
+instrumentation	thiết bị đo; phối khí
+gzip	-
+ctrl	phím Ctrl
+theta	theta (chữ Hy Lạp)
+lightbox	hộp đèn; khung xem ảnh
+mediawiki	MediaWiki
+poker	bài poker
+pics	ảnh
+xbox	Xbox (máy chơi game)
+multimedia	đa phương tiện
+hentai	-
+pic	ảnh
+vhs	băng video VHS
+anime	phim hoạt hình Nhật
+recreation	giải trí
+collectibles	đồ sưu tầm
+disney	Disney
+playstation	PlayStation (máy chơi game)
+dolls	búp bê
+potter	thợ gốm; Harry Potter
+psp	máy chơi game PSP
+holdem	bài Texas hold'em
+lp	đĩa than (LP)
+dragon	con rồng
+nintendo	Nintendo
+vinyl	nhựa vinyl; đĩa than
+blackjack	bài xì dách
+memorabilia	kỷ vật
+brass	đồng thau; kèn đồng
+foto	ảnh (photo)
+showtimes	giờ chiếu
+manga	truyện tranh Nhật
+broadway	Broadway (sân khấu New York)
+animated	hoạt hình; sôi nổi
+bestsellers	sách bán chạy
+doll	búp bê
+intro	phần mở đầu
+roulette	trò cò quay
+fotos	ảnh
+britney	Britney (Spears, ca sĩ)
+gamecube	GameCube (máy chơi game)
+halloween	lễ Halloween
+carol	bài hát mừng Giáng sinh
+ep	đĩa nhạc ngắn (EP); tập phim
+cassette	băng cát-sét
+rap	nhạc rap; gõ
+madonna	Đức Mẹ; Madonna (ca sĩ)
+midi	MIDI (nhạc số)
+bingo	trò bingo
+mario	Mario (trò chơi)
+beatles	The Beatles (ban nhạc)
+gamespot	-
+photographic	thuộc nhiếp ảnh
+shakespeare	Shakespeare (nhà viết kịch)
+techno	nhạc techno
+elvis	Elvis (Presley, ca sĩ)
+chess	cờ vua
+oscar	giải Oscar
+playlist	danh sách phát
+rpg	trò chơi nhập vai (RPG)
+trivia	câu đố kiến thức; chuyện vặt
+gibson	Gibson (hãng đàn)
+sims	The Sims (trò chơi)
+indie	độc lập (nhạc, phim)
+playboy	tay ăn chơi
+reprints	bản in lại
+trance	trạng thái mê; nhạc trance
+disco	nhạc disco; vũ trường
+metallica	Metallica (ban nhạc)
+mardi	Mardi Gras (lễ hội)
+funk	nhạc funk
+gothic	kiểu gô-tích
+pokemon	Pokémon
+fairy	nàng tiên
+alto	giọng nữ trầm (alto)
+batman	Batman (Người Dơi)
+celebs	người nổi tiếng
+acrylic	acrylic (màu, nhựa)
+halo	vầng hào quang
+warcraft	Warcraft (trò chơi)
+vids	video
+shakira	Shakira (ca sĩ)
+doom	số phận bi thảm; diệt vong
+ensemble	dàn nhạc, nhóm biểu diễn
+ambient	xung quanh; nhạc ambient
+vampire	ma cà rồng
+dice	xúc xắc
+filme	phim (tiếng Đức/Bồ)
+samba	điệu samba
+marvel	điều kỳ diệu; Marvel (truyện tranh)
+mime	kịch câm
+performer	người biểu diễn
+characterization	sự khắc họa nhân vật
+mtv	kênh MTV
+simpsons	The Simpsons (phim hoạt hình)
+smithsonian	Viện Smithsonian (bảo tàng Mỹ)
+groove	rãnh; nhịp điệu
+circus	rạp xiếc
+phantom	bóng ma
+erotica	-
+sega	Sega (hãng game)
+barbie	búp bê Barbie
+evanescence	sự tan biến; Evanescence (ban nhạc)
+mambo	điệu mambo
+crossword	ô chữ
+wagner	Wagner (nhà soạn nhạc)
+nfl	giải bóng bầu dục Mỹ (NFL)
+par	ngang bằng; số gậy chuẩn (golf)
+nba	giải bóng rổ Mỹ (NBA)
+titans	người khổng lồ
+ncaa	Hiệp hội thể thao đại học Mỹ (NCAA)
+pe	giáo dục thể chất (PE)
+surf	lướt sóng
+mlb	giải bóng chày Mỹ (MLB)
+espn	kênh thể thao ESPN
+nhl	giải khúc côn cầu Mỹ (NHL)
+fc	câu lạc bộ bóng đá (FC)
+nascar	giải đua xe NASCAR
+relay	tiếp sức; chuyển tiếp
+recreational	để giải trí
+sox	Red Sox / White Sox (đội bóng chày)
+martial	thuộc võ thuật, quân sự
+polo	môn polo; áo polo
+standings	bảng xếp hạng
+chelsea	Chelsea (CLB bóng đá)
+scuba	lặn có bình dưỡng khí
+derby	trận derby; cuộc đua ngựa
+prix	giải đua (Grand Prix)
+softball	bóng mềm
+ko	hạ đo ván (KO)
+skating	trượt băng, trượt patin
+paintball	bắn súng sơn
+foul	phạm lỗi; hôi thối
+snowboard	ván trượt tuyết
+tel	điện thoại (Tel.)
+latin	tiếng Latin; Mỹ Latin
+cc	đồng gửi (CC); phân khối
+pr	quan hệ công chúng (PR)
+bbc	đài BBC
+weblog	blog
+fm	sóng FM
+bulletin	bản tin
+messenger	người đưa tin; ứng dụng nhắn tin
+wikipedia	Wikipedia
+blogger	người viết blog
+abc	bảng chữ cái; đài ABC
+digest	bản tóm tắt; tiêu hóa
+sms	tin nhắn SMS
+telecom	viễn thông
+deutsch	tiếng Đức
+herald	sứ giả; báo hiệu
+informational	mang tính thông tin
+reuters	hãng tin Reuters
+danish	tiếng Đan Mạch
+sender	người gửi
+syndication	phân phối nội dung
+cbs	đài CBS
+dialog	hộp thoại; cuộc đối thoại
+cnn	đài CNN
+hebrew	tiếng Do Thái
+tribune	diễn đàn; báo Tribune
+chronicles	biên niên sử
+mag	tạp chí (khẩu ngữ)
+ciao	chào (tiếng Ý)
+dm	tin nhắn riêng (DM)
+nickname	biệt danh
+grammar	ngữ pháp
+comm	truyền thông (comm.)
+bloggers	người viết blog
+obituaries	cáo phó
+transcription	bản phiên âm, chép lời
+alias	bí danh
+thesaurus	từ điển đồng nghĩa
+fwd	chuyển tiếp (Fwd)
+greetings	lời chào
+chronicle	biên niên sử
+weblogs	blog
+prefix	tiền tố
+vocabulary	từ vựng
+postings	bài đăng
+bloomberg	Bloomberg (hãng tin tài chính)
+italic	chữ nghiêng
+gazette	công báo
+smilies	biểu tượng cảm xúc
+nbc	đài NBC
+reprint	in lại
+flyer	tờ rơi
+pix	ảnh
+mic	micro
+forbes	tạp chí Forbes
+tamil	tiếng Tamil
+webcast	phát sóng trên web
+corpus	kho ngữ liệu
+translator	người dịch
+fort	pháo đài
+ak	súng AK; Alaska (AK)
+gi	lính Mỹ (GI)
+knight	hiệp sĩ
+shield	khiên; che chắn
+naval	thuộc hải quân
+nuke	vũ khí hạt nhân
+mil	quân sự (mil.)
+knights	hiệp sĩ
+armor	áo giáp
+holocaust	cuộc diệt chủng Holocaust
+ww	chiến tranh thế giới (WW)
+cannon	khẩu đại bác
+viking	người Viking
+christian	Cơ Đốc nhân
+bible	Kinh Thánh
+saint	thánh
+jesus	Chúa Giê-su
+christ	Chúa Ki-tô
+jewish	thuộc Do Thái
+catholic	Công giáo
+gospel	Phúc Âm; nhạc phúc âm
+islamic	thuộc Hồi giáo
+muslim	người Hồi giáo
+islam	đạo Hồi
+jews	người Do Thái
+divine	thiêng liêng
+chapel	nhà nguyện
+christians	Cơ Đốc nhân
+christianity	Cơ Đốc giáo
+baptist	tín đồ Báp-tít
+pope	Giáo hoàng
+genesis	nguồn gốc; Sáng Thế Ký
+spirituality	tâm linh
+trinity	Chúa Ba Ngôi; bộ ba
+om	Om (âm thiêng)
+testament	di chúc; Kinh Cựu/Tân Ước
+zen	Thiền
+muslims	người Hồi giáo
+saints	các thánh
+karma	nghiệp
+hindu	người theo Ấn Độ giáo
+theology	thần học
+luther	Luther (nhà cải cách tôn giáo)
+biblical	thuộc Kinh Thánh
+abraham	Abraham (tổ phụ)
+eden	vườn Địa Đàng
+nirvana	Niết Bàn
+salvation	sự cứu rỗi
+vatican	Vatican
+guru	bậc thầy
+moses	Moses (nhà tiên tri)
+yang	dương (âm dương)
+prophet	nhà tiên tri
+allah	Thánh Allah
+uk	Vương quốc Anh
+usa	Hoa Kỳ
+york	York (thành phố Anh); New York
+la	Los Angeles (LA)
+san	San (thánh, trong địa danh)
+america	nước Mỹ; châu Mỹ
+ca	California (CA)
+texas	bang Texas
+al	Alabama (AL); Al (tên)
+london	Luân Đôn
+washington	Washington
+california	bang California
+florida	bang Florida
+european	thuộc châu Âu
+ny	New York (NY)
+dc	Washington DC; dòng điện một chiều
+british	thuộc Anh
+zip	mã bưu chính (zip); khóa kéo
+virginia	bang Virginia
+asian	thuộc châu Á
+los	Los (Los Angeles)
+chicago	Chicago
+carolina	bang Carolina
+tx	Texas (TX)
+ma	Massachusetts (MA); mẹ
+fl	Florida (FL)
+il	Illinois (IL)
+pacific	Thái Bình Dương
+iraq	I-rắc
+boston	Boston
+las	Las (Las Vegas)
+az	Arizona (AZ)
+paris	Pa-ri
+ohio	bang Ohio
+jersey	áo đấu; New Jersey
+georgia	bang Georgia; nước Gruzia
+michigan	bang Michigan
+columbia	Columbia
+francisco	Francisco (San Francisco)
+colorado	bang Colorado
+african	thuộc châu Phi
+vegas	Las Vegas
+illinois	bang Illinois
+zealand	New Zealand
+nc	Bắc Carolina (NC)
+va	Virginia (VA)
+rd	đường (Rd)
+sc	Nam Carolina (SC)
+kansas	bang Kansas
+israel	Israel
+se	đông nam (SE)
+arizona	bang Arizona
+ga	Georgia (GA)
+pennsylvania	bang Pennsylvania
+mo	Missouri (MO)
+oregon	bang Oregon
+kong	Kong (Hồng Kông)
+houston	Houston
+ontario	Ontario (Canada)
+minnesota	bang Minnesota
+wa	Washington (WA)
+seattle	Seattle
+ct	Connecticut (CT)
+indiana	bang Indiana
+wisconsin	bang Wisconsin
+hawaii	Hawaii
+nj	New Jersey (NJ)
+atlanta	Atlanta
+dakota	bang Dakota
+massachusetts	bang Massachusetts
+diego	Diego (San Diego)
+hong	Hồng (Hồng Kông)
+ne	đông bắc (NE)
+iowa	bang Iowa
+maryland	bang Maryland
+dallas	Dallas
+alaska	Alaska
+netherlands	Hà Lan
+korea	Hàn Quốc / Triều Tiên
+austin	Austin
+toronto	Toronto
+missouri	bang Missouri
+mt	núi (Mt.); Montana
+philadelphia	Philadelphia
+miami	Miami
+tennessee	bang Tennessee
+oklahoma	bang Oklahoma
+sd	Nam Dakota (SD); thẻ SD
+austria	nước Áo
+singapore	Singapore
+delta	châu thổ; delta
+phoenix	phượng hoàng; Phoenix (thành phố)
+alabama	bang Alabama
+utah	bang Utah
+kentucky	bang Kentucky
+victoria	Victoria (bang Úc)
+orlando	Orlando
+maine	bang Maine
+sydney	Sydney
+louisiana	bang Louisiana
+mn	Minnesota (MN)
+irish	thuộc Ai-len
+tn	Tennessee (TN)
+sweden	Thụy Điển
+mississippi	sông/bang Mississippi
+connecticut	bang Connecticut
+jordan	Gioóc-đa-ni
+nevada	bang Nevada
+atlantic	Đại Tây Dương
+iran	I-ran
+costa	bờ biển (Costa Rica)
+belgium	Bỉ
+denver	Denver
+hampshire	Hampshire (New Hampshire)
+arkansas	bang Arkansas
+portland	Portland
+nh	New Hampshire (NH)
+montana	bang Montana
+manchester	Manchester
+idaho	bang Idaho
+ia	Iowa (IA)
+taiwan	Đài Loan
+caribbean	vùng Ca-ri-bê
+nebraska	bang Nebraska
+orleans	Orleans (New Orleans)
+rome	Rô-ma
+arab	người Ả Rập
+nw	tây bắc (NW)
+guinea	Ghi-nê
+vancouver	Vancouver
+pakistan	Pa-ki-xtan
+northwest	tây bắc
+baltimore	Baltimore
+ky	Kentucky (KY)
+charlotte	Charlotte
+norway	Na Uy
+vermont	bang Vermont
+pittsburgh	Pittsburgh
+denmark	Đan Mạch
+puerto	Puerto (Puerto Rico)
+delaware	bang Delaware
+sf	San Francisco (SF); khoa học viễn tưởng
+cleveland	Cleveland
+ut	Utah (UT)
+dutch	thuộc Hà Lan
+detroit	Detroit
+birmingham	Birmingham
+vietnam	Việt Nam
+malaysia	Ma-lai-xi-a
+philippines	Phi-líp-pin
+indonesia	In-đô-nê-xi-a
+berlin	Béc-lin
+tampa	Tampa
+ks	Kansas (KS)
+sw	tây nam (SW)
+roman	thuộc La Mã
+melbourne	Melbourne
+wyoming	bang Wyoming
+finland	Phần Lan
+columbus	Columbus
+nv	Nevada (NV)
+madison	Madison
+ridge	sống núi, dải đồi
+sierra	dãy núi
+rhode	Rhode Island
+scottish	thuộc Scotland
+richmond	Richmond
+sacramento	Sacramento
+nz	New Zealand (NZ)
+alberta	Alberta (Canada)
+cincinnati	Cincinnati
+closer	gần hơn
+dublin	Dublin
+kent	Kent (hạt của Anh)
+nsw	New South Wales (Úc)
+ukraine	U-crai-na
+rico	Rico (Puerto Rico)
+nashville	Nashville
+milwaukee	Milwaukee
+southwest	tây nam
+chile	Chi-lê
+sri	Sri (Sri Lanka)
+edinburgh	Edinburgh
+vt	Vermont (VT)
+iraqi	thuộc I-rắc
+amsterdam	Amsterdam
+ri	Rhode Island (RI)
+bulgaria	Bun-ga-ri
+gulf	vịnh
+tokyo	Tô-ky-ô
+afghanistan	Áp-ga-ni-xtan
+blvd	đại lộ (Blvd)
+cyprus	Síp
+wv	Tây Virginia (WV)
+cuba	Cu Ba
+bristol	Bristol
+continental	thuộc lục địa
+kenya	Kê-ni-a
+quebec	Quebec (Canada)
+lat	vĩ độ (lat.)
+swedish	thuộc Thụy Điển
+glasgow	Glasgow
+southeast	đông nam
+lebanon	Li-băng
+nyc	thành phố New York
+rio	Rio (de Janeiro)
+montreal	Montreal
+atlas	tập bản đồ
+rica	Rica (Costa Rica)
+minneapolis	Minneapolis
+memphis	Memphis
+ottawa	Ottawa
+peru	Pê-ru
+holland	Hà Lan
+romania	Ru-ma-ni
+canyon	hẻm núi
+durham	Durham
+township	thị trấn, xã
+jacksonville	Jacksonville
+israeli	thuộc Israel
+jamaica	Gia-mai-ca
+manhattan	Manhattan
+albany	Albany
+oakland	Oakland
+colombia	Cô-lôm-bi-a
+arabia	Ả Rập
+panama	Pa-na-ma
+indianapolis	Indianapolis
+athens	A-ten
+northeast	đông bắc
+yorkshire	Yorkshire
+croatia	Crô-a-ti-a
+venezuela	Vê-nê-xu-ê-la
+lanka	Lanka (Sri Lanka)
+norfolk	Norfolk
+delhi	Đê-li
+nepal	Nê-pan
+zimbabwe	Dim-ba-bu-ê
+barcelona	Barcelona
+moscow	Mát-xcơ-va
+palestinian	thuộc Palestine
+nigeria	Ni-giê-ri-a
+montgomery	Montgomery
+louisville	Louisville
+brooklyn	Brooklyn
+liverpool	Liverpool
+madrid	Madrid
+florence	Florence (Ý)
+kingston	Kingston
+luxembourg	Lúc-xăm-bua
+salem	Salem
+isle	hòn đảo
+spatial	thuộc không gian
+queensland	Queensland (Úc)
+leeds	Leeds
+raleigh	Raleigh
+vic	Victoria (Úc)
+beijing	Bắc Kinh
+brunswick	Brunswick
+hudson	sông Hudson
+calgary	Calgary
+newport	Newport
+prague	Praha
+bangladesh	Băng-la-đét
+iceland	Ai-xơ-len
+morocco	Ma-rốc
+springfield	Springfield
+congo	Công-gô
+glen	thung lũng hẹp
+botswana	Bốt-xoa-na
+newcastle	Newcastle
+norwegian	thuộc Na Uy
+honolulu	Honolulu
+malta	Man-ta
+omaha	Omaha
+dominican	Dominica
+chad	Sát
+rochester	Rochester
+vienna	Viên (Áo)
+bahamas	Ba-ha-ma
+hampton	Hampton
+salvador	El Salvador
+tanzania	Tan-da-ni-a
+venice	Venice
+estonia	E-xtô-ni-a
+namibia	Na-mi-bi-a
+ecuador	Ê-cu-a-đo
+samoa	Xa-moa
+cambodia	Cam-pu-chia
+lithuania	Lít-va
+essex	Essex
+slovenia	Xlô-ven-ni-a
+arlington	Arlington
+bolivia	Bô-li-vi-a
+kuwait	Cô-oét
+plymouth	Plymouth
+sudan	Xu-đăng
+americas	châu Mỹ
+latvia	Lát-vi-a
+guatemala	Goa-tê-ma-la
+bangkok	Băng Cốc
+brisbane	Brisbane
+manitoba	Manitoba (Canada)
+jerusalem	Giê-ru-sa-lem
+fiji	Phi-gi
+saskatchewan	Saskatchewan (Canada)
+geneva	Giơ-ne-vơ
+tucson	Tucson
+dayton	Dayton
+reno	Reno
+uganda	U-gan-đa
+perth	Perth
+syria	Xy-ri
+statewide	toàn bang
+auckland	Auckland
+geo	địa lý (tiền tố geo-)
+trinidad	Trinidad
+slovakia	Xlô-va-ki-a
+barbados	Bác-ba-đốt
+brussels	Brúc-xen
+charleston	Charleston
+shanghai	Thượng Hải
+scotia	Nova Scotia (Canada)
+troy	thành Troy
+ghana	Ga-na
+albuquerque	Albuquerque
+oriental	thuộc phương Đông
+windsor	Windsor
+zambia	Dăm-bi-a
+sussex	Sussex
+bosnia	Bô-xni-a
+brighton	Brighton
+za	Nam Phi (ZA)
+midwest	miền Trung Tây (Mỹ)
+lancaster	Lancaster
+bermuda	Bermuda
+wichita	Wichita
+uruguay	U-ru-goay
+latitude	vĩ độ
+midlands	miền Trung (Anh)
+welsh	thuộc xứ Wales
+haiti	Ha-i-ti
+petersburg	Petersburg
+belarus	Bê-la-rút
+providence	ý trời; Providence (thành phố)
+ethiopia	Ê-ti-ô-pi-a
+chester	Chester
+darwin	Darwin
+bali	Bali
+adelaide	Adelaide
+monaco	Mô-na-cô
+emirates	các tiểu vương quốc (UAE)
+belize	Bê-li-xê
+geographical	thuộc địa lý
+mozambique	Mô-dăm-bích
+sheffield	Sheffield
+wellington	Wellington
+bulgarian	thuộc Bun-ga-ri
+guam	Guam
+nam	Việt Nam (Nam, khẩu ngữ)
+boulevard	đại lộ
+armenia	Ác-mê-ni-a
+milan	Mi-lan
+finnish	thuộc Phần Lan
+mediterranean	Địa Trung Hải
+devon	Devon
+tunisia	Tuy-ni-di
+bahrain	Ba-ranh
+subdivision	sự chia nhỏ; khu dân cư
+honduras	Hôn-đu-rát
+hartford	Hartford
+nicaragua	Ni-ca-ra-goa
+mesa	cao nguyên đỉnh bằng
+borough	quận, khu tự quản
+surrey	Surrey
+highland	vùng cao
+macedonia	Ma-xê-đô-ni-a
+kazakhstan	Ca-dắc-xtan
+hawaiian	thuộc Hawaii
+qatar	Ca-ta
+cayman	Cayman (quần đảo)
+italiano	tiếng Ý
+bradford	Bradford
+peninsula	bán đảo
+lucia	Saint Lucia
+myanmar	Mi-an-ma
+somerset	Somerset
+antigua	Antigua
+nottingham	Nottingham
+madagascar	Ma-đa-gát-xca
+tobago	Tobago
+uzbekistan	U-dơ-bê-ki-xtan
+albania	An-ba-ni
+saturn	sao Thổ
+edmonton	Edmonton
+lexington	Lexington
+vernon	Vernon
+algeria	An-giê-ri
+cardiff	Cardiff
+cornwall	Cornwall
+leone	Sierra Leone
+mauritius	Mô-ri-xơ
+verde	Cape Verde
+lauderdale	Fort Lauderdale
+elevation	độ cao
+anaheim	Anaheim
+frontier	biên giới
+sao	São (São Paulo)
+munich	Munich
+oman	Ô-man
+azerbaijan	A-déc-bai-gian
+paraguay	Pa-ra-goay
+palestine	Palestine
+malawi	Ma-la-uy
+belfast	Belfast
+niagara	thác Niagara
+vietnamese	tiếng Việt; người Việt
+maui	đảo Maui (Hawaii)
+angola	Ăng-gô-la
+yemen	Y-ê-men
+internationally	trên phạm vi quốc tế
+newfoundland	Newfoundland (Canada)
+qld	Queensland (Úc)
+yukon	Yukon (Canada)
+rwanda	Ru-an-đa
+papua	Papua (New Guinea)
+burlington	Burlington
+kruger	Kruger (vườn quốc gia)
+aruba	Aruba
+dubai	Dubai
+fuji	núi Phú Sĩ
+bedford	Bedford
+tract	vùng đất; đường (tiêu hóa)
+senegal	Xê-nê-gan
+cove	vịnh nhỏ
+mumbai	Mumbai
+mongolia	Mông Cổ
+hamburg	Hamburg
+serbia	Xéc-bi
+guyana	Guy-a-na
+cameroon	Ca-mơ-run
+fairfield	Fairfield
+dover	Dover
+gibraltar	Gibraltar
+aberdeen	Aberdeen
+andorra	An-đô-ra
+alexandria	Alexandria
+brunei	Bru-nây
+slovak	thuộc Slovakia
+worcester	Worcester
+baghdad	Bát-đa
+hk	Hồng Kông (HK)
+concord	sự hòa hợp; Concord
+italia	nước Ý
+liberia	Li-bê-ri-a
+cork	nút bần; Cork (Ireland)
+mali	Ma-li
+yugoslavia	Nam Tư
+greensboro	Greensboro
+tulsa	Tulsa
+tahoe	hồ Tahoe
+deutschland	nước Đức
+niger	Ni-giê
+moldova	Môn-đô-va
+naples	Napoli
+newark	Newark
+paso	El Paso
+hometown	quê nhà
+persian	thuộc Ba Tư
+grenada	Grê-na-đa
+somalia	Xô-ma-li
+stockholm	Stockholm
+indonesian	thuộc Indonesia
+southampton	Southampton
+istanbul	Istanbul
+portsmouth	Portsmouth
+syracuse	Syracuse
+maldives	Man-đi-vơ
+antarctica	châu Nam Cực
+canberra	Canberra
+frankfurt	Frankfurt
+halifax	Halifax
+budapest	Budapest
+bhutan	Bu-tan
+liechtenstein	Liechtenstein
+longitude	kinh độ
+laos	Lào
+swaziland	Xoa-di-len
+shown	được cho thấy (show)
+trembl	-
+hung	đã treo (hang)
+struck	đã đánh (strike)
+lying	nằm; nói dối
+undertaken	đã đảm nhận (undertake)
+flip	lật
+gotten	đã có được (get)
+lit	được thắp sáng (light)
+licking	liếm
+recognised	được công nhận
+squirt	phun, xịt
+flex	uốn cong; gồng
+customise	tùy chỉnh
+flush	xả nước; đỏ mặt
+spank	đánh đòn
+cleanup	sự dọn dẹp
+mini	nhỏ, mini
+faster	nhanh hơn
+easier	dễ hơn
+greatest	vĩ đại nhất
+smaller	nhỏ hơn
+newest	mới nhất
+biggest	to nhất
+deluxe	sang trọng, cao cấp
+oldest	già nhất, lâu đời nhất
+sublime	tuyệt vời, siêu phàm
+proven	đã được chứng minh
+adjustable	điều chỉnh được
+resistant	chống chịu, kháng
+finest	tốt nhất
+stronger	mạnh hơn
+harder	khó hơn; cứng hơn
+hottest	nóng nhất
+actively	tích cực
+fastest	nhanh nhất
+analytical	phân tích
+wider	rộng hơn
+publicly	công khai
+safely	an toàn
+independently	độc lập
+mighty	hùng mạnh
+individually	riêng lẻ
+newer	mới hơn
+eternal	vĩnh cửu
+closest	gần nhất
+incomplete	chưa hoàn chỉnh
+deeper	sâu hơn
+infinite	vô hạn
+miniature	thu nhỏ
+epic	sử thi; hoành tráng
+arbitrary	tùy tiện
+explicitly	rõ ràng
+idle	nhàn rỗi
+swift	nhanh chóng
+manually	thủ công
+importantly	quan trọng là
+adaptive	thích ứng
+removable	tháo rời được
+funky	sôi động, độc đáo
+dim	mờ, lờ mờ
+bloody	đẫm máu
+forbidden	bị cấm
+optimum	tối ưu
+lone	đơn độc
+beautifully	đẹp đẽ
+safer	an toàn hơn
+smallest	nhỏ nhất
+c	chữ C
+e	chữ E
+s	chữ S
+x	chữ X
+n	chữ N
+b	chữ B
+t	chữ T
+d	chữ D
+m	chữ M
+r	chữ R
+p	chữ P
+f	chữ F
+l	chữ L
+w	chữ W
+o	chữ O
+g	chữ G
+h	chữ H
+v	chữ V
+john	John (tên riêng)
+k	chữ K
+y	chữ Y
+j	chữ J
+u	chữ U
+q	chữ Q
+ii	số 2 La Mã
+z	chữ Z
+porn	-
+david	David (tên riêng)
+pro	chuyên nghiệp; ủng hộ
+st	phố (St.); thánh (St.)
+michael	Michael (tên riêng)
+paul	Paul (tên riêng)
+robert	Robert (tên riêng)
+george	George (tên riêng)
+thomas	Thomas (tên riêng)
+smith	thợ rèn; Smith (họ)
+william	William (tên riêng)
+peter	Peter (tên riêng)
+est	thành lập (est.); giờ miền Đông Mỹ
+iii	số 3 La Mã
+md	bác sĩ (MD); Maryland
+multi	đa (tiền tố)
+int	quốc tế (int.); số nguyên
+incest	-
+xxx	-
+sub	phụ; người thay thế
+na	không áp dụng (N/A)
+milf	-
+cum	-
+hardcore	-
+po	-
+santa	ông già Noel
+di	-
+louis	Louis (tên riêng)
+bondage	-
+del	-
+ac	điều hòa (AC); dòng xoay chiều
+joe	Joe (tên riêng)
+im	tôi (I'm)
+ar	-
+porno	-
+sa	Nam Phi (SA)
+tits	-
+williams	Williams (tên riêng)
+jackson	Jackson (tên riêng)
+harry	Harry (tên riêng)
+da	-
+rw	-
+dave	Dave (tên riêng)
+du	-
+con	nhược điểm; lừa đảo
+frank	Frank (tên riêng)
+nt	-
+es	-
+fr	tiếng Pháp (fr)
+aa	-
+kelly	Kelly (tên riêng)
+andrew	Andrew (tên riêng)
+joseph	Joseph (tên riêng)
+brian	Brian (tên riêng)
+shemale	-
+davis	Davis (tên riêng)
+daniel	Daniel (tên riêng)
+hunter	thợ săn; Hunter (tên)
+ann	Ann (tên riêng)
+henry	Henry (tên riêng)
+ch	-
+dan	Dan (tên riêng)
+devel	phát triển (devel)
+rs	-
+voyeur	-
+alpha	alpha (chữ Hy Lạp)
+babes	-
+zum	-
+ss	-
+sexo	-
+ap	hãng tin AP
+nd	đuôi số thứ tự (2nd)
+op	ý kiến; phẫu thuật (op)
+acc	tài khoản (acc)
+interracial	-
+ce	-
+virgin	trinh nữ; nguyên sơ
+ab	-
+verzeichnis	danh mục (tiếng Đức)
+tm	nhãn hiệu (TM)
+sp	-
+babe	-
+blowjob	-
+epinions	-
+ds	-
+ea	mỗi cái (ea.)
+jennifer	Jennifer (tên riêng)
+antonio	Antonio (tên riêng)
+sarah	Sarah (tên riêng)
+clark	Clark (tên riêng)
+gary	Gary (tên riêng)
+ff	-
+dildo	-
+misc	linh tinh (misc.)
+alan	Alan (tên riêng)
+jason	Jason (tên riêng)
+jose	Jose (tên riêng)
+jane	Jane (tên riêng)
+kim	Kim (tên/họ)
+bruce	Bruce (tên riêng)
+br	-
+lo	-
+simon	Simon (tên riêng)
+moore	Moore (tên riêng)
+patrick	Patrick (tên riêng)
+barbara	Barbara (tên riêng)
+latina	-
+sexcam	-
+milfhunter	-
+mc	-
+alexander	Alexander (tên riêng)
+pearl	ngọc trai
+nick	Nick (tên riêng)
+beastiality	-
+anne	Anne (tên riêng)
+bio	tiểu sử (bio)
+upskirt	-
+milfs	-
+ryan	Ryan (tên riêng)
+blowjobs	-
+ba	cử nhân văn chương (BA)
+cr	-
+pg	trang (pg); phân loại phim PG
+ee	-
+marshall	Marshall (tên riêng)
+susan	Susan (tên riêng)
+alex	Alex (tên riêng)
+hamilton	Hamilton (tên riêng)
+lawrence	Lawrence (tên riêng)
+erotic	-
+livecam	-
+jay	Jay (tên riêng)
+er	ờ; phòng cấp cứu (ER)
+matthew	Matthew (tên riêng)
+jr	con (Jr.)
+bestiality	-
+anthony	Anthony (tên riêng)
+franklin	Franklin (tên riêng)
+morgan	Morgan (tên riêng)
+cumshot	-
+fetish	-
+andy	Andy (tên riêng)
+valentine	lễ Tình nhân; người yêu
+ken	Ken (tên riêng)
+su	-
+exp	hạn dùng (exp.)
+douglas	Douglas (tên riêng)
+christopher	Christopher (tên riêng)
+sr	cha (Sr.)
+jon	Jon (tên riêng)
+nr	-
+wayne	Wayne (tên riêng)
+harris	Harris (tên riêng)
+tiffany	Tiffany (tên riêng)
+larry	Larry (tên riêng)
+def	định nghĩa (def)
+li	-
+nl	Hà Lan (NL)
+postposted	-
+steven	Steven (tên riêng)
+greg	Greg (tên riêng)
+tr	-
+bb	-
+ron	Ron (tên riêng)
+russell	Russell (tên riêng)
+platinum	bạch kim
+org	tổ chức (.org)
+roger	Roger (tên riêng)
+lisa	Lisa (tên riêng)
+thompson	Thompson (tên riêng)
+nelson	Nelson (tên riêng)
+te	-
+sean	Sean (tên riêng)
+reg	đăng ký (reg)
+tion	-
+ebony	gỗ mun
+arthur	Arthur (tên riêng)
+ian	Ian (tên riêng)
+walker	người đi bộ; Walker (họ)
+ra	-
+gordon	Gordon (tên riêng)
+rc	điều khiển từ xa (RC)
+phil	Phil (tên riêng)
+simpson	Simpson (tên riêng)
+ec	-
+dicke	-
+kerry	Kerry (tên riêng)
+keith	Keith (tên riêng)
+linda	Linda (tên riêng)
+ross	Ross (tên riêng)
+anna	Anna (tên riêng)
+maria	Maria (tên riêng)
+rm	-
+jonathan	Jonathan (tên riêng)
+cf	so sánh (cf.)
+campbell	Campbell (tên riêng)
+urw	-
+wishlist	danh sách mong muốn
+jessica	Jessica (tên riêng)
+terry	Terry (tên riêng)
+orgy	-
+stewart	Stewart (tên riêng)
+xx	-
+jerry	Jerry (tên riêng)
+rt	-
+rick	Rick (tên riêng)
+cp	-
+laura	Laura (tên riêng)
+donald	Donald (tên riêng)
+fred	Fred (tên riêng)
+dd	-
+spanking	-
+tranny	-
+cumshots	-
+bukkake	-
+nutten	-
+latinas	-
+dv	-
+val	giá trị (val)
+tu	-
+lite	nhẹ (light)
+rr	-
+titten	-
+eng	tiếng Anh (Eng.)
+ef	-
+pierre	Pierre (tên riêng)
+jelsoft	-
+jp	Nhật Bản (JP)
+chi	khí (chi); chữ chi
+bt	-
+af	-
+sl	-
+hb	-
+tc	-
+gangbang	-
+killer	kẻ giết người
+fisher	ngư dân; Fisher (họ)
+dildos	-
+combo	combo, bộ kết hợp
+haven	nơi trú ẩn
+latex	cao su latex
+oclc	-
+juan	Juan (tên riêng)
+melissa	Melissa (tên riêng)
+cb	-
+gen	thế hệ (gen); thông tin
+untitled	không có tiêu đề
+turner	thợ tiện; Turner (họ)
+ti	-
+todd	Todd (tên riêng)
+omega	omega (chữ Hy Lạp)
+fw	chuyển tiếp (FW)
+doug	Doug (tên riêng)
+gs	-
+rogers	Rogers (tên riêng)
+aaa	-
+wanna	muốn (want to)
+monica	Monica (tên riêng)
+cole	Cole (tên riêng)
+lynn	Lynn (tên riêng)
+stanley	Stanley (tên riêng)
+oo	-
+bbw	-
+norman	Norman (tên riêng)
+ni	-
+murphy	Murphy (tên riêng)
+phillips	Phillips (tên riêng)
+asin	mã sản phẩm Amazon (ASIN)
+justin	Justin (tên riêng)
+tri	ba (tiền tố tri-)
+fs	-
+nn	-
+rachel	Rachel (tên riêng)
+ted	Ted (tên riêng)
+deviant	lệch chuẩn
+piss	-
+joel	Joel (tên riêng)
+yo	này! (chào)
+perry	Perry (tên riêng)
+benjamin	Benjamin (tên riêng)
+proc	quy trình (proc)
+dl	tải về (DL)
+luke	Luke (tên riêng)
+kenneth	Kenneth (tên riêng)
+comp	máy tính; vé mời (comp)
+alt	phím Alt; thay thế
+harrison	Harrison (tên riêng)
+ls	-
+julie	Julie (tên riêng)
+pete	Pete (tên riêng)
+janet	Janet (tên riêng)
+penn	Penn (đại học Pennsylvania)
+helen	Helen (tên riêng)
+lopez	Lopez (tên riêng)
+catherine	Catherine (tên riêng)
+upskirts	-
+chuck	Chuck (tên riêng)
+hon	ngài (Hon.); cưng (honey)
+dale	thung lũng; Dale (tên)
+cox	Cox (tên riêng)
+je	tôi (tiếng Pháp)
+lang	ngôn ngữ (lang)
+blair	Blair (tên riêng)
+slut	-
+sg	-
+victor	Victor (tên riêng)
+tommy	Tommy (tên riêng)
+oliver	Oliver (tên riêng)
+fa	-
+thomson	Thomson (tên riêng)
+lc	-
+lil	nhỏ (little)
+heather	Heather (tên riêng)
+josh	Josh (tên riêng)
+solomon	Solomon (tên riêng)
+cu	-
+ws	-
+powell	Powell (tên riêng)
+zoophilia	-
+bobby	Bobby (tên riêng)
+travesti	-
+stuart	Stuart (tên riêng)
+ali	Ali (tên riêng)
+np	-
+monroe	Monroe (tên riêng)
+vibrator	-
+jeremy	Jeremy (tên riêng)
+jo	-
+vibrators	-
+katie	Katie (tên riêng)
+dt	-
+christina	Christina (tên riêng)
+colin	Colin (tên riêng)
+mem	thành viên (mem)
+lauren	Lauren (tên riêng)
+ashley	Ashley (tên riêng)
+victorian	thời Victoria
+yn	-
+cruz	Cruz (tên riêng)
+starsmerchant	-
+wallace	Wallace (tên riêng)
+pmc	-
+ruth	Ruth (tên riêng)
+topless	-
+arnold	Arnold (tên riêng)
+stevens	Stevens (tên riêng)
+emily	Emily (tên riêng)
+squirting	-
+webster	Webster (tên riêng)
+meetup	buổi gặp mặt
+rec	giải trí (rec)
+sluts	-
+ampland	-
+prep	chuẩn bị (prep)
+pb	chì (Pb)
+shopzilla	-
+twinks	-
+oe	-
+pros	ưu điểm; dân chuyên nghiệp
+jd	cử nhân luật (JD)
+martha	Martha (tên riêng)
+celtic	thuộc người Celt
+jamie	Jamie (tên riêng)
+sara	Sara (tên riêng)
+hughes	Hughes (tên riêng)
+bitch	-
+jeffrey	Jeffrey (tên riêng)
+joan	Joan (tên riêng)
+watson	Watson (tên riêng)
+threesome	-
+bryan	Bryan (tên riêng)
+handjob	-
+transexuales	-
+myers	Myers (tên riêng)
+jc	-
+prostores	-
+dist	quận (dist.); khoảng cách
+swingers	-
+xnxx	-
+jacob	Jacob (tên riêng)
+randy	Randy (tên riêng)
+timothy	Timothy (tên riêng)
+thumbzilla	-
+pichunter	-
+thehun	-
+cameron	Cameron (tên riêng)
+carlos	Carlos (tên riêng)
+donna	Donna (tên riêng)
+andreas	Andreas (tên riêng)
+bdsm	-
+patricia	Patricia (tên riêng)
+eddie	Eddie (tên riêng)
+pd	sở cảnh sát (PD)
+prot	-
+klein	Klein (tên riêng)
+harvey	Harvey (tên riêng)
+tgp	-
+retro	hoài cổ
+leo	Leo (tên riêng)
+livesex	-
+gregory	Gregory (tên riêng)
+arg	-
+glenn	Glenn (tên riêng)
+worldsex	-
+wal	-
+burton	Burton (tên riêng)
+davidson	Davidson (tên riêng)
+ln	-
+roller	con lăn; tàu lượn
+nicole	Nicole (tên riêng)
+latino	người gốc Mỹ Latin
+buf	-
+ld	-
+sol	mặt trời; nốt sol
+transexual	-
+alfred	Alfred (tên riêng)
+mf	-
+carey	Carey (tên riêng)
+danny	Danny (tên riêng)
+rebecca	Rebecca (tên riêng)
+nu	-
+dp	-
+lloyd	Lloyd (tên riêng)
+ellis	Ellis (tên riêng)
+leonard	Leonard (tên riêng)
+oops	ối
+xi	số 11 La Mã
+ht	-
+raymond	Raymond (tên riêng)
+sullivan	Sullivan (tên riêng)
+julia	Julia (tên riêng)
+karl	Karl (tên riêng)
+amanda	Amanda (tên riêng)
+rh	-
+fg	-
+spencer	Spencer (tên riêng)
+ooo	-
+tyler	Tyler (tên riêng)
+masturbating	-
+henderson	Henderson (tên riêng)
+bk	-
+ellen	Ellen (tên riêng)
+visibility	tầm nhìn
+ste	-
+beverly	Beverly (tên riêng)
+duncan	Duncan (tên riêng)
+hart	Hart (tên riêng)
+bernard	Bernard (tên riêng)
+ment	-
+col	cột (col.); đèo
+floyd	Floyd (tên riêng)
+ronald	Ronald (tên riêng)
+dx	-
+sk	-
+nicholas	Nicholas (tên riêng)
+biol	sinh học (biol.)
+yu	-
+oc	-
+aj	-
+frederick	Frederick (tên riêng)
+une	một (tiếng Pháp)
+tex	-
+sublimedirectory	-
+poly	đa (tiền tố poly-)
+neo	tân (tiền tố neo-)
+cons	nhược điểm
+sonic	thuộc âm thanh
+nat	quốc gia (nat.)
+tp	giấy vệ sinh (TP)
+jm	-
+holmes	Holmes (tên riêng)
+loc	vị trí (loc)
+shaw	Shaw (tên riêng)
+cn	Trung Quốc (CN)
+newbie	người mới
+bradley	Bradley (tên riêng)
+judy	Judy (tên riêng)
+milton	Milton (tên riêng)
+sandra	Sandra (tên riêng)
+gras	Mardi Gras
+ver	phiên bản (ver)
+rn	y tá (RN)
+rim	vành
+dis	-
+andale	-
+kay	Kay (tên riêng)
+ser	-
+tier	tầng, bậc
+earl	bá tước
+diane	Diane (tên riêng)
+andrea	Andrea (tên riêng)
+bailey	Bailey (tên riêng)
+eugene	Eugene (tên riêng)
+bennett	Bennett (tên riêng)
+joshua	Joshua (tên riêng)
+grande	lớn
+armstrong	Armstrong (tên riêng)
+una	một (tiếng Tây Ban Nha)
+christine	Christine (tên riêng)
+clarke	Clarke (tên riêng)
+marilyn	Marilyn (tên riêng)
+claire	Claire (tên riêng)
+carroll	Carroll (tên riêng)
+foo	-
+bm	-
+sig	chữ ký (sig)
+helena	Helena (tên riêng)
+marion	Marion (tên riêng)
+str	chuỗi (str); phố
+betty	Betty (tên riêng)
+shemales	-
+lucas	Lucas (tên riêng)
+harper	Harper (tên riêng)
+marcus	Marcus (tên riêng)
+tar	nhựa đường
+rj	-
+soc	xã hội (soc.)
+nudist	-
+diana	Diana (tên riêng)
+lindsay	Lindsay (tên riêng)
+ka	-
+voyeurweb	-
+pamela	Pamela (tên riêng)
+andrews	Andrews (tên riêng)
+jesse	Jesse (tên riêng)
+brandon	Brandon (tên riêng)
+winston	Winston (tên riêng)
+gratuit	miễn phí (tiếng Pháp)
+wang	Wang (họ Vương)
+rp	nhập vai (RP)
+thanksgiving	lễ Tạ ơn
+hopkins	Hopkins (tên riêng)
+tba	sẽ thông báo sau (TBA)
+cohen	Cohen (tên riêng)
+sie	họ, bà (tiếng Đức)
+kathy	Kathy (tên riêng)
+chen	Chen (họ Trần)
+emma	Emma (tên riêng)
+eva	Eva (tên riêng)
+hc	-
+fp	-
+bon	tốt (tiếng Pháp)
+jj	-
+chan	Chan (họ Trần)
+beth	Beth (tên riêng)
+len	độ dài (len)
+kai	Kai (tên riêng)
+reynolds	Reynolds (tên riêng)
+dom	-
+jill	Jill (tên riêng)
+harold	Harold (tên riêng)
+nathan	Nathan (tên riêng)
+rl	-
+gl	chúc may mắn (GL)
+richardson	Richardson (tên riêng)
+dh	-
+ro	-
+df	-
+acdbentity	-
+lucy	Lucy (tên riêng)
+hans	Hans (tên riêng)
+zshops	-
+worldcat	WorldCat (thư mục thư viện)
+leslie	Leslie (tên riêng)
+deutsche	thuộc Đức
+ana	Ana (tên riêng)
+monte	Monte (núi)
+luis	Luis (tên riêng)
+transsexual	-
+ez	dễ (easy)
+strand	sợi; bờ biển
+pf	-
+uw	-
+eau	nước (tiếng Pháp)
+bd	-
+gore	máu me
+bangbus	-
+coleman	Coleman (tên riêng)
+hugh	Hugh (tên riêng)
+jake	Jake (tên riêng)
+palmer	Palmer (tên riêng)
+muze	-
+hh	-
+astrology	chiêm tinh học
+supplemental	bổ sung
+annie	Annie (tên riêng)
+derek	Derek (tên riêng)
+fd	-
+bo	-
+avon	Avon (sông; hãng mỹ phẩm)
+peterson	Peterson (tên riêng)
+asn	-
+shannon	Shannon (tên riêng)
+walt	Walt (tên riêng)
+wm	-
+pk	-
+knowledgestorm	-
+dana	Dana (tên riêng)
+curtis	Curtis (tên riêng)
+scout	hướng đạo sinh; trinh sát
+inf	-
+validity	hiệu lực, tính hợp lệ
+handjobs	-
+jenny	Jenny (tên riêng)
+wb	-
+sn	-
+dk	-
+stephanie	Stephanie (tên riêng)
+findarticles	-
+louise	Louise (tên riêng)
+kenny	Kenny (tên riêng)
+owen	Owen (tên riêng)
+issn	mã ISSN (tạp chí)
+reliance	sự phụ thuộc, tin cậy
+singh	Singh (họ, Ấn Độ)
+gilbert	Gilbert (tên riêng)
+sas	-
+fu	-
+mysimon	-
+angela	Angela (tên riêng)
+organised	có tổ chức
+vsnet	-
+wn	-
+liz	Liz (tên riêng)
+sv	-
+nudity	sự khỏa thân
+zu	-
+laden	chất đầy
+edgar	Edgar (tên riêng)
+boc	-
+dg	-
+pierce	Pierce (tên riêng)
+allan	Allan (tên riêng)
+vg	-
+leon	Leon (tên riêng)
+dame	quý bà
+fo	-
+sally	Sally (tên riêng)
+tracy	Tracy (tên riêng)
+tmp	tạm (tmp)
+calvin	Calvin (tên riêng)
+ul	-
+ol	-
+pn	-
+wendy	Wendy (tên riêng)
+mu	-
+ala	-
+reid	Reid (tên riêng)
+wt	trọng lượng (wt)
+robertson	Robertson (tên riêng)
+penetration	-
+belle	người đẹp
+rosa	Rosa (tên riêng)
+mv	video ca nhạc (MV)
+cindy	Cindy (tên riêng)
+lolita	-
+rb	-
+upc	mã vạch (UPC)
+mh	-
+crawford	Crawford (tên riêng)
+griffin	Griffin (tên riêng)
+blah	vân vân, blah blah
+preston	Preston (tên riêng)
+cunt	-
+tions	-
+enb	-
+gg	-
+og	-
+destiny	số phận
+lafayette	Lafayette
+jackie	Jackie (tên riêng)
+adrian	Adrian (tên riêng)
+gd	-
+kinda	hơi, kiểu như (kind of)
+dylan	Dylan (tên riêng)
+burke	Burke (tên riêng)
+kyle	Kyle (tên riêng)
+clara	Clara (tên riêng)
+bw	-
+mj	-
+garcia	Garcia (tên riêng)
+johns	Johns (tên riêng)
+lf	-
+ata	-
+bufing	-
+julian	Julian (tên riêng)
+pam	Pam (tên riêng)
+wesley	Wesley (tên riêng)
+stan	Stan (tên riêng)
+sbjct	-
+demographic	nhân khẩu học
+mai	-
+springer	Springer (nhà xuất bản)
+logan	Logan (tên riêng)
+abu	-
+ty	cảm ơn (ty)
+lance	cây giáo; Lance (tên)
+sherman	Sherman (tên riêng)
+cj	-
+hansen	Hansen (tên riêng)
+caroline	Caroline (tên riêng)
+casey	Casey (tên riêng)
+lou	Lou (tên riêng)
+elliott	Elliott (tên riêng)
+fraser	Fraser (tên riêng)
+aw	ôi
+tf	-
+pj	đồ ngủ (PJ)
+cw	-
+wr	-
+rg	-
+bl	-
+blake	Blake (tên riêng)
+dee	Dee (tên riêng)
+travis	Travis (tên riêng)
+wx	thời tiết (wx)
+mae	Mae (tên riêng)
+mel	Mel (tên riêng)
+feat	kỳ công; có sự tham gia (feat.)
+gerald	Gerald (tên riêng)
+mariah	Mariah (tên riêng)
+sic	nguyên văn (sic)
+joyce	Joyce (tên riêng)
+bg	-
+deborah	Deborah (tên riêng)
+marco	Marco (tên riêng)
+gabriel	Gabriel (tên riêng)
+cir	-
+isaac	Isaac (tên riêng)
+erik	Erik (tên riêng)
+hu	-
+mia	Mia (tên riêng)
+collectible	đáng sưu tầm
+greene	Greene (tên riêng)
+keno	trò keno
+carlo	Carlo (tên riêng)
+bryant	Bryant (tên riêng)
+voyuer	-
+ru	-
+carmen	Carmen (tên riêng)
+meyer	Meyer (tên riêng)
+wu	-
+lu	-
+dat	-
+kurt	Kurt (tên riêng)
+roland	Roland (tên riêng)
+huntington	Huntington (tên riêng)
+beastality	-
+michel	Michel (tên riêng)
+notre	của chúng tôi (tiếng Pháp)
+lm	-
+kirk	Kirk (tên riêng)
+cho	Cho (tên riêng)
+wiley	Wiley (tên riêng)
+johnston	Johnston (tên riêng)
+intl	quốc tế (intl)
+morrison	Morrison (tên riêng)
+cz	Séc (CZ)
+conceptual	thuộc khái niệm
+hl	-
+ob	-
+hugo	Hugo (tên riêng)
+newman	Newman (tên riêng)
+ricky	Ricky (tên riêng)
+robbie	Robbie (tên riêng)
+rabbit	con thỏ
+duck	con vịt
+horn	sừng; còi xe
+bat	con dơi; gậy (bóng chày)
+bear	con gấu; chịu đựng
+bears	con gấu; chịu đựng
+seal	hải cầu; con dấu
+lion	sư tử
+buck	hươu đực; đô la (khẩu ngữ)
+bass	cá vược; âm trầm
+pike	cá chó
+bugs	côn trùng; lỗi (máy tính)
+wing	cánh
+cow	con bò cái
+cattle	gia súc (bò)
+breeding	sự chăn nuôi, nhân giống
+mating	sự giao phối
+und	và (tiếng Đức)
+cos	vì (because); hàm cos
+med	y tế (med)
+yrs	năm (years)
+ups	UPS (chuyển phát); bộ lưu điện
+usd	đô la Mỹ (USD)
+aud	đô la Úc (AUD)
+pcs	cái, chiếc (pcs); máy tính
+tvs	tivi
+dos	DOS (hệ điều hành); điều nên làm
+cms	hệ quản trị nội dung (CMS)
+ips	địa chỉ IP
+ids	mã định danh (ID)
+cds	đĩa CD
+vid	video
+mls	-
+ads	quảng cáo
+dod	Bộ Quốc phòng Mỹ (DoD)
+aus	nước Úc (Aus)
+going	đi; sắp (be going to)
+goes	đi
+mid	giữa
+des	-
+les	-
+res	độ phân giải (res)
+ins	-
+ons	-
+mas	-
+eds	-
+pas	-
+cas	-
+ind	-
