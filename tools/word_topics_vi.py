@@ -16,6 +16,27 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PAGE = ROOT / "docs/tools/word-families-by-topic.html"
 OWN = ROOT / "tools/data/topic_words_vi.tsv"
+SRC = ROOT / "tools/data/topic_words_src.json"   # danh sách gốc 10.000 từ (trước khi lọc)
+VN = re.compile(r"[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]", re.I)
+DROP = set("wv nc sd sf hong sao kong lanka rica puerto los las francisco diego orleans ma dc usc cfr ada dem uc usps irs usgs ncaa dod smithsonian pokemon madonna acm ieee hdtv xerox olympus canon hp amazon newton".split())
+NAME = re.compile(r"^[A-Z][\w']*(?: [A-Z][\w']*)? \((?:tên|họ)[^)]*\);\s*")   # "Mike (tên nam); micro" → "micro"
+COUNTRY = set("singapore israel iraq cuba chile peru nepal kenya brunei monaco liechtenstein andorra".split())
+
+
+def drop(w, v):
+    """Bỏ khỏi trang: từ rác / thô tục (nghĩa trống) và tên riêng (người, thương hiệu, thành phố, bang…); giữ tên nước."""
+    if not v:
+        return True
+    if w in DROP:
+        return True
+    if w in COUNTRY:
+        return False
+    out = re.sub(r"\([^)]*\)", "", v).strip()
+    if re.match(r"bang [A-Z]", out):
+        return True
+    if VN.search(out) or re.search(r"\w-\w", out) or re.search(r"(^|[;,]\s*)[a-zđ]", out):
+        return False
+    return True
 RE_DATA = re.compile(r'(<script id="data" type="application/json">)([\s\S]*?)(</script>)')
 
 IRR = {"was": "be", "were": "be", "been": "be", "am": "be", "is": "be", "are": "be", "being": "be", "has": "have", "had": "have",
@@ -40,6 +61,8 @@ def load_known():
     def put(k, v):
         k = k.strip().lower()
         v = (v or "").strip()
+        if v.split(";")[0].isupper():
+            v = v.split(";")[0].lower() + (";" + v.split(";", 1)[1] if ";" in v else "")   # "KHẨN CẤP; …" → "khẩn cấp; …"
         if len(v) > 1 and v[0].isupper() and v[1].islower():
             v = v[0].lower() + v[1:]          # "Cá" → "cá"
         if k and v and v.strip("-– ") and k not in M:
@@ -77,7 +100,7 @@ def short(v, n=60):
 def bases(w):
     if w in IRR:
         yield IRR[w]
-    for suf, rep in (("ies", "y"), ("ied", "y"), ("es", ""), ("s", ""), ("ed", "e"), ("ed", ""), ("d", ""), ("ing", "e"),
+    for suf, rep in (("ies", "y"), ("ied", "y"), ("s", ""), ("es", ""), ("ed", "e"), ("ed", ""), ("d", ""), ("ing", "e"),
                      ("ing", "")):
         if w.endswith(suf) and len(w) - len(suf) + len(rep) >= 3:
             b = w[: -len(suf)] + rep
@@ -89,7 +112,9 @@ def bases(w):
 def main():
     html = PAGE.read_text(encoding="utf-8")
     m = RE_DATA.search(html)
-    T = json.loads(m.group(2))
+    if not SRC.exists():
+        SRC.write_text(json.dumps([dict(name=t["name"], words=t["words"]) for t in json.loads(m.group(2))], ensure_ascii=False), encoding="utf-8")
+    T = json.loads(SRC.read_text(encoding="utf-8"))
     own = {}
     if OWN.exists():
         for l in OWN.read_text(encoding="utf-8").splitlines():
@@ -101,7 +126,7 @@ def main():
     def mean(w):
         k = w.lower()
         if k in own:
-            return "" if own[k] == "-" else own[k]
+            return "" if own[k] == "-" else NAME.sub("", own[k])
         if k in M:
             return short(M[k])
         for b in bases(k):
@@ -118,9 +143,10 @@ def main():
             v = mean(w)
             if v is None:
                 miss.append((t["name"], w)); v = ""
-            vi.append(v)
-            n += bool(v)
-        t["vi"] = vi
+            vi.append(re.sub(r";\s*[A-Z][\w']* \((?:tên|họ)[^)]*\)", "", NAME.sub("", v)))   # bỏ phần "Tên (tên/họ)" trong nghĩa
+        keep = [i for i, w in enumerate(t["words"]) if "--missing" in sys.argv or not drop(w.lower(), vi[i])]
+        t["words"], t["vi"] = [t["words"][i] for i in keep], [vi[i] for i in keep]
+        t["count"] = len(keep)
     if "--missing" in sys.argv:
         for tn, w in miss:
             print(tn + "\t" + w)
@@ -129,7 +155,7 @@ def main():
     data = json.dumps(T, ensure_ascii=False)
     html = html[: m.start(2)] + data + html[m.end(2):]
     PAGE.write_text(html, encoding="utf-8")
-    print("có nghĩa: %d / %d · thiếu %d" % (n, sum(len(t["words"]) for t in T), len(miss)))
+    print("giữ %d từ (đã bỏ rác + tên riêng) · thiếu nghĩa %d" % (sum(len(t["words"]) for t in T), len(miss)))
 
 
 if __name__ == "__main__":
