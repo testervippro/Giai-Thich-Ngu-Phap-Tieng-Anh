@@ -109,6 +109,7 @@
       <select id="flt" aria-label="Lọc từ mục Oxford" title="Oxford: chỉ hiện từ mục có trong Danh sách từ vựng TOEIC + IELTS + Oxford">
         <option value="">Mọi từ mục</option><option value="16">Có trong Danh sách từ vựng (TOEIC + IELTS + Oxford)</option></select>
       <select id="cefr" aria-label="Cấp CEFR (Oxford 3000/5000)"><option value="">Mọi cấp</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option></select>
+      <button class="btn" id="clipBtn" title="4500 / TOEIC / Phrasal verbs: chỉ hiện cụm bấm 🎬 ra video người thật nói">🎬 Chỉ cụm có clip</button>
       <button class="btn on" id="exBtn" title="Phrasal verbs: hiện câu ví dụ">💬 Ví dụ</button>
       <button class="btn" id="formBtn" title="Oxford: Dạng cụm = ghép từ với collocate (absorb quickly); Dạng từ điển = như sách">📋 Dạng cụm</button>
     </div>
@@ -130,6 +131,7 @@
 <script src="../assets/clip-player.js?v=10"></script>
 <script src="pv-ciu-data.js"></script>
 <script src="colloc/index.js"></script>
+<script src="colloc/clip-has.js"></script>
 <script>
 (() => {
   "use strict";
@@ -137,7 +139,7 @@
   const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/[’‘]/g, "'");
   const ls = { get(k,d){ try{ const v = localStorage.getItem(k); return v==null ? d : JSON.parse(v); }catch(e){ return d; } }, set(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} } };
-  const st = Object.assign({ tab:'all', ex:true, flt:'', cefr:'', letter:'a', topic:0, open:'', form:'phrase' }, ls.get('collocHub', {}));
+  const st = Object.assign({ tab:'all', ex:true, onlyClip:false, flt:'', cefr:'', letter:'a', topic:0, open:'', form:'phrase' }, ls.get('collocHub', {}));
   const save = () => ls.set('collocHub', st);
   if (!['', '16'].includes(String(st.flt))) st.flt = '';   // bỏ giá trị lọc cũ (bản trước có nhiều lựa chọn hơn)
   const C = window.COLLOC || { ox:[], c45:[], topics:[] };
@@ -179,6 +181,10 @@
   };
   const say = t => `<button class="say" data-t="${esc(String(t).replace(/[()]/g, '').replace(/\bsth\b/g, 'something').replace(/\bsb\b/g, 'somebody'))}" title="Nghe">🔊</button>`;
   // 🎬 người bản xứ nói cụm này (assets/clip-player.js — kho clip từ phụ đề YouTube); Ctrl/⌘ + bấm: tìm trên YouTube
+  const CH = window.CLIPHAS || null;
+  const hasClip = t => !CH || CH.has(window.ClipPlayer ? ClipPlayer.clean(t) : t);
+  const okC = r => !st.onlyClip || hasClip(r.p);
+  const pvOk = d => !st.onlyClip || hasClip(d.pv) || d.c.some(c => hasClip(c[0]));
   const clip = t => { const q = window.ClipPlayer ? ClipPlayer.clean(t) : t; return `<a class="clipb" data-clip="${esc(q)}" href="${esc('https://www.youtube.com/results?search_query=' + encodeURIComponent('"' + q + '"'))}" target="_blank" rel="noopener" title="Xem người bản xứ nói “${esc(q)}”">🎬</a>`; };
 
   // ---- dạng cụm: ghép từ mục với collocate theo nhãn nhóm (absorb + quickly → "absorb quickly")
@@ -238,7 +244,7 @@
   const BK = { int:'INT', adv:'ADV' };
   function pvCard(d, qs) {
     return `<section class="card ${d.t}"><div class="h">${say(d.pv)}${clip(d.pv)}<span class="w">${hiQ(d.pv, qs)}</span><span class="kind">${d.t === 'pv' ? 'phrasal verb' : 'động từ + giới từ'}</span><span class="vi">${hiQ(d.vi, qs)}</span></div>
-      <ul class="cols">${d.c.map(c => `<li>${say(c[0])}${clip(c[0])}<b>${hiQ(c[0], qs)}</b><span class="src"><i>${BK[c[1]]}</i> Unit ${c[2].join(', ')}${c[3] ? ' · ' + esc(c[3]) : ''}</span></li>`).join('')}</ul>
+      <ul class="cols">${d.c.filter(c => !st.onlyClip || hasClip(c[0])).map(c => `<li>${say(c[0])}${clip(c[0])}<b>${hiQ(c[0], qs)}</b><span class="src"><i>${BK[c[1]]}</i> Unit ${c[2].join(', ')}${c[3] ? ' · ' + esc(c[3]) : ''}</span></li>`).join('')}</ul>
       ${d.ex.length ? `<div class="ex">${d.ex.map(e => `<div>${hiQ(e, qs)}</div>`).join('')}</div>` : ''}</section>`;
   }
 
@@ -306,7 +312,7 @@
 
     // 4500 / TOEIC
     if (tab === 'c45' || tab === 'toeic' || (tab === 'all' && fq)) {
-      const base = tab === 'toeic' ? C45.filter(r => r.lv) : C45;
+      const base = (tab === 'toeic' ? C45.filter(r => r.lv) : C45).filter(okC);
       if (fq) {
         const V = base.filter(r => r.key.includes(fq) || (r.ets && fold(r.ets).includes(fq)));
         if (V.length || tab !== 'all') {
@@ -322,17 +328,17 @@
         const cc = V.filter(r => r.k !== 'i'), ii = V.filter(r => r.k === 'i');
         if (cc.length) H.push(`<h2 class="sec">Collocations <small>${cc.length}</small></h2><ul class="list">${cc.map(r => c45Item(r, qs)).join('')}</ul>`);
         if (ii.length) H.push(`<h2 class="sec">Idioms <small>${ii.length}</small></h2><ul class="list">${ii.map(r => c45Item(r, qs)).join('')}</ul>`);
-        stat = `${C.topics[st.topic]}: ${V.length} cụm${tab === 'toeic' ? ' cần cho TOEIC 990 (🎯 đã ra trong đề ETS 2026 · 📘 có trong Hackers · ⭐ chủ đề TOEIC · 📕 120 thành ngữ TOEIC, kèm câu trong đề ETS nếu có)' : ''}.`;
+        stat = `${C.topics[st.topic]}: ${V.length} cụm${st.onlyClip ? ' có clip 🎬' : ''}${tab === 'toeic' ? ' cần cho TOEIC 990 (🎯 đã ra trong đề ETS 2026 · 📘 có trong Hackers · ⭐ chủ đề TOEIC · 📕 120 thành ngữ TOEIC, kèm câu trong đề ETS nếu có)' : ''}.`;
       }
     }
 
     // Phrasal verbs
     if (tab === 'pv' || (tab === 'all' && fq)) {
-      const V = PV.filter(d => !fq || d.key.includes(fq));
+      const V = PV.filter(d => (!fq || d.key.includes(fq)) && pvOk(d));
       if (V.length || tab === 'pv') {
         if (fq || tab !== 'pv') H.push(`<h2 class="sec">🔗 Phrasal verbs (Collocations in Use) <small>${V.length} mục</small></h2>`);
         H.push(V.map(d => pvCard(d, qs)).join(''));
-        if (tab === 'pv' && !fq) stat = `${PV.length} mục: ${PV.filter(d => d.t === 'pv').length} phrasal verb, ${PV.filter(d => d.t === 'prep').length} động từ + giới từ.`;
+        if (tab === 'pv' && !fq) stat = (st.onlyClip ? `🎬 ${V.length} mục có clip · ` : '') + `${PV.length} mục: ${PV.filter(d => d.t === 'pv').length} phrasal verb, ${PV.filter(d => d.t === 'prep').length} động từ + giới từ.`;
       }
     }
 
@@ -398,6 +404,8 @@
   $('cefr').onchange = e => { st.cefr = e.target.value; save(); render(); };
   $('exBtn').onclick = () => { st.ex = !st.ex; $('exBtn').classList.toggle('on', st.ex); save(); render(); };
   $('exBtn').classList.toggle('on', st.ex);
+  $('clipBtn').onclick = () => { st.onlyClip = !st.onlyClip; $('clipBtn').classList.toggle('on', st.onlyClip); save(); render(); };
+  $('clipBtn').classList.toggle('on', st.onlyClip);
   const h = location.hash.match(/q=([^&]*)/); if (h) { $('q').value = decodeURIComponent(h[1]); }
   render();
 })();
