@@ -177,6 +177,7 @@
       '#clp .ft mark{background:rgba(250,204,21,.5);color:inherit;border-radius:3px;padding:0 2px;font-weight:700}' +
       '#clp .fm{padding:0 12px 10px;color:var(--muted,#777);font-size:12px}#clp .fm a{color:inherit}' +
       '#clp .fk{padding:16px 12px}' +
+      '#clp .fvi{padding:6px 12px;border-bottom:1px solid var(--line,#ddd);font-size:15px;color:var(--ink,#222)}#clp .fvi[hidden]{display:none}#clp .fvi i{font-style:normal;color:var(--muted,#777);font-size:12.5px;margin-right:6px}' +
       '.clip-cur{outline:3px solid #facc15 !important;outline-offset:2px;border-radius:10px;background:rgba(250,204,21,.08)}' +
       '#clp .fo{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;padding:6px 10px;border-bottom:1px solid var(--line,#ddd);font-size:13px;color:var(--muted,#777)}' +
       '#clp .fo select{font:inherit;font-size:13px;padding:2px 4px;border:1px solid var(--line,#ddd);border-radius:7px;background:transparent;color:var(--ink,#222)}' +
@@ -194,6 +195,7 @@
       '<button class="fb" id="clpv" title="Video trước">⏮</button><button class="fb" id="clrp" title="Phát lại đoạn này">🔁</button>' +
       '<button class="fb" id="clnx" title="Video sau">⏭</button>' +
       '<button class="fb" id="clx" title="Đóng (Esc)">✕</button></div>' +
+      '<div class="fvi" id="clvi" hidden></div>' +
       '<div class="fo">' +
         '<select id="clsrc" title="Nguồn clip"><option value="all">🎬+🎵 Người nói + bài hát</option><option value="talk">🎬 Chỉ người nói</option><option value="song">🎵 Chỉ bài hát</option></select>' +
         '<label title="Mỗi đoạn phát mấy lần">🔁 <select id="clrep"><option>1</option><option>2</option><option>3</option><option>5</option><option>10</option></select> lần</label>' +
@@ -422,6 +424,18 @@
     }, 150);
   }
 
+  // nghĩa tiếng Việt của cụm: data-vi trên nút, hoặc ô nghĩa (.vi / .m / .mean / [data-vi]) trong cùng dòng;
+  // không lấy nghĩa của khối lớn chứa nhiều cụm (vd collocation trong thẻ phrasal verb → không lấy nghĩa của phrasal verb)
+  function viOf(el) {
+    if (!el || !el.getAttribute) return '';
+    if (el.getAttribute('data-vi')) return el.getAttribute('data-vi');
+    for (var n = el.parentElement, k = 0; n && k < 4; n = n.parentElement, k++) {
+      if (n.querySelectorAll('[data-clip]').length > 1) break;      // khối chứa cụm khác → nghĩa trong đó không phải của cụm này
+      var m = n.querySelector('[data-vi]:not([data-clip]), .vi, .m, .mean');
+      if (m && !m.contains(el)) return (m.getAttribute('data-vi') || m.textContent || '').replace(/\s+/g, ' ').trim();
+    }
+    return '';
+  }
   // where = { el: phần tử cụm vừa bấm, sel: bộ chọn các cụm cùng loại, getQ: el → cụm } (để tự sang cụm tiếp)
   function open(q, where, auto) {
     q = String(q || '').replace(/["“”]/g, '').replace(/\s+/g, ' ').trim();
@@ -429,6 +443,8 @@
     ctx = where && where.el ? where : null;
     if (ctx && !ctx.getQ) ctx.getQ = function (el) { return el.getAttribute('data-clip'); };
     build(); box.hidden = false; box.scrollTop = 0;
+    var vi = (where && where.vi) || viOf(ctx && ctx.el);
+    $('clvi').hidden = !vi; $('clvi').innerHTML = vi ? '<i>Nghĩa:</i>' + esc(vi) : '';
     showCur(!!auto);               // tự sang cụm: luôn cuộn; bấm tay: chỉ cuộn khi cụm bị khung phát che
     search(q);
   }
