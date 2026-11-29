@@ -18,7 +18,8 @@ PAGE = ROOT / "docs/tools/word-families-by-topic.html"
 OWN = ROOT / "tools/data/topic_words_vi.tsv"
 SRC = ROOT / "tools/data/topic_words_src.json"   # danh sách gốc 10.000 từ (trước khi lọc)
 VN = re.compile(r"[àáảãạăằắẳẵặâầấẩẫậèéẻẽẹêềếểễệìíỉĩịòóỏõọôồốổỗộơờớởỡợùúủũụưừứửữựỳýỷỹỵđ]", re.I)
-DROP = set("wv nc sd sf hong sao kong lanka rica puerto los las francisco diego orleans ma dc usc cfr ada dem uc usps irs usgs ncaa dod smithsonian pokemon madonna acm ieee hdtv xerox olympus canon hp amazon newton".split())
+DROP = set("wv nc sd sf hong sao kong lanka rica puerto los las francisco diego orleans ma dc usc cfr ada dem uc usps irs usgs ncaa dod smithsonian pokemon madonna acm ieee hdtv xerox olympus canon hp amazon newton "
+          "cdt tue qty womens hwy powerseller listprice trackback trackbacks phpbb scsi divx mpegs frontpage cdna telecharger filme weblogs smilies blvd verzeichnis issn et en el der und que si von para ja sur das por ou dans qui casa de le je une una sie bon eau notre gratuit italiano deutsch href usr src utils devel obj struct const goto var eval proc lib tmp img asin dir seq len val def nb ur yr incl avg ea misc res exp reg mem rec nat loc ver sig soc intl conf dept hist univ phys chem biol sci comm mil lat nav sys fwd fw dl wx wt acc lang eng cz cn jp nl hk aus gl ty tba ist cet gr cl pt sec cal pp vol ed med tel rd ave".split())   # rác: viết tắt chỉ dùng khi viết, tiếng nước ngoài, từ web/mã nguồn
 NAME = re.compile(r"^[A-Z][\w']*(?: [A-Z][\w']*)? \((?:tên|họ)[^)]*\);\s*")   # "Mike (tên nam); micro" → "micro"
 COUNTRY = set("hiv dna rna html xml css sql javascript java linux unix http ftp iso bluetooth wikipedia google microsoft shakespeare "
               "norway zealand palestine dominican sri lanka compilation xbox playstation "
