@@ -45,7 +45,12 @@ MIN_DUR, MAX_DUR = 120, 4 * 3600
 CHANNELS = [
     ("BestEverFoodReviewShow", 1500),
     ("dvdnguyen", 1500),
-    ("Doobydobap", 1500),   # vlog ẩm thực, nói chuyện tự nhiên về món ăn   # vlog ẩm thực / du lịch Việt Nam bằng tiếng Anh   # ẩm thực (nhiều tập ở Việt Nam): tên món, nguyên liệu, mô tả hương vị
+    ("Doobydobap", 1500),   # vlog ẩm thực, nói chuyện tự nhiên về món ăn
+    # ẩm thực Việt / châu Á bằng tiếng Anh: tên món, nguyên liệu, cách ăn
+    ("MarkWiens", 800), ("TheFoodRanger", 600), ("ChopstickTravel", 800), ("HelenRecipes", 800), ("RunAwayRice", 300),
+    ("lostleblanc", 300), ("StrictlyDumpling", 300), ("foodwishes", 300), ("bonappetit", 400), ("GordonRamsay", 300),
+    # y khoa: bệnh, triệu chứng, chuyên khoa, khoa phòng
+    ("DoctorMike", 500), ("osmosis", 800), ("NinjaNerdOfficial", 300), ("zerotofinals", 300), ("MedlifeCrisis", 150),   # vlog ẩm thực / du lịch Việt Nam bằng tiếng Anh   # ẩm thực (nhiều tập ở Việt Nam): tên món, nguyên liệu, mô tả hương vị
     ("TED", 900), ("TEDEd", 250), ("JimmyKimmelLive", 600), ("ColbertLateShow", 500), ("FallonTonight", 500),
     ("TheEllenShow", 400), ("latenightseth", 250), ("TheDiaryOfACEO", 300), ("lexfridman", 200),
     ("hubermanlab", 150), ("WIRED", 300), ("VanityFair", 250), ("JREClips", 400), ("BBCNews", 200),
@@ -289,7 +294,8 @@ def cmd_fetch(a):
     done = {p.name.split(".")[0] for p in TOK.glob("*.json.gz")}
     todo = [r[0] for r in rows if r[0] not in done and r[0] not in bad]
     random.Random(1).shuffle(todo)            # trộn kênh: dừng giữa chừng vẫn đủ đa dạng
-    first = {"BestEverFoodReviewShow", "dvdnguyen", "Doobydobap"}           # kênh ẩm thực tải trước
+    first = {"BestEverFoodReviewShow", "dvdnguyen", "Doobydobap", "MarkWiens", "TheFoodRanger", "ChopstickTravel", "HelenRecipes",
+             "RunAwayRice", "lostleblanc", "DoctorMike", "osmosis", "zerotofinals"}           # kênh ẩm thực tải trước
     ch = {r[0]: r[1] if len(r) > 1 else "" for r in rows}
     todo.sort(key=lambda v: ch.get(v) not in first)
     print(f"{len(done)} đã có · {len(bad)} bỏ · {len(todo)} cần tải", flush=True)
