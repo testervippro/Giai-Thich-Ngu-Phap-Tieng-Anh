@@ -169,10 +169,24 @@ def main():
             t["count"] = len(t["words"])
         at = next((i + 1 for i, t in enumerate(T) if t["name"].startswith(after)), len(T))
         T[at:at] = extra
+    # cờ "có clip" cho từng từ (bộ lọc "chỉ từ có clip" trên trang) — chạy lại script này sau mỗi lần `phrase_clips.py index`
+    sys.path.insert(0, str(ROOT / "tools"))
+    from phrase_clips import norm_words, shard
+    clips = ROOT / "docs/assets/clips"
+    sh = [json.loads((clips / f"{i:02d}.json").read_text(encoding="utf-8")) if (clips / f"{i:02d}.json").exists() else {} for i in range(64)]
+    def has(w):
+        for x in (re.sub(r"\([^)]*\)", "", w), w.split("/")[0]):
+            q = " ".join(norm_words(x))
+            if q and sh[shard(q)].get(q):
+                return "1"
+        return "0"
+    for t in T:
+        t["c"] = "".join(has(w) for w in t["words"])
+    nc = sum(t["c"].count("1") for t in T)
     data = json.dumps(T, ensure_ascii=False)
     html = html[: m.start(2)] + data + html[m.end(2):]
     PAGE.write_text(html, encoding="utf-8")
-    print("giữ %d từ (đã bỏ rác + tên riêng) · thiếu nghĩa %d" % (sum(len(t["words"]) for t in T), len(miss)))
+    print("giữ %d từ (đã bỏ rác + tên riêng) · thiếu nghĩa %d · có clip %d" % (sum(len(t["words"]) for t in T), len(miss), nc))
 
 
 if __name__ == "__main__":
