@@ -61,7 +61,12 @@
     .lc a { font-size: .78rem; padding: 2px 7px; border-radius: 6px; background: var(--code); color: var(--ink); text-decoration: none; }
     .lc a:hover { color: var(--acc); }
     ul.ls { list-style: none; padding: 0; margin: 0; }
-    ul.ls li { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
+    ul.ls li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
+    .solbtn { flex: none; font: inherit; font-size: .75rem; padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--acc); cursor: pointer; }
+    .solbtn[aria-expanded="true"] { background: var(--acc); color: #fff; border-color: var(--acc); }
+    .solp { flex-basis: 100%; min-width: 0; padding: 4px 0 8px 28px; font-size: .92rem; }
+    .solp p { margin: 4px 0; } .solp b { color: var(--acc); } .solp .mut { color: var(--mut); }
+    @media (max-width: 480px) { .solp { padding-left: 0; } }
     ul.ls li:first-child { border-top: 0; }
     ul.ls input { width: 18px; height: 18px; flex: none; accent-color: var(--ok); }
     ul.ls a { color: var(--ink); text-decoration: none; flex: 1; min-width: 0; }
@@ -117,6 +122,17 @@
   try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function codeBlocks(code) {
+    var ls = LANGS.filter(function (l) { return code[l[0]]; });
+    return '<div class="langs">' + ls.map(function (l) {
+        return '<button type="button" data-lang="' + l[0] + '">' + l[1] + '</button>'; }).join('') + '</div>' +
+      ls.map(function (l) {
+        var src = code[l[0]], lines = src.split('\n').length, nums = [];
+        for (var k = 1; k <= lines; k++) nums.push(k);
+        return '<div class="cb" data-lang="' + l[0] + '"><div class="cbh"><span class="tab">' + FILE[l[0]] + '</span>' +
+          '<button type="button" class="cp">Copy</button></div><div class="cbb"><pre class="ln">' + nums.join('\n') + '</pre>' +
+          '<pre class="src"><code class="language-' + HL[l[0]] + '">' + esc(src) + '</code></pre></div></div>'; }).join('');
+  }
   function lcName(slug) { return slug.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); }); }
 
   var list = document.getElementById('list');
@@ -127,14 +143,7 @@
     if (s.n) {
       var n = s.n;
       h += '<div class="note"><p><b>Khi nào dùng:</b> ' + esc(n.when) + '</p><p><b>Ý tưởng:</b> ' + esc(n.idea) + '</p>' +
-        '<div class="langs">' + LANGS.filter(function (l) { return n.code[l[0]]; }).map(function (l) {
-          return '<button type="button" data-lang="' + l[0] + '">' + l[1] + '</button>'; }).join('') + '</div>' +
-        LANGS.filter(function (l) { return n.code[l[0]]; }).map(function (l) {
-          var src = n.code[l[0]], lines = src.split('\n').length, nums = [];
-          for (var k = 1; k <= lines; k++) nums.push(k);
-          return '<div class="cb" data-lang="' + l[0] + '"><div class="cbh"><span class="tab">' + FILE[l[0]] + '</span>' +
-            '<button type="button" class="cp">Copy</button></div><div class="cbb"><pre class="ln">' + nums.join('\n') + '</pre>' +
-            '<pre class="src"><code class="language-' + HL[l[0]] + '">' + esc(src) + '</code></pre></div></div>'; }).join('') + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
+        codeBlocks(n.code) + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
         '<div class="lc">' + n.lc.map(function (x) { return '<a href="https://leetcode.com/problems/' + x + '/" target="_blank" rel="noopener">LC · ' + esc(lcName(x)) + '</a>'; }).join('') + '</div></div>';
     }
     if (s.th) h += '<div class="th">📖 ' + s.th.map(function (x) {
@@ -145,22 +154,53 @@
       return '<li data-slug="' + esc(slug) + '" data-d="' + x[1] + '" data-t="' + esc((x[0] + ' ' + s.s).toLowerCase()) + '">' +
         '<input type="checkbox" aria-label="Đã làm">' +
         '<a href="' + BASE + slug + '" target="_blank" rel="noopener">' + esc(x[0]) + '</a>' +
-        (x[1] ? '<span class="d ' + x[1] + '">' + x[1] + '</span>' : '') + '</li>';
+        (x[1] ? '<span class="d ' + x[1] + '">' + x[1] + '</span>' : '') +
+        '<button type="button" class="solbtn" aria-expanded="false">Lời giải</button></li>';
     }).join('') + '</ul></div></details>';
     html.push(h);
   });
   list.innerHTML = html.join('');
 
+  function applyLang(nt) {
+    var has = nt.querySelector('.cb[data-lang="' + lang + '"]') ? lang : 'py';
+    [].forEach.call(nt.querySelectorAll('.cb[data-lang]'), function (p) { p.classList.toggle('hide', p.dataset.lang !== has); });
+    [].forEach.call(nt.querySelectorAll('.langs button'), function (b) { b.classList.toggle('on', b.dataset.lang === has); });
+  }
   function setLang(l) {
     lang = l; try { localStorage.setItem(LKEY, l); } catch (e) {}
-    [].forEach.call(list.querySelectorAll('.note'), function (nt) {
-      var has = nt.querySelector('.cb[data-lang="' + l + '"]') ? l : 'py';
-      [].forEach.call(nt.querySelectorAll('.cb[data-lang]'), function (p) { p.classList.toggle('hide', p.dataset.lang !== has); });
-      [].forEach.call(nt.querySelectorAll('.langs button'), function (b) { b.classList.toggle('on', b.dataset.lang === has); });
-    });
+    [].forEach.call(list.querySelectorAll('.note, .solp'), applyLang);
+  }
+  // Lời giải từng bài (tự viết), nạp file riêng khi cần
+  var solLoading = null;
+  function loadSol(cb) {
+    if (window.CP_SOL) return cb();
+    if (!solLoading) {
+      solLoading = [];
+      var s = document.createElement('script'); s.src = 'coding-patterns-sol.js';
+      s.onload = s.onerror = function () { var q = solLoading; solLoading = null; q.forEach(function (f) { f(); }); };
+      document.head.appendChild(s);
+    }
+    solLoading.push(cb);
+  }
+  function renderSol(li) {
+    var x = (window.CP_SOL || {})[li.dataset.slug], p = document.createElement('div');
+    p.className = 'solp';
+    if (!x) p.innerHTML = '<p class="mut">Chưa có lời giải cho bài này.</p>';
+    else p.innerHTML = '<p><b>Đề bài:</b> ' + esc(x.p) + '</p><p><b>Ý tưởng:</b> ' + esc(x.i) + '</p>' +
+      codeBlocks(x.code) + '<p><b>Độ phức tạp:</b> ' + esc(x.cx) + (x.e ? ' · <b>Chú ý:</b> ' + esc(x.e) : '') + '</p>' +
+      (x.lc ? '<div class="lc"><a href="https://leetcode.com/problems/' + esc(x.lc) + '/" target="_blank" rel="noopener">Luyện trên LeetCode ↗</a></div>' : '');
+    li.appendChild(p); applyLang(p); paint(p);
   }
   list.addEventListener('click', function (e) {
     var b = e.target.closest('.langs button'); if (b) setLang(b.dataset.lang);
+    var sb = e.target.closest('.solbtn');
+    if (sb) {
+      var li = sb.closest('li'), open = sb.getAttribute('aria-expanded') !== 'true';
+      sb.setAttribute('aria-expanded', open); sb.textContent = open ? 'Ẩn' : 'Lời giải';
+      var ex = li.querySelector('.solp');
+      if (ex) ex.classList.toggle('hide', !open);
+      else if (open) loadSol(function () { renderSol(li); });
+    }
     var cp = e.target.closest('.cp');
     if (cp) {
       var txt = cp.closest('.cb').querySelector('.src code').textContent;
