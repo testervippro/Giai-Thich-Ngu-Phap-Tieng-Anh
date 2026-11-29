@@ -31,7 +31,32 @@
     .note { border-left: 3px solid var(--acc); padding: 8px 12px; margin: 4px 0 12px; background: color-mix(in srgb, var(--acc) 6%, transparent); border-radius: 0 8px 8px 0; }
     .note p { margin: 4px 0; }
     .note b { color: var(--acc); }
-    pre { background: var(--code); padding: 10px 12px; border-radius: 8px; overflow-x: auto; font: 12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; margin: 8px 0; }
+    /* Khung code kiểu VS Code: Light+ / Dark+ */
+    :root { --ed-bg:#ffffff; --ed-fg:#1f1f1f; --ed-gut:#237893; --ed-bar:#f3f3f3; --ed-tab:#ffffff; --ed-bd:#e5e5e5; --ed-acc:#005fb8;
+      --t-kw:#0000ff; --t-ctl:#af00db; --t-str:#a31515; --t-num:#098658; --t-com:#008000; --t-fn:#795e26; --t-type:#267f99; --t-var:#001080; --t-op:#000000; --t-meta:#0000ff; }
+    @media (prefers-color-scheme: dark) { :root { --ed-bg:#1e1e1e; --ed-fg:#d4d4d4; --ed-gut:#6e7681; --ed-bar:#252526; --ed-tab:#1e1e1e; --ed-bd:#2b2b2b; --ed-acc:#0078d4;
+      --t-kw:#569cd6; --t-ctl:#c586c0; --t-str:#ce9178; --t-num:#b5cea8; --t-com:#6a9955; --t-fn:#dcdcaa; --t-type:#4ec9b0; --t-var:#9cdcfe; --t-op:#d4d4d4; --t-meta:#c586c0; } }
+    .cb { margin: 8px 0; border: 1px solid var(--ed-bd); border-radius: 8px; overflow: hidden; background: var(--ed-bg); }
+    .cbh { display: flex; align-items: stretch; background: var(--ed-bar); border-bottom: 1px solid var(--ed-bd); font: 12px system-ui, sans-serif; }
+    .cbh .tab { padding: 6px 14px; background: var(--ed-tab); color: var(--ed-fg); border-top: 2px solid var(--ed-acc); margin-bottom: -1px; }
+    .cbh .cp { margin-left: auto; border: 0; background: transparent; color: var(--ed-gut); font: inherit; padding: 0 12px; cursor: pointer; }
+    .cbh .cp:hover { color: var(--ed-fg); }
+    .cbb { display: flex; overflow-x: auto; }
+    .cbb pre { margin: 0; padding: 10px 0; font: 13px/1.6 "Cascadia Code","Fira Code",Menlo,Consolas,"SF Mono",ui-monospace,monospace; tab-size: 4; background: transparent; }
+    .cbb .ln { flex: none; padding: 10px 14px 10px 12px; text-align: right; color: var(--ed-gut); user-select: none; position: sticky; left: 0; background: var(--ed-bg); }
+    .cbb .src { flex: 1; padding-right: 16px; color: var(--ed-fg); }
+    .cbb code { font: inherit; }
+    .hljs-keyword, .hljs-literal, .hljs-built_in.hljs-keyword { color: var(--t-kw); }
+    .hljs-keyword.ctl { color: var(--t-ctl); }
+    .hljs-string, .hljs-char, .hljs-regexp { color: var(--t-str); }
+    .hljs-number { color: var(--t-num); }
+    .hljs-comment { color: var(--t-com); font-style: italic; }
+    .hljs-title.function_, .hljs-title.function_.invoke__ { color: var(--t-fn); }
+    .hljs-title.class_, .hljs-type, .hljs-built_in, .hljs-title.class_.inherited__ { color: var(--t-type); }
+    .hljs-params, .hljs-variable, .hljs-attr, .hljs-property { color: var(--t-var); }
+    .hljs-meta, .hljs-meta .hljs-keyword { color: var(--t-meta); }
+    .hljs-meta .hljs-string { color: var(--t-str); }
+    .hljs-operator, .hljs-punctuation { color: var(--t-op); }
     .lc { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
     .lc a { font-size: .78rem; padding: 2px 7px; border-radius: 6px; background: var(--code); color: var(--ink); text-decoration: none; }
     .lc a:hover { color: var(--acc); }
@@ -77,6 +102,7 @@
   <div id="list"></div>
   <p class="foot">Ghi chú và khung code tự viết, không phải nội dung khoá học.</p>
 </div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
 <script src="coding-patterns-data.js"></script>
 <script>
 (function () {
@@ -84,6 +110,8 @@
   var KEY = 'cp-done-v1', LKEY = 'cp-lang-v1';
   var LANGS = [['py', 'Python'], ['java', 'Java'], ['cpp', 'C++'], ['js', 'JavaScript']];
   var lang = 'py';
+  var HL = { py: 'python', java: 'java', cpp: 'cpp', js: 'javascript' };
+  var FILE = { py: 'solution.py', java: 'Solution.java', cpp: 'solution.cpp', js: 'solution.js' };
   try { lang = localStorage.getItem(LKEY) || 'py'; } catch (e) {}
   var done = {};
   try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
@@ -102,7 +130,11 @@
         '<div class="langs">' + LANGS.filter(function (l) { return n.code[l[0]]; }).map(function (l) {
           return '<button type="button" data-lang="' + l[0] + '">' + l[1] + '</button>'; }).join('') + '</div>' +
         LANGS.filter(function (l) { return n.code[l[0]]; }).map(function (l) {
-          return '<pre data-lang="' + l[0] + '"><code>' + esc(n.code[l[0]]) + '</code></pre>'; }).join('') + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
+          var src = n.code[l[0]], lines = src.split('\n').length, nums = [];
+          for (var k = 1; k <= lines; k++) nums.push(k);
+          return '<div class="cb" data-lang="' + l[0] + '"><div class="cbh"><span class="tab">' + FILE[l[0]] + '</span>' +
+            '<button type="button" class="cp">Copy</button></div><div class="cbb"><pre class="ln">' + nums.join('\n') + '</pre>' +
+            '<pre class="src"><code class="language-' + HL[l[0]] + '">' + esc(src) + '</code></pre></div></div>'; }).join('') + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
         '<div class="lc">' + n.lc.map(function (x) { return '<a href="https://leetcode.com/problems/' + x + '/" target="_blank" rel="noopener">LC · ' + esc(lcName(x)) + '</a>'; }).join('') + '</div></div>';
     }
     if (s.th) h += '<div class="th">📖 ' + s.th.map(function (x) {
@@ -122,14 +154,30 @@
   function setLang(l) {
     lang = l; try { localStorage.setItem(LKEY, l); } catch (e) {}
     [].forEach.call(list.querySelectorAll('.note'), function (nt) {
-      var has = nt.querySelector('pre[data-lang="' + l + '"]') ? l : 'py';
-      [].forEach.call(nt.querySelectorAll('pre[data-lang]'), function (p) { p.classList.toggle('hide', p.dataset.lang !== has); });
+      var has = nt.querySelector('.cb[data-lang="' + l + '"]') ? l : 'py';
+      [].forEach.call(nt.querySelectorAll('.cb[data-lang]'), function (p) { p.classList.toggle('hide', p.dataset.lang !== has); });
       [].forEach.call(nt.querySelectorAll('.langs button'), function (b) { b.classList.toggle('on', b.dataset.lang === has); });
     });
   }
   list.addEventListener('click', function (e) {
     var b = e.target.closest('.langs button'); if (b) setLang(b.dataset.lang);
+    var cp = e.target.closest('.cp');
+    if (cp) {
+      var txt = cp.closest('.cb').querySelector('.src code').textContent;
+      var done = function () { cp.textContent = 'Đã copy ✓'; setTimeout(function () { cp.textContent = 'Copy'; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () {});
+    }
   });
+  // Tô màu cú pháp (highlight.js), tô màu từ khoá điều khiển kiểu VS Code
+  var CTL = /^(if|else|elif|for|while|do|return|break|continue|switch|case|default|try|catch|except|finally|throw|raise|yield|await|import|from|export|in)$/;
+  function paint(root) {
+    if (!window.hljs) return;
+    [].forEach.call(root.querySelectorAll('code[class*="language-"]:not(.hljs)'), function (c) {
+      hljs.highlightElement(c);
+      [].forEach.call(c.querySelectorAll('.hljs-keyword'), function (k) { if (CTL.test(k.textContent)) k.classList.add('ctl'); });
+    });
+  }
+  list.addEventListener('toggle', function (e) { if (e.target.open) paint(e.target); }, true);
   setLang(lang);
 
   var secIdx = {};
