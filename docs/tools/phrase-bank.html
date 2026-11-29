@@ -130,9 +130,9 @@
   }
   // cụm để tìm clip: bỏ phần tuỳ chọn ( ) [ ], chọn 1 phương án của a/b, cắt tại chỗ trống (…, sb, sth, + verb) rồi lấy đoạn dài nhất
   function ygq(p) {
-    p = p.replace(/[’‘]/g, "'");
+    p = p.replace(/[’‘]/g, "'").replace(/(\w) \/(\w)|(\w)\/ (\w)/g, (m, a, b, c, d) => a ? a + '/' + b : c + '/' + d);
     let t = p.replace(/\s+\/\s+.*$/, '').replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').replace(/(\w+)(?:\/[\w']+)+/g, '$1');
-    const parts = t.split(/…|\.{2,}|\+|\b(?:sb|sth|sb's|sth's|one's|oneself|someone's|somebody|something|V-ing|V|N|adj|noun|verb)\b|[;:!?"“”=]/i)
+    const parts = t.split(/…|\.{2,}|\+|\b(?:sb's|sth's|sb|sth|one's|oneself|someone's|somebody's|something's|someone|somebody|something|smb|V-ing|V|N|adj|noun|verb)\b(?!')|[;:!?"“”=]/i)
       .map(x => x.replace(/[^A-Za-z0-9' -]/g, ' ').replace(/\s+/g, ' ').trim().replace(/^[-' ]+|[-' ]+$/g, '')).filter(Boolean);
     const best = parts.sort((a, b) => b.split(' ').length - a.split(' ').length)[0] || p;
     return best.split(' ').length > 2 ? best.replace(/^(be|to) /i, '') : best;
