@@ -20,9 +20,9 @@
     .prog { width: 100%; display: flex; align-items: center; gap: 10px; font-size: .85rem; color: var(--mut); }
     .prog .track { flex: 1; height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
     .prog .fill { height: 100%; background: var(--ok); width: 0; transition: width .2s; }
-    .toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
-    .toc a { font-size: .8rem; padding: 3px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; background: var(--card); }
-    .toc a.done { border-color: var(--ok); color: var(--ok); }
+    .th { font-size: .82rem; color: var(--mut); margin: 0 0 8px; line-height: 1.8; }
+    .th a { color: var(--mut); text-decoration: underline dotted; }
+    .th a:hover { color: var(--acc); }
     details.sec { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin: 10px 0; }
     details.sec > summary { cursor: pointer; padding: 12px 14px; font-weight: 600; display: flex; gap: 10px; align-items: center; list-style: none; }
     details.sec > summary::-webkit-details-marker { display: none; }
@@ -34,7 +34,7 @@
     pre { background: var(--code); padding: 10px 12px; border-radius: 8px; overflow-x: auto; font: 12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace; margin: 8px 0; }
     .lc { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
     .lc a { font-size: .78rem; padding: 2px 7px; border-radius: 6px; background: var(--code); color: var(--ink); text-decoration: none; }
-    .lc a:hover, .toc a:hover { color: var(--acc); }
+    .lc a:hover { color: var(--acc); }
     ul.ls { list-style: none; padding: 0; margin: 0; }
     ul.ls li { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
     ul.ls li:first-child { border-top: 0; }
@@ -65,7 +65,7 @@
 <body>
 <div class="wrap">
   <h1>Coding Interview Patterns — checklist ôn tập</h1>
-  <p class="sub">Mục lục theo khoá <a href="https://www.designgurus.io/course/grokking-the-coding-interview" target="_blank" rel="noopener">Grokking the Coding Interview</a> (bấm tên bài để mở bài gốc, cần tài khoản), kèm roadmap 14 tuần, ghi chú tự viết, khung code Python / Java / C++ / JavaScript và bài LeetCode tương ứng để luyện. Tiến độ lưu trên trình duyệt này.</p>
+  <p class="sub">Theo khoá <a href="https://www.designgurus.io/course/grokking-the-coding-interview" target="_blank" rel="noopener">Grokking the Coding Interview</a> · tiến độ lưu trên trình duyệt này.</p>
   <div class="bar">
     <input type="search" id="q" placeholder="Tìm bài / pattern…">
     <select id="diff"><option value="">Mọi độ khó</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select>
@@ -74,9 +74,8 @@
     <div class="prog"><span id="pt">0/0</span><div class="track"><div class="fill" id="pf"></div></div></div>
   </div>
   <details class="rm" id="roadmap" open><summary>🗺️ Roadmap 14 tuần</summary><ol id="rmlist"></ol></details>
-  <nav class="toc" id="toc"></nav>
   <div id="list"></div>
-  <p class="foot">Ghi chú và khung code là bản tóm tắt tự viết, không phải nội dung khoá học.</p>
+  <p class="foot">Ghi chú và khung code tự viết, không phải nội dung khoá học.</p>
 </div>
 <script src="coding-patterns-data.js"></script>
 <script>
@@ -92,11 +91,10 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function lcName(slug) { return slug.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); }); }
 
-  var list = document.getElementById('list'), toc = document.getElementById('toc');
-  var html = [], tocHtml = [];
+  var list = document.getElementById('list');
+  var html = [];
   CP_DATA.forEach(function (s, i) {
-    var id = 'sec' + i, short = s.s.replace(/^Pattern:\s*/, '');
-    tocHtml.push('<a href="#' + id + '" data-sec="' + i + '">' + esc(short) + '</a>');
+    var id = 'sec' + i;
     var h = '<details class="sec" id="' + id + '" data-sec="' + i + '"><summary><span>' + esc(s.s) + '</span><span class="cnt"></span></summary><div class="body">';
     if (s.n) {
       var n = s.n;
@@ -107,6 +105,9 @@
           return '<pre data-lang="' + l[0] + '"><code>' + esc(n.code[l[0]]) + '</code></pre>'; }).join('') + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
         '<div class="lc">' + n.lc.map(function (x) { return '<a href="https://leetcode.com/problems/' + x + '/" target="_blank" rel="noopener">LC · ' + esc(lcName(x)) + '</a>'; }).join('') + '</div></div>';
     }
+    if (s.th) h += '<div class="th">📖 ' + s.th.map(function (x) {
+      return '<a href="' + BASE + x[1] + '" target="_blank" rel="noopener">' + esc(x[0].replace(/^Introduction (to )?/, '').replace(/ Pattern$/, '') || x[0]) + '</a>';
+    }).join(' · ') + '</div>';
     h += '<ul class="ls">' + s.l.map(function (x) {
       var slug = x[2];
       return '<li data-slug="' + esc(slug) + '" data-d="' + x[1] + '" data-t="' + esc((x[0] + ' ' + s.s).toLowerCase()) + '">' +
@@ -117,11 +118,6 @@
     html.push(h);
   });
   list.innerHTML = html.join('');
-  toc.innerHTML = tocHtml.join('');
-  toc.addEventListener('click', function (e) {
-    var a = e.target.closest('a'); if (!a) return;
-    var d = document.getElementById(a.getAttribute('href').slice(1)); if (d) d.open = true;
-  });
 
   function setLang(l) {
     lang = l; try { localStorage.setItem(LKEY, l); } catch (e) {}
@@ -166,9 +162,7 @@
       var lis = d.querySelectorAll('li'), c = d.querySelectorAll('li.done').length;
       tot += lis.length; ok += c;
       d.querySelector('.cnt').textContent = c + '/' + lis.length;
-      var t = toc.querySelector('[data-sec="' + d.dataset.sec + '"]');
       var full = lis.length > 0 && c === lis.length;
-      if (t) t.classList.toggle('done', full);
       [].forEach.call(document.querySelectorAll('#rmlist a[data-sec="' + d.dataset.sec + '"]'), function (a) { a.classList.toggle('done', full); });
     });
     [].forEach.call(document.querySelectorAll('#rmlist li'), function (li) {
