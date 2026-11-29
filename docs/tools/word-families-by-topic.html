@@ -22,8 +22,21 @@
     background:var(--panel); color:var(--text); font-size:.95rem; }
   .bar { display:flex; gap:8px; flex-wrap:wrap; }
   .bar input[type=search] { flex:1 1 260px; width:auto; }
-  #topic { flex:0 1 340px; min-width:0; padding:10px 12px; border-radius:10px; border:1px solid var(--border);
-    background:var(--panel); color:var(--text); font-size:.9rem; cursor:pointer; }
+  .dd { position:relative; flex:0 1 340px; min-width:0; }
+  #topicBtn { width:100%; display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 12px;
+    border-radius:10px; border:1px solid var(--border); background:var(--panel); color:var(--text); font-size:.9rem; cursor:pointer; text-align:left; }
+  #topicBtn span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .menu { display:none; position:absolute; z-index:20; top:calc(100% + 4px); left:0; background:var(--panel); border:1px solid var(--border);
+    border-radius:10px; box-shadow:0 8px 28px rgba(0,0,0,.18); width:min(640px, calc(100vw - 32px)); }
+  .dd.open .menu { display:flex; }
+  .menu .grp { flex:0 0 190px; border-right:1px solid var(--border); padding:6px; }
+  .menu .sub { flex:1; max-height:min(60vh,460px); overflow:auto; padding:6px; }
+  .menu .it { display:flex; justify-content:space-between; gap:8px; padding:7px 10px; border-radius:7px; cursor:pointer; font-size:.86rem; }
+  .menu .it:hover, .menu .it.hl { background:var(--chip); color:var(--chip-text); }
+  .menu .it.on { background:var(--chip-active-bg); color:var(--chip-active-text); }
+  .menu .it small { opacity:.7; }
+  @media (max-width:560px) { .dd { flex-basis:100%; } .menu { flex-direction:column; } .menu .grp { flex:none; border-right:0; border-bottom:1px solid var(--border); display:flex; gap:4px; }
+    .menu .grp .it { flex:1 1 auto; white-space:nowrap; padding:7px 8px; } .menu .grp .it small { display:none; } }
   .chips { display:flex; flex-wrap:wrap; gap:6px; margin-top:12px; }
   .chip { padding:6px 12px; border-radius:999px; background:var(--chip); color:var(--chip-text); font-size:.78rem;
     cursor:pointer; border:1px solid transparent; white-space:nowrap; }
@@ -62,7 +75,8 @@
   <h1>Từ Vựng Tiếng Anh Theo Chủ Đề</h1>
   <p class="sub" id="subtitle"></p>
   <div class="bar">
-    <select id="topic" aria-label="Chủ đề"></select>
+    <div class="dd" id="dd"><button id="topicBtn" type="button" aria-haspopup="true"><span></span>▾</button>
+      <div class="menu"><div class="grp"></div><div class="sub"></div></div></div>
     <input id="q" type="search" placeholder="Tìm từ tiếng Anh hoặc nghĩa tiếng Việt…" autocomplete="off">
   </div>
 </header>
@@ -72,7 +86,7 @@
 const TOPICS = JSON.parse(document.getElementById('data').textContent);
 const totalWords = TOPICS.reduce((s,t)=>s+t.words.length,0);
 document.getElementById('subtitle').textContent =
-  TOPICS.length + ' chủ đề · ' + totalWords.toLocaleString('en-US') + ' từ kèm nghĩa tiếng Việt (từ thông dụng đã lọc tên riêng, từ rác + 16 chủ đề “Ẩm thực Việt” — món ăn, đồ uống, quán cà phê, chợ, mẫu câu để giới thiệu ẩm thực Việt cho khách nước ngoài). Chọn chủ đề trong ô “Tất cả chủ đề” để lọc, gõ tiếng Anh hoặc tiếng Việt để tìm. 🔊 nghe phát âm · 🎬 xem người bản xứ nói từ đó (Ctrl/⌘ + bấm: tìm trên YouTube).';
+  TOPICS.length + ' chủ đề · ' + totalWords.toLocaleString('en-US') + ' từ kèm nghĩa tiếng Việt (từ thông dụng đã lọc tên riêng, từ rác + 16 chủ đề “Ẩm thực Việt” — món ăn, đồ uống, quán cà phê, chợ, mẫu câu để giới thiệu ẩm thực Việt cho khách nước ngoài). Chọn chủ đề trong menu (có menu con theo nhóm) để lọc, gõ tiếng Anh hoặc tiếng Việt để tìm. 🔊 nghe phát âm · 🎬 xem người bản xứ nói từ đó (Ctrl/⌘ + bấm: tìm trên YouTube).';
 const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
 TOPICS.forEach(t => { t.vi = t.vi || []; t.fv = t.words.map((w, i) => fold(t.vi[i])); });
 
@@ -88,23 +102,51 @@ function highlight(word, q){
   return escapeHtml(word.slice(0,idx)) + '<mark>' + escapeHtml(word.slice(idx,idx+q.length)) + '</mark>' + escapeHtml(word.slice(idx+q.length));
 }
 
-function renderChips(){
-  const sel = document.getElementById('topic');
-  if (!sel.options.length){
-    const FOOD = 'ẨM THỰC VIỆT: ';
-    const opt = (i, label) => `<option value="${i}">${escapeHtml(label)}</option>`;
-    const nice = n => n.charAt(0) + n.slice(1).toLowerCase();
-    let gen = '', food = '';
-    TOPICS.forEach((t, i) => {
-      if (t.name.startsWith(FOOD)) food += opt(i, `${nice(t.name.slice(FOOD.length))} (${t.count})`);
-      else gen += opt(i, `${nice(t.name)} (${t.count})`);
-    });
-    sel.innerHTML = opt('', `Tất cả chủ đề (${totalWords.toLocaleString('en-US')})`) +
-      `<optgroup label="Từ vựng chung">${gen}</optgroup><optgroup label="🍜 Ẩm thực Việt">${food}</optgroup>`;
-    sel.onchange = () => { activeTopic = sel.value === '' ? null : +sel.value; render(); };
-  }
-  sel.value = activeTopic === null ? '' : String(activeTopic);
+const FOOD = 'ẨM THỰC VIỆT: ';
+const nice = n => n.charAt(0) + n.slice(1).toLowerCase();
+const label = t => nice(t.name.startsWith(FOOD) ? t.name.slice(FOOD.length) : t.name);
+const GROUPS = [
+  {name:'Tất cả chủ đề', ids:null},
+  {name:'Từ vựng chung', ids:TOPICS.map((t,i)=>i).filter(i=>!TOPICS[i].name.startsWith(FOOD))},
+  {name:'🍜 Ẩm thực Việt', ids:TOPICS.map((t,i)=>i).filter(i=>TOPICS[i].name.startsWith(FOOD))},
+];
+let openGroup = 1;
+const dd = document.getElementById('dd');
+function renderMenu(){
+  const n = ids => ids ? ids.reduce((s,i)=>s+TOPICS[i].words.length,0) : totalWords;
+  dd.querySelector('.grp').innerHTML = GROUPS.map((g,k) =>
+    `<div class="it${k===openGroup?' hl':''}${!g.ids&&activeTopic===null?' on':''}" data-g="${k}"><span>${g.name}</span><small>${g.ids?'›':n(null).toLocaleString('en-US')}</small></div>`).join('');
+  const g = GROUPS[openGroup];
+  dd.querySelector('.sub').innerHTML = g.ids ? g.ids.map(i =>
+    `<div class="it${activeTopic===i?' on':''}" data-t="${i}"><span>${escapeHtml(label(TOPICS[i]))}</span><small>${TOPICS[i].count}</small></div>`).join('') : '';
+  dd.querySelector('.sub').style.display = g.ids ? '' : 'none';
 }
+function renderChips(){
+  dd.querySelector('#topicBtn span').textContent = activeTopic === null
+    ? `Tất cả chủ đề (${totalWords.toLocaleString('en-US')})` : `${label(TOPICS[activeTopic])} (${TOPICS[activeTopic].count})`;
+  renderMenu();
+}
+document.getElementById('topicBtn').onclick = e => {
+  e.stopPropagation();
+  if (activeTopic !== null) openGroup = GROUPS.findIndex(g => g.ids && g.ids.includes(activeTopic));
+  dd.classList.toggle('open'); renderMenu();
+};
+dd.querySelector('.menu').addEventListener('click', e => {
+  e.stopPropagation();
+  const it = e.target.closest('.it'); if (!it) return;
+  if (it.dataset.g !== undefined){
+    const k = +it.dataset.g;
+    if (!GROUPS[k].ids){ activeTopic = null; dd.classList.remove('open'); render(); return; }
+    openGroup = k; renderMenu(); return;
+  }
+  activeTopic = +it.dataset.t; dd.classList.remove('open'); render(); window.scrollTo(0, 0);
+});
+dd.querySelector('.grp').addEventListener('mouseover', e => {
+  const it = e.target.closest('.it[data-g]');
+  if (it && GROUPS[+it.dataset.g].ids && +it.dataset.g !== openGroup && matchMedia('(hover:hover)').matches){ openGroup = +it.dataset.g; renderMenu(); }
+});
+document.addEventListener('click', () => dd.classList.remove('open'));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') dd.classList.remove('open'); });
 
 function render(){
   renderChips();
