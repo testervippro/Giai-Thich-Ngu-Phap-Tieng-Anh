@@ -46,12 +46,26 @@
     .d.easy { color: var(--easy); } .d.medium { color: var(--med); } .d.hard { color: var(--hard); }
     .hide { display: none !important; }
     .foot { color: var(--mut); font-size: .8rem; margin-top: 24px; }
+    .langs { display: flex; gap: 4px; margin-top: 8px; flex-wrap: wrap; }
+    .langs button { font: inherit; font-size: .78rem; padding: 3px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--ink); cursor: pointer; }
+    .langs button.on { background: var(--acc); border-color: var(--acc); color: #fff; }
+    .rm { background: var(--card); border: 1px solid var(--line); border-radius: 10px; margin: 14px 0; }
+    .rm > summary { cursor: pointer; padding: 12px 14px; font-weight: 600; }
+    .rm ol { list-style: none; margin: 0; padding: 0 14px 14px; counter-reset: w; }
+    .rm li { position: relative; padding: 10px 0 10px 22px; border-top: 1px solid var(--line); }
+    .rm li::before { content: ""; position: absolute; left: 4px; top: 16px; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--acc); }
+    .rm li.done::before { background: var(--ok); border-color: var(--ok); }
+    .rm .wk { font-weight: 600; } .rm .gl { color: var(--mut); }
+    .rm .ps { display: flex; flex-wrap: wrap; gap: 5px; margin: 6px 0 4px; }
+    .rm .ps a { font-size: .78rem; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+    .rm .ps a.done { border-color: var(--ok); color: var(--ok); }
+    .rm .tip { font-size: .85rem; color: var(--mut); margin: 0; }
   </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Coding Interview Patterns — checklist ôn tập</h1>
-  <p class="sub">Mục lục theo khoá <a href="https://www.designgurus.io/course/grokking-the-coding-interview" target="_blank" rel="noopener">Grokking the Coding Interview</a> (bấm tên bài để mở bài gốc, cần tài khoản), kèm ghi chú tự viết và bài LeetCode tương ứng để luyện. Tiến độ lưu trên trình duyệt này.</p>
+  <p class="sub">Mục lục theo khoá <a href="https://www.designgurus.io/course/grokking-the-coding-interview" target="_blank" rel="noopener">Grokking the Coding Interview</a> (bấm tên bài để mở bài gốc, cần tài khoản), kèm roadmap 14 tuần, ghi chú tự viết, khung code Python / Java / C++ / JavaScript và bài LeetCode tương ứng để luyện. Tiến độ lưu trên trình duyệt này.</p>
   <div class="bar">
     <input type="search" id="q" placeholder="Tìm bài / pattern…">
     <select id="diff"><option value="">Mọi độ khó</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select>
@@ -59,6 +73,7 @@
     <button id="tog">Mở hết</button>
     <div class="prog"><span id="pt">0/0</span><div class="track"><div class="fill" id="pf"></div></div></div>
   </div>
+  <details class="rm" id="roadmap" open><summary>🗺️ Roadmap 14 tuần</summary><ol id="rmlist"></ol></details>
   <nav class="toc" id="toc"></nav>
   <div id="list"></div>
   <p class="foot">Ghi chú và khung code là bản tóm tắt tự viết, không phải nội dung khoá học.</p>
@@ -67,7 +82,10 @@
 <script>
 (function () {
   var BASE = 'https://www.designgurus.io/course-play/grokking-the-coding-interview/doc/';
-  var KEY = 'cp-done-v1';
+  var KEY = 'cp-done-v1', LKEY = 'cp-lang-v1';
+  var LANGS = [['py', 'Python'], ['java', 'Java'], ['cpp', 'C++'], ['js', 'JavaScript']];
+  var lang = 'py';
+  try { lang = localStorage.getItem(LKEY) || 'py'; } catch (e) {}
   var done = {};
   try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
@@ -83,7 +101,10 @@
     if (s.n) {
       var n = s.n;
       h += '<div class="note"><p><b>Khi nào dùng:</b> ' + esc(n.when) + '</p><p><b>Ý tưởng:</b> ' + esc(n.idea) + '</p>' +
-        '<pre><code>' + esc(n.code) + '</code></pre><p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
+        '<div class="langs">' + LANGS.filter(function (l) { return n.code[l[0]]; }).map(function (l) {
+          return '<button type="button" data-lang="' + l[0] + '">' + l[1] + '</button>'; }).join('') + '</div>' +
+        LANGS.filter(function (l) { return n.code[l[0]]; }).map(function (l) {
+          return '<pre data-lang="' + l[0] + '"><code>' + esc(n.code[l[0]]) + '</code></pre>'; }).join('') + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
         '<div class="lc">' + n.lc.map(function (x) { return '<a href="https://leetcode.com/problems/' + x + '/" target="_blank" rel="noopener">LC · ' + esc(lcName(x)) + '</a>'; }).join('') + '</div></div>';
     }
     h += '<ul class="ls">' + s.l.map(function (x) {
@@ -98,6 +119,33 @@
   list.innerHTML = html.join('');
   toc.innerHTML = tocHtml.join('');
   toc.addEventListener('click', function (e) {
+    var a = e.target.closest('a'); if (!a) return;
+    var d = document.getElementById(a.getAttribute('href').slice(1)); if (d) d.open = true;
+  });
+
+  function setLang(l) {
+    lang = l; try { localStorage.setItem(LKEY, l); } catch (e) {}
+    [].forEach.call(list.querySelectorAll('.note'), function (nt) {
+      var has = nt.querySelector('pre[data-lang="' + l + '"]') ? l : 'py';
+      [].forEach.call(nt.querySelectorAll('pre[data-lang]'), function (p) { p.classList.toggle('hide', p.dataset.lang !== has); });
+      [].forEach.call(nt.querySelectorAll('.langs button'), function (b) { b.classList.toggle('on', b.dataset.lang === has); });
+    });
+  }
+  list.addEventListener('click', function (e) {
+    var b = e.target.closest('.langs button'); if (b) setLang(b.dataset.lang);
+  });
+  setLang(lang);
+
+  var secIdx = {};
+  CP_DATA.forEach(function (s, i) { secIdx[s.s] = i; });
+  document.getElementById('rmlist').innerHTML = (window.CP_ROADMAP || []).map(function (r, k) {
+    return '<li data-rm="' + k + '"><div><span class="wk">' + esc(r.w) + '</span> · <span class="gl">' + esc(r.goal) + '</span></div>' +
+      '<div class="ps">' + r.p.map(function (p) {
+        var i = secIdx[p];
+        return '<a href="#sec' + i + '" data-sec="' + i + '">' + esc(p.replace(/^Pattern:\s*/, '')) + '</a>';
+      }).join('') + '</div><p class="tip">💡 ' + esc(r.tip) + '</p></li>';
+  }).join('');
+  document.getElementById('rmlist').addEventListener('click', function (e) {
     var a = e.target.closest('a'); if (!a) return;
     var d = document.getElementById(a.getAttribute('href').slice(1)); if (d) d.open = true;
   });
@@ -119,7 +167,13 @@
       tot += lis.length; ok += c;
       d.querySelector('.cnt').textContent = c + '/' + lis.length;
       var t = toc.querySelector('[data-sec="' + d.dataset.sec + '"]');
-      if (t) t.classList.toggle('done', lis.length > 0 && c === lis.length);
+      var full = lis.length > 0 && c === lis.length;
+      if (t) t.classList.toggle('done', full);
+      [].forEach.call(document.querySelectorAll('#rmlist a[data-sec="' + d.dataset.sec + '"]'), function (a) { a.classList.toggle('done', full); });
+    });
+    [].forEach.call(document.querySelectorAll('#rmlist li'), function (li) {
+      var as = li.querySelectorAll('.ps a');
+      li.classList.toggle('done', as.length > 0 && li.querySelectorAll('.ps a.done').length === as.length);
     });
     document.getElementById('pt').textContent = ok + '/' + tot + ' bài';
     document.getElementById('pf').style.width = (tot ? 100 * ok / tot : 0) + '%';
