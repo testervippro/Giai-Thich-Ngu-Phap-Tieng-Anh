@@ -426,6 +426,8 @@ def cmd_index(a):
     print(f"{len(files)} video · {found}/{len(set(' '.join(norm_words(q)) for q in qs))} cụm có clip · {mb:.1f} MB → {OUT.relative_to(ROOT)}")
     miss = [q for q in dict.fromkeys(" ".join(norm_words(q)) for q in raw if not q.startswith("~")) if q not in hits]
     (B / "missing.txt").write_text("\n".join(miss), encoding="utf-8")
+    sys.stdout.flush()
+    os._exit(0)          # đã ghi xong; thoát ngay — tiến trình đôi khi treo lúc dọn Pool (lần index 29/11 treo 15+ phút)
 
 
 def shard(q):
