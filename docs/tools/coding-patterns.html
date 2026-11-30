@@ -69,14 +69,15 @@
     .lc a:hover { color: var(--acc); }
     ul.ls { list-style: none; padding: 0; margin: 0; }
     ul.ls li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
-    .solbtn { flex: none; font: inherit; font-size: .75rem; padding: 2px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--acc); cursor: pointer; }
-    .solbtn[aria-expanded="true"] { background: var(--acc); color: #fff; border-color: var(--acc); }
     .solp { flex-basis: 100%; min-width: 0; padding: 4px 0 8px 28px; font-size: .92rem; }
     .solp p { margin: 4px 0; } .solp b { color: var(--acc); } .solp .mut { color: var(--mut); }
     @media (max-width: 480px) { .solp { padding-left: 0; } }
     ul.ls li:first-child { border-top: 0; }
     ul.ls input { width: 18px; height: 18px; flex: none; accent-color: var(--ok); }
-    ul.ls .tt { color: var(--ink); flex: 1; min-width: 0; cursor: pointer; }
+    ul.ls .tt { color: var(--ink); flex: 1; min-width: 0; cursor: pointer; border: 0; background: none; padding: 0; font: inherit; text-align: left; }
+    ul.ls .tt::after { content: " ▸"; color: var(--mut); font-size: .8em; }
+    ul.ls .tt[aria-expanded="true"]::after { content: " ▾"; }
+    ul.ls .tt[aria-expanded="true"] { color: var(--acc); font-weight: 600; }
     ul.ls .tt:hover { color: var(--acc); }
     ul.ls li.done .tt { color: var(--mut); text-decoration: line-through; }
     .d { font-size: .72rem; padding: 1px 6px; border-radius: 4px; border: 1px solid currentColor; flex: none; }
@@ -122,9 +123,10 @@
         return '<button type="button" data-lang="' + l[0] + '">' + l[1] + '</button>'; }).join('') + '</div>' +
       ls.map(function (l) {
         var run = t && t[l[0]] && (l[0] === 'py' || l[0] === 'js');
+        var exp = run && t.out != null ? ' data-exp="' + esc(t.out) + '"' : '';
         var src = code[l[0]] + (run ? '\n\n' + t[l[0]] : ''), lines = src.split('\n').length, nums = [];
         for (var k = 1; k <= lines; k++) nums.push(k);
-        return '<div class="cb" data-lang="' + l[0] + '"><div class="cbh"><span class="tab">' + FILE[l[0]] + '</span>' +
+        return '<div class="cb" data-lang="' + l[0] + '"' + exp + '><div class="cbh"><span class="tab">' + FILE[l[0]] + '</span>' +
           (run ? '<button type="button" class="run">▶ Chạy</button><button type="button" class="edit">Sửa</button>' : '') +
           '<button type="button" class="cp">Copy</button></div><div class="cbb"><pre class="ln">' + nums.join('\n') + '</pre>' +
           '<pre class="src"><code class="language-' + HL[l[0]] + '">' + esc(src) + '</code></pre></div>' +
@@ -140,16 +142,16 @@
     if (s.n) {
       var n = s.n;
       h += '<div class="note"><p><b>Khi nào dùng:</b> ' + esc(n.when) + '</p><p><b>Ý tưởng:</b> ' + esc(n.idea) + '</p>' +
-        codeBlocks(n.code) + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
+        codeBlocks(n.code, n.t) + '<p><b>Độ phức tạp:</b> ' + esc(n.cx) + '</p>' +
         '<div class="lc">' + n.lc.map(function (x) { return '<a href="https://leetcode.com/problems/' + x + '/" target="_blank" rel="noopener">LC · ' + esc(lcName(x)) + '</a>'; }).join('') + '</div></div>';
     }
     h += '<ul class="ls">' + s.l.map(function (x) {
       var slug = x[2];
       return '<li data-slug="' + esc(slug) + '" data-d="' + x[1] + '" data-t="' + esc((x[0] + ' ' + s.s).toLowerCase()) + '">' +
         '<input type="checkbox" aria-label="Đã làm">' +
-        '<span class="tt">' + esc(x[0]) + '</span>' +
+        '<button type="button" class="tt" aria-expanded="false">' + esc(x[0]) + '</button>' +
         (x[1] ? '<span class="d ' + x[1] + '">' + x[1] + '</span>' : '') +
-        '<button type="button" class="solbtn" aria-expanded="false">Lời giải</button></li>';
+        '</li>';
     }).join('') + '</ul></div></details>';
     html.push(h);
   });
@@ -187,11 +189,10 @@
   }
   list.addEventListener('click', function (e) {
     var b = e.target.closest('.langs button'); if (b) setLang(b.dataset.lang);
-    var tt = e.target.closest('.tt');
-    var sb = e.target.closest('.solbtn') || (tt && tt.parentNode.querySelector('.solbtn'));
+    var sb = e.target.closest('.tt');
     if (sb) {
       var li = sb.closest('li'), open = sb.getAttribute('aria-expanded') !== 'true';
-      sb.setAttribute('aria-expanded', open); sb.textContent = open ? 'Ẩn' : 'Lời giải';
+      sb.setAttribute('aria-expanded', open);
       var ex = li.querySelector('.solp');
       if (ex) ex.classList.toggle('hide', !open);
       else if (open) loadSol(function () { renderSol(li); });
@@ -262,7 +263,7 @@
   }
   function runBlock(cb) {
     var out = cb.querySelector('.out'), btn = cb.querySelector('.run'), l = cb.dataset.lang;
-    var x = (window.CP_SOL || {})[cb.closest('li') ? cb.closest('li').dataset.slug : ''], exp = x && x.t ? x.t.out : null;
+    var exp = cb.hasAttribute('data-exp') ? cb.getAttribute('data-exp') : null;
     out.classList.remove('hide', 'ok', 'bad'); btn.disabled = true;
     out.textContent = l === 'py' && !pyReady ? 'Đang tải Python (lần đầu ~10 MB, các lần sau nhanh)…' : 'Đang chạy…';
     var t0 = performance.now();
