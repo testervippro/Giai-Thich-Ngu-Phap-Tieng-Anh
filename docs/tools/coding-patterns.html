@@ -40,7 +40,17 @@
     .cbh { display: flex; align-items: stretch; background: var(--ed-bar); border-bottom: 1px solid var(--ed-bd); font: 12px system-ui, sans-serif; }
     .cbh .tab { padding: 6px 14px; background: var(--ed-tab); color: var(--ed-fg); border-top: 2px solid var(--ed-acc); margin-bottom: -1px; }
     .cbh .cp { margin-left: auto; border: 0; background: transparent; color: var(--ed-gut); font: inherit; padding: 0 12px; cursor: pointer; }
-    .cbh .cp:hover { color: var(--ed-fg); }
+    .cbh .cp:hover, .cbh .edit:hover { color: var(--ed-fg); }
+    .cbh .run { margin-left: auto; border: 0; background: #16825d; color: #fff; font: 600 12px system-ui, sans-serif; padding: 0 12px; cursor: pointer; }
+    .cbh .run:hover { background: #1a9a6e; } .cbh .run:disabled { opacity: .6; cursor: wait; }
+    .cbh .edit { border: 0; background: transparent; color: var(--ed-gut); font: inherit; padding: 0 10px; cursor: pointer; }
+    .cbh .run + .edit + .cp, .cbh .run + .cp { margin-left: 0; }
+    .cb textarea.ed { display: block; width: 100%; box-sizing: border-box; border: 0; padding: 10px 14px; resize: vertical; background: var(--ed-bg); color: var(--ed-fg);
+      font: 13px/1.6 "Cascadia Code","Fira Code",Menlo,Consolas,"SF Mono",ui-monospace,monospace; tab-size: 4; white-space: pre; overflow: auto; }
+    .cb textarea.ed:focus { outline: 2px solid var(--ed-acc); outline-offset: -2px; }
+    .cb .out { margin: 0; padding: 8px 14px; border-top: 1px solid var(--ed-bd); background: var(--ed-bar); color: var(--ed-fg); white-space: pre-wrap; word-break: break-word;
+      font: 12.5px/1.5 Menlo,Consolas,"SF Mono",ui-monospace,monospace; max-height: 260px; overflow: auto; }
+    .cb .out.ok { border-left: 3px solid #16825d; } .cb .out.bad { border-left: 3px solid #d13438; }
     .cbb { display: flex; overflow-x: auto; }
     .cbb pre { margin: 0; padding: 10px 0; font: 13px/1.6 "Cascadia Code","Fira Code",Menlo,Consolas,"SF Mono",ui-monospace,monospace; tab-size: 4; background: transparent; }
     .cbb .ln { flex: none; padding: 10px 14px 10px 12px; text-align: right; color: var(--ed-gut); user-select: none; position: sticky; left: 0; background: var(--ed-bg); }
@@ -122,16 +132,19 @@
   try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
   function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function codeBlocks(code) {
+  function codeBlocks(code, t) {
     var ls = LANGS.filter(function (l) { return code[l[0]]; });
     return '<div class="langs">' + ls.map(function (l) {
         return '<button type="button" data-lang="' + l[0] + '">' + l[1] + '</button>'; }).join('') + '</div>' +
       ls.map(function (l) {
-        var src = code[l[0]], lines = src.split('\n').length, nums = [];
+        var run = t && t[l[0]] && (l[0] === 'py' || l[0] === 'js');
+        var src = code[l[0]] + (run ? '\n\n' + t[l[0]] : ''), lines = src.split('\n').length, nums = [];
         for (var k = 1; k <= lines; k++) nums.push(k);
         return '<div class="cb" data-lang="' + l[0] + '"><div class="cbh"><span class="tab">' + FILE[l[0]] + '</span>' +
+          (run ? '<button type="button" class="run">▶ Chạy</button><button type="button" class="edit">Sửa</button>' : '') +
           '<button type="button" class="cp">Copy</button></div><div class="cbb"><pre class="ln">' + nums.join('\n') + '</pre>' +
-          '<pre class="src"><code class="language-' + HL[l[0]] + '">' + esc(src) + '</code></pre></div></div>'; }).join('');
+          '<pre class="src"><code class="language-' + HL[l[0]] + '">' + esc(src) + '</code></pre></div>' +
+          (run ? '<pre class="out hide" aria-live="polite"></pre>' : '') + '</div>'; }).join('');
   }
   function lcName(slug) { return slug.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); }); }
 
@@ -187,7 +200,7 @@
     p.className = 'solp';
     if (!x) p.innerHTML = '<p class="mut">Chưa có lời giải cho bài này.</p>';
     else p.innerHTML = '<p><b>Đề bài:</b> ' + esc(x.p) + '</p><p><b>Ý tưởng:</b> ' + esc(x.i) + '</p>' +
-      codeBlocks(x.code) + '<p><b>Độ phức tạp:</b> ' + esc(x.cx) + (x.e ? ' · <b>Chú ý:</b> ' + esc(x.e) : '') + '</p>' +
+      codeBlocks(x.code, x.t) + '<p><b>Độ phức tạp:</b> ' + esc(x.cx) + (x.e ? ' · <b>Chú ý:</b> ' + esc(x.e) : '') + '</p>' +
       (x.lc ? '<div class="lc"><a href="https://leetcode.com/problems/' + esc(x.lc) + '/" target="_blank" rel="noopener">Luyện trên LeetCode ↗</a></div>' : '');
     li.appendChild(p); applyLang(p); paint(p);
   }
@@ -201,13 +214,84 @@
       if (ex) ex.classList.toggle('hide', !open);
       else if (open) loadSol(function () { renderSol(li); });
     }
+    var rb = e.target.closest('.run');
+    if (rb) runBlock(rb.closest('.cb'));
+    var eb = e.target.closest('.edit');
+    if (eb) editBlock(eb.closest('.cb'));
     var cp = e.target.closest('.cp');
     if (cp) {
-      var txt = cp.closest('.cb').querySelector('.src code').textContent;
+      var txt = srcOf(cp.closest('.cb'));
       var done = function () { cp.textContent = 'Đã copy ✓'; setTimeout(function () { cp.textContent = 'Copy'; }, 1500); };
       if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () {});
     }
   });
+  // Chạy code ngay trên trang: Python (Pyodide, nạp khi cần) và JavaScript, mỗi lần chạy trong Web Worker riêng có giới hạn thời gian
+  var PYO = 'https://cdn.jsdelivr.net/pyodide/v0.26.4/full/', TLIM = 8000, pyW = null, pyReady = false, pyQ = [];
+  // Trình duyệt không có luồng: cho Thread / ThreadPoolExecutor chạy tuần tự để các bài đa luồng vẫn chạy được
+  var PYPATCH = ['import threading, concurrent.futures as _cf',
+    'class _T(threading.Thread):', '    def start(self): self.run()', '    def join(self, *a, **k): pass',
+    'class _E(_cf.Executor):', '    def __init__(self, *a, **k): pass', '    def submit(self, fn, *a, **k):', '        f = _cf.Future()',
+    '        try: f.set_result(fn(*a, **k))', '        except BaseException as e: f.set_exception(e)', '        return f',
+    'threading.Thread = _T', '_cf.ThreadPoolExecutor = _E'].join('\n');
+  function srcOf(cb) { var ta = cb.querySelector('textarea'); return ta ? ta.value : cb.querySelector('.src code').textContent; }
+  function editBlock(cb) {
+    if (cb.querySelector('textarea')) return;
+    var ta = document.createElement('textarea'), src = srcOf(cb);
+    ta.className = 'ed'; ta.spellcheck = false; ta.value = src; ta.rows = Math.min(src.split('\n').length + 1, 40);
+    ta.addEventListener('keydown', function (e) {
+      if (e.key === 'Tab') { e.preventDefault(); var s = ta.selectionStart; ta.setRangeText('    ', s, ta.selectionEnd, 'end'); }
+      if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); runBlock(cb); }
+    });
+    cb.querySelector('.cbb').replaceWith(ta); cb.querySelector('.edit').remove(); ta.focus();
+  }
+  function workerURL(body) { return URL.createObjectURL(new Blob([body], { type: 'text/javascript' })); }
+  function newPy() {
+    pyReady = false;
+    pyW = new Worker(workerURL('importScripts("' + PYO + 'pyodide.js");var P=loadPyodide({indexURL:"' + PYO + '"});' +
+      'P=P.then(function(p){p.runPython(' + JSON.stringify(PYPATCH) + ');return p});' +
+      'P.then(function(){postMessage({ready:1})},function(e){postMessage({fail:String(e)})});' +
+      'onmessage=async function(e){var p=await P,o=[];p.setStdout({batched:function(s){o.push(s)}});p.setStderr({batched:function(s){o.push(s)}});' +
+      'var ok=1;try{var g=p.globals.get("dict")();await p.runPythonAsync(e.data,{globals:g});g.destroy()}catch(x){ok=0;o.push(String(x.message||x).trim().split("\\n").slice(-4).join("\\n"))}' +
+      'postMessage({out:o.join("\\n"),ok:ok})}'));
+    pyW.onmessage = function (e) {
+      if (e.data.ready) { pyReady = true; var q = pyQ; pyQ = []; q.forEach(function (f) { f(); }); }
+      else if (e.data.fail) { var q2 = pyQ; pyQ = []; pyW = null; q2.forEach(function (f) { f(e.data.fail); }); }
+    };
+  }
+  function runPy(code, done) {
+    if (!pyW) newPy();
+    var go = function (fail) {
+      if (fail) return done('Không tải được Python: ' + fail, 0);
+      var w = pyW, timer = setTimeout(function () { w.terminate(); pyW = null; done('Quá ' + TLIM / 1000 + ' giây — có thể bị vòng lặp vô hạn.', 0); }, TLIM);
+      w.addEventListener('message', function h(e) { if (!('out' in e.data)) return; w.removeEventListener('message', h); clearTimeout(timer); done(e.data.out, e.data.ok); });
+      w.postMessage(code);
+    };
+    if (pyReady) go(); else pyQ.push(go);
+  }
+  function fmt(v) { return typeof v === 'string' ? v : v === undefined ? 'undefined' : (function () { try { return JSON.stringify(v); } catch (e) { return String(v); } })(); }
+  function runJs(code, done) {
+    var u = workerURL('var o=[];console.log=console.info=console.warn=console.error=function(){o.push([].map.call(arguments,' + fmt.toString() + ').join(" "))};' +
+      'function er(x){o.push((x&&x.name?x.name+": ":"")+(x&&x.message||x))}' +
+      'onmessage=function(e){var ok=1,r;try{r=(0,eval)(e.data)}catch(x){ok=0;er(x)}' +
+      'Promise.resolve(r).catch(function(x){ok=0;er(x)}).then(function(){setTimeout(function(){postMessage({out:o.join("\\n"),ok:ok})},0)})}');
+    var w = new Worker(u), timer = setTimeout(function () { w.terminate(); done('Quá ' + TLIM / 1000 + ' giây — có thể bị vòng lặp vô hạn.', 0); }, TLIM);
+    w.onmessage = function (e) { clearTimeout(timer); w.terminate(); URL.revokeObjectURL(u); done(e.data.out, e.data.ok); };
+    w.postMessage(code);
+  }
+  function runBlock(cb) {
+    var out = cb.querySelector('.out'), btn = cb.querySelector('.run'), l = cb.dataset.lang;
+    var x = (window.CP_SOL || {})[cb.closest('li') ? cb.closest('li').dataset.slug : ''], exp = x && x.t ? x.t.out : null;
+    out.classList.remove('hide', 'ok', 'bad'); btn.disabled = true;
+    out.textContent = l === 'py' && !pyReady ? 'Đang tải Python (lần đầu ~10 MB, các lần sau nhanh)…' : 'Đang chạy…';
+    var t0 = performance.now();
+    (l === 'py' ? runPy : runJs)(srcOf(cb), function (res, ok) {
+      btn.disabled = false;
+      var got = String(res).replace(/\s+$/, ''), same = ok && exp != null && got === exp;
+      out.textContent = (got || '(không in ra gì)') + '\n— ' + (!ok ? 'Lỗi' : same ? '✓ Đúng kết quả mong đợi' :
+        exp != null ? '✗ Khác kết quả mong đợi:\n' + exp : 'Xong') + ' · ' + Math.round(performance.now() - t0) + ' ms';
+      out.classList.add(ok && (same || exp == null) ? 'ok' : 'bad');
+    });
+  }
   // Tô màu cú pháp (highlight.js), tô màu từ khoá điều khiển kiểu VS Code
   var CTL = /^(if|else|elif|for|while|do|return|break|continue|switch|case|default|try|catch|except|finally|throw|raise|yield|await|import|from|export|in)$/;
   function paint(root) {
