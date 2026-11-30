@@ -3,6 +3,7 @@
 Đọc PDF bằng `pdftotext -layout` (cần poppler). Mỗi mục: «Cụm [Loại] (định nghĩa EN)» + 1-3 câu ví dụ.
 Cụm có dấu "=" (do/sit/take an exam) tách thành nhiều bản ghi cùng nghĩa/ví dụ.
 """
+import json
 import re
 import subprocess
 
@@ -12,6 +13,8 @@ TAG = re.compile(r"\[\s*(?:verb|noun|adjective|adverb|adj|adv|phrase|preposition
 
 
 def extract(root):
+    vi_f = root / "tools/phrase_src/sc_vi.json"      # nghĩa tiếng Việt tự dịch cho các cụm mới
+    vi = json.loads(vi_f.read_text(encoding="utf-8")) if vi_f.exists() else {}
     txt = subprocess.run(["pdftotext", "-layout", str(root / PDF), "-"], capture_output=True, text=True, check=True).stdout
     lines = [l.strip() for l in txt.splitlines()]
     try:
@@ -52,6 +55,6 @@ def extract(root):
             if re.match(r"^[A-Z][a-z]", h) and not h.startswith("I "):
                 h = h[0].lower() + h[1:]
             # Chỉ giữ cụm + loại từ; KHÔNG đưa định nghĩa / câu ví dụ nguyên văn của sách lên trang công khai
-            out.append({"t": "collocation", "p": h, "m": "", "d": "", "e": "", "ev": "", "g": tag.strip().title().replace(" + ", " + "),
+            out.append({"t": "collocation", "p": h, "m": vi.get(h, ""), "d": "", "e": "", "ev": "", "g": tag.strip().title().replace(" + ", " + "),
                         "x": "Shortcut to English Collocations", "ref": ""})
     return out
