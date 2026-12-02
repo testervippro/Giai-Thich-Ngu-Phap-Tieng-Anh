@@ -1,4 +1,4 @@
-# 🗂️ MỤC LỤC ĐẦY ĐỦ — NGỮ PHÁP (19 CHƯƠNG)
+# 🗂️ MỤC LỤC ĐẦY ĐỦ — NGỮ PHÁP (26 CHƯƠNG)
 
 > Khung toàn bộ trang [📖 Xem tất cả](all.md), xếp đúng thứ tự và cấp mục (**I. → 1. → a.**), dùng để ôn và soạn bài dạy.
 > Chương nào cũng kết thúc bằng phần **🎯 Ví dụ thực tế từ đề ETS 2026**.
@@ -427,3 +427,25 @@
 - 9. Sau As / Than trong so sánh
 - 10. Tổng kết & lưu ý
 - 🎯 **ETS 2026:** 1. Not only … but also · 2. Trong câu hỏi (Listening) · 3. Sau than / as · 4. so + adv + that · 5. Phân từ đầu câu
+
+---
+
+## ➕ PHẦN BỔ SUNG (đối chiếu sách ngữ pháp tham khảo, đã bỏ trùng)
+
+> Các mẫu dưới đây chưa có trong 19 chương trên; công thức + ví dụ ở [📐 Bảng công thức](cong-thuc-ngu-phap.md) (dòng có dấu ➕).
+
+- **Bổ sung vào chương cũ**
+  - Đại từ: *someone else* · *one / ones* · *it is* vs *there is*
+  - Trạng từ: *fairly / rather / quite / pretty* · *hardly / scarcely / barely* · *hard ≠ hardly, late ≠ lately*
+  - Động từ khuyết thiếu: *could* vs *was able to* · *will / should* suy đoán · *may / might as well* · *needn't have V₃* vs *didn't need to* · *be + to V* · *it's been … since*
+  - To V / V-ing: *to be V-ing, to have V₃* · *having V₃* · *my + V-ing* · *go + V-ing* · *wh- + to V* · *N + to V* · *afraid of V-ing / afraid to V* · *mean, go on*
+  - Mệnh đề quan hệ: không xác định (có dấu phẩy) · *which* thay cả mệnh đề · *both of whom / some of which*
+  - Câu tường thuật: *say* vs *tell* · tường thuật *Let's*
+  - Câu: trả lời ngắn · *I do too / I can't either* · *But I do* · *Oh, did you?*
+- **20. Câu sai khiến** — have / get sth V₃ · have sb V₀ · get sb to V · make / let · bị làm gì
+- **21. Thức giả định** — suggest / insist / it is essential + that S V₀ · *were* · thành ngữ giả định
+- **22. Mệnh lệnh, yêu cầu, lời mời, lời khuyên, gợi ý** — Could I…? · Would you mind V-ing / if I V₂? · Why don't we…? · You'd better…
+- **23. Sở thích và mong muốn** — like V-ing / to V · would like to V · prefer A to B · prefer to V rather than V₀ · would rather / sooner · want / wish
+- **24. Số, ngày tháng, đơn vị đo** — a five-year plan · hundreds of · số thứ tự · đọc năm, phân số · per
+- **25. Quy tắc chính tả** — gấp đôi phụ âm · bỏ -e câm · -y → -i · i trước e · -ful · gạch nối
+- **26. Động từ bất quy tắc theo nhóm** — AAA · ABB · ABA · ABC · AAB

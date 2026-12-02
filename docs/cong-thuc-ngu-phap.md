@@ -1,6 +1,6 @@
-nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
+# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (26 CHƯƠNG)
 
-> Toàn bộ cấu trúc / công thức trích từ trang [📖 Xem tất cả](all.md), xếp theo chương — mỗi dòng: **công thức · khi nào dùng · ví dụ**. Xem khung mục lục ở [🗂️ Mục lục đầy đủ](muc-luc-ngu-phap.md).
+> Toàn bộ cấu trúc / công thức của trang [📖 Xem tất cả](all.md) (chương 1–19), cộng thêm các mẫu còn thiếu khi đối chiếu với các sách ngữ pháp tham khảo lớn (đánh dấu ➕, chương 20–26 là phần mới), đã bỏ trùng; xếp theo chương — mỗi dòng: **công thức · khi nào dùng · ví dụ**. Xem khung mục lục ở [🗂️ Mục lục đầy đủ](muc-luc-ngu-phap.md).
 >
 > Ký hiệu: **S** chủ ngữ · **V₀** động từ nguyên mẫu không *to* · **V(s/es)** hiện tại ngôi 3 số ít · **V₂/V-ed** quá khứ · **V₃ / pp** quá khứ phân từ · **O** tân ngữ · **N** danh từ · **adj / adv** tính từ / trạng từ.
 
@@ -38,6 +38,9 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | Who / Whom / Whose / What / Which …? | Đại từ nghi vấn | **Whose** is this? |
 | someone / anyone / no one / everyone / something / nothing… + **V số ít** | Đại từ bất định | **Everyone is** here. |
 | some- (khẳng định, lời mời) · any- (phủ định, nghi vấn) · no- (= not any) | Chọn đại từ bất định | Is there **anything** I can do? |
+| ➕ someone / anything / nowhere… + **else** | "khác, nữa" | Ask **someone else**. / What **else** do you need? |
+| ➕ adj + **one / ones** · the one / the ones + MĐQH | Thay danh từ đếm được đã nhắc | I'll take **the red one**. / **The ones** on the left are cheaper. |
+| ➕ **it** + be + adj / N (chỉ thời tiết, thời gian, khoảng cách) · **there** + be + N (tồn tại) | it is vs there is | **It's** cold. / **There's** a café nearby. |
 | that / those (of) … | Thay danh từ đã nhắc (tránh lặp) | Prices are higher than **those** of last year. |
 
 ## 3. HOÀ HỢP CHỦ NGỮ – ĐỘNG TỪ
@@ -89,6 +92,9 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | Trạng từ nơi chốn + V + S | Đảo ngữ toàn phần | **Here comes** the bus. / **There goes** our train. |
 | Trạng từ phủ định + trợ động từ + S + V | Đảo ngữ (never, rarely, seldom, hardly…) | **Never have I** seen such a mess. |
 | Not a + N + trợ động từ + S + V | Phủ định nhấn mạnh | **Not a drop** of alcohol has he drunk. |
+| ➕ **fairly** (khá – nghĩa tốt) · **rather** (khá – hơi quá / bất ngờ) · **quite** (khá / hoàn toàn) · **pretty** (khá – văn nói) | Sắc thái mức độ | It's **fairly** easy. / It's **rather** expensive. / You're **quite** right. |
+| ➕ **hardly / scarcely / barely** + V (= hầu như không, không dùng thêm *not*) | Phủ định nhẹ | I can **hardly** hear you. |
+| ➕ hard ≠ hardly · late ≠ lately · high ≠ highly · near ≠ nearly | Trạng từ cùng dạng tính từ và dạng -ly khác nghĩa | She works **hard**. / She **hardly** works. |
 | So + adj + be + S + that … | Nhấn mạnh tính từ | **So heavy was** the traffic that we were late. |
 
 ## 6. SO SÁNH
@@ -124,6 +130,12 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | would like / love / prefer + to V · Would you like + to V / N? | Mong muốn, mời lịch sự | Would you like **to join** us? |
 | would rather + V₀ (than V₀) · would rather + O + V₂ | Thích hơn · muốn ai làm | I'd rather you **called** me. |
 | Did + S + use to + V₀? | Câu hỏi với used to | **Did** you **use to** live here? |
+| ➕ **could** (khả năng chung) · **was / were able to** (làm được 1 lần cụ thể) | Khả năng quá khứ | He **was able to** escape. (không: *could escape* cho 1 lần) |
+| ➕ **will / should + V₀** (suy đoán) | Giả định hợp lý | That **will be** the postman. / They **should be** home by now. |
+| ➕ **may / might as well + V₀** | "Chẳng mất gì, làm luôn cũng được" | We **might as well** walk. |
+| ➕ **needn't have + V₃** · **didn't need to + V₀** | Đã làm nhưng thừa · không cần nên (thường) đã không làm | You **needn't have** cooked. / I **didn't need to** wait. |
+| ➕ **be + to V₀** | Mệnh lệnh, sắp xếp chính thức, số phận | You **are to** report at 9. / The PM **is to** visit Hanoi. |
+| ➕ **it is / it's been + khoảng thời gian + since + S + V₂** | Đã bao lâu kể từ | **It's been** two years **since** we met. |
 | may / might + be + V-ing | Có thể **đang** xảy ra | He might be sleeping. |
 | had better (not) + V₀ · Had + S + better …? | Tốt hơn hết nên | You'd better leave now. |
 | may / might / could + **have + V₃** | Có lẽ đã | He may have missed his train. |
@@ -198,6 +210,14 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | **to V / in order to V / so as to V** | Chỉ mục đích | **In order to** access the building, enter the code. |
 | V-ing làm chủ ngữ · giới từ + V-ing | Danh động từ | **Thank you for attending**. |
 | would like + O + to V | Lời mời / mong muốn lịch sự | Would you like **to join** us? |
+| ➕ **to be + V-ing** · **to have + V₃** · **to have been + V-ing** | to V tiếp diễn · hoàn thành | He seems **to be sleeping**. / She seems **to have left**. |
+| ➕ **having + V₃** (V-ing hoàn thành) | Nhấn mạnh việc đã xảy ra trước | He denied **having taken** it. |
+| ➕ **tính từ sở hữu / tân ngữ + V-ing** | V-ing có chủ ngữ riêng | Do you mind **my opening** the window? |
+| ➕ **go / come + V-ing** (hoạt động) | Đi làm gì | **go shopping**, **go swimming** |
+| ➕ verb + **how / what / where / whether + to V** | Hỏi cách thức | I don't know **what to say**. |
+| ➕ **the first / last / only / N + to V** · N + to V (a book to read) | to V thay mệnh đề quan hệ / sau danh từ | She has **a lot of work to do**. |
+| ➕ be afraid **of + V-ing** (sợ chuyện có thể xảy ra) · be afraid **to V** (không dám làm) | Khác nghĩa | I'm afraid **of falling**. / I'm afraid **to ask**. |
+| ➕ mean **to V** (định) · mean **V-ing** (đồng nghĩa với việc) · go on **to V** · go on **V-ing** | Đổi nghĩa theo dạng | Missing the bus **means waiting** an hour. |
 
 ## 11. GIỚI TỪ
 
@@ -307,6 +327,9 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | N (người) + **whom** + S + V | Người, làm tân ngữ | the man **whom** I met |
 | N (vật) + **which / that** + (S) + V | Vật | the car **which** broke down |
 | N + **whose** + N + V | Sở hữu | the woman **whose** car was stolen |
+| ➕ N, **who / which** + V …, (có dấu phẩy, **không dùng that**, không lược đại từ) | MĐQH không xác định (bổ sung thông tin) | My brother, **who** lives in Paris, is a chef. |
+| ➕ …, **which** + V (thay cho cả mệnh đề trước) | Which nối tiếp | He passed, **which** surprised us. |
+| ➕ some / many / all / most / none + **of whom / of which** | Lượng từ + đại từ quan hệ | I have two sisters, **both of whom** are teachers. |
 | N nơi chốn + **where** · thời gian + **when** · the reason + **why** + S + V | Trạng từ quan hệ | the city **where** I was born |
 | N + giới từ + **which / whom** + S + V | Giới từ đặt trước | the room **in which** we met |
 | N + (who/which/that) + S + V | Lược đại từ quan hệ làm **tân ngữ** | the book (that) I bought |
@@ -444,6 +467,8 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | S + asked / wondered + **wh- + S + V** (không đảo) | Câu hỏi Wh- | He asked **where I lived**. |
 | S + asked / told + O + **(not) to V** | Mệnh lệnh, yêu cầu | She told me **not to be** late. |
 | S + asked / begged + **for + N** | Yêu cầu một vật | He **asked for** a glass of water. |
+| ➕ **say** (+ to sb) + that … · **tell + sb** + that … / tell sb to V | say vs tell | He **said** he was busy. / He **told me** he was busy. |
+| ➕ Let's + V₀ → **suggested + V-ing / that S should V₀** | Tường thuật Let's | He **suggested going** out. |
 | S + offered / promised / agreed / refused / threatened + **to V** | V + to V | He offered **to help**. |
 | S + advised / invited / reminded / warned / encouraged + **O + to V** | V + O + to V | She advised me **to rest**. |
 | S + suggested / admitted / denied + **V-ing** | V + V-ing | He suggested **going** out. |
@@ -482,6 +507,105 @@ nó# 📐 BẢNG CÔNG THỨC NGỮ PHÁP (19 CHƯƠNG)
 | **Such** + be + N … that | Nhấn mạnh mức độ | **Such was** his anger **that** … |
 | **Should** + S + V₀ · **Were** + S + to V · **Had** + S + V₃ | Đảo ngữ câu điều kiện 1 / 2 / 3 | **Had I known**, I would have helped. |
 | **So** + aux + S | Đồng tình khẳng định | I like tea. — **So do I**. |
+| ➕ Yes, S + aux · No, S + aux + n't | Trả lời ngắn (không lặp động từ chính) | Do you like it? — **Yes, I do**. |
+| ➕ S + aux + **too** · S + aux + n't + **either** | Đồng tình (không đảo) | I like tea. — **I do too**. / She can't swim. — **I can't either**. |
+| ➕ But S + aux / aux + n't | Phản đối | I don't like it. — **But I do**. |
+| ➕ Oh, aux + S? (câu hỏi bình luận) | Ngạc nhiên, quan tâm | I met Tom. — **Oh, did you?** |
 | **Neither / Nor** + aux + S | Đồng tình phủ định | She can't swim. — **Neither can I**. |
 | … **than / as** + aux + S (trang trọng) | Đảo sau so sánh | She runs faster **than does** her brother. |
 | Here comes / There goes + N | Đảo toàn phần | **Here comes** the bus. |
+
+---
+
+## 20. ➕ CÂU SAI KHIẾN (CAUSATIVE)
+
+| Công thức | Dùng khi | Ví dụ |
+|---|---|---|
+| **have + sth + V₃** | Nhờ / thuê ai làm (không nói ai làm) | I **had my hair cut**. |
+| **get + sth + V₃** | Như trên (văn nói) | We need to **get the car repaired**. |
+| **have + sb + V₀** | Bảo, nhờ ai làm | I'll **have my assistant call** you. |
+| **get + sb + to V** | Thuyết phục ai làm | I **got him to help** me. |
+| **make + sb + V₀** · bị động: be made **to V** | Bắt ai làm | She **made me wait**. / I **was made to wait**. |
+| **let + sb + V₀** (bị động dùng *be allowed to V*) | Cho phép | **Let me** help. |
+| **have + sth + V₃** (chuyện không mong muốn) | Bị ai làm gì | He **had his phone stolen**. |
+| **have / get + sb / sth + V-ing** | Khiến ai / cái gì bắt đầu làm | He **had us laughing**. |
+
+## 21. ➕ THỨC GIẢ ĐỊNH (SUBJUNCTIVE)
+
+| Công thức | Dùng khi | Ví dụ |
+|---|---|---|
+| suggest / recommend / insist / demand / request / propose + **that + S + V₀** | Giả định hiện tại (mọi ngôi dùng V₀, phủ định *not V₀*) | They insisted **that he pay**. / I suggest that she **not go**. |
+| It is **essential / vital / important / necessary / crucial** + that + S + **V₀** | Sau tính từ chỉ sự cần thiết | It is vital that every employee **be** informed. |
+| (Anh – Anh) … that + S + **should + V₀** | Biến thể của dòng trên | It's important that he **should attend**. |
+| If I / he / she **were** … · wish + S + **were** | Giả định quá khứ của *be* | If I **were** you, … |
+| as if / as though + **V₂ / had V₃** · It's time + **V₂** · would rather + S + **V₂** | Giả định không thật | *(xem chương 16)* |
+| **Long live** … · **God bless** you · **Be that as it may** | Thành ngữ giả định cố định | |
+
+## 22. ➕ MỆNH LỆNH, YÊU CẦU, LỜI MỜI, LỜI KHUYÊN, GỢI Ý
+
+| Công thức | Dùng khi | Ví dụ |
+|---|---|---|
+| Can / Could / May I + V₀? | Xin phép (may trang trọng nhất) | **Could I** borrow your pen? |
+| Can / Could / Will / Would you + V₀? · Would you mind + **V-ing**? | Nhờ người khác | **Would you mind closing** the door? |
+| Do you mind **if I** + V(hiện tại)? · Would you mind **if I** + **V₂**? | Xin phép lịch sự | Would you mind if I **opened** the window? |
+| Would you like + N / to V? · Will you + V₀? · How about / What about + **V-ing**? | Lời mời | **Would you like** some tea? |
+| Let's + V₀ · Shall we + V₀? · Why don't we + V₀? · Why not + V₀? | Gợi ý cùng làm | **Why don't we** take a taxi? |
+| You should / ought to / had better + V₀ · If I were you, I'd + V₀ | Lời khuyên | **You'd better** hurry. |
+| I suggest + **V-ing** / that + S + (should) V₀ | Gợi ý trang trọng | I suggest **leaving** early. |
+| V₀! · Please + V₀ · You **will** + V₀ (ra lệnh mạnh) · You **are to** + V₀ | Mệnh lệnh | You **will** do as I say. |
+
+## 23. ➕ SỞ THÍCH VÀ MONG MUỐN
+
+| Công thức | Dùng khi | Ví dụ |
+|---|---|---|
+| like / love / hate / enjoy + **V-ing** | Thích (nói chung) | I **love swimming**. |
+| like + **to V** | Thói quen chọn làm vì thấy đúng / nên | I **like to check** my emails early. |
+| **would like / would love / would hate + to V** | Mong muốn cụ thể (lịch sự) | I'**d like to** order now. |
+| **prefer + N / V-ing + to + N / V-ing** | Thích cái này hơn cái kia (chung) | I **prefer tea to coffee**. / I **prefer walking to driving**. |
+| **prefer + to V + rather than + V₀** | Thích làm hơn | I **prefer to walk rather than drive**. |
+| **would prefer + to V (+ rather than V₀)** | Thích hơn (một lần cụ thể) | I'**d prefer to stay** in tonight. |
+| **would rather / would sooner + V₀ + than + V₀** | Thích làm hơn (văn nói) | I'**d sooner** walk **than** wait. |
+| **want + to V** · **want + O + to V** (không dùng *want that*) | Muốn | I **want you to** come. |
+| **wish + to V** (trang trọng = want) · **wish + O + điều tốt** | Mong muốn / chúc | I **wish to** speak to the manager. / **I wish you** luck. |
+| ⚠️ wish + S + **V₂ / had V₃ / would V₀** | Ước điều không thật | *(xem chương 16)* |
+
+## 24. ➕ SỐ, NGÀY THÁNG, ĐƠN VỊ ĐO
+
+| Công thức | Dùng khi | Ví dụ |
+|---|---|---|
+| **số + N số ít** khi làm tính từ (có gạch nối) | Không thêm -s | a **five-year** plan, a **ten-dollar** bill |
+| hundred / thousand / million + **không -s** khi có số đứng trước · **hundreds / thousands of** + Ns | Số chính xác vs số ước lượng | **two hundred** people / **hundreds of** people |
+| a hundred = one hundred · **and** trước hàng chục (Anh – Anh) | Đọc số | 365 = three hundred **and** sixty-five |
+| first, second, third, fourth… · **the + số thứ tự** | Số thứ tự | **the third** floor |
+| the 4th of July / July (the) 4th · **in** 2026 · **on** Monday 5 May | Ngày tháng | |
+| 1990s = the nineties · 2026 = twenty twenty-six | Đọc năm | |
+| ½ a half · ⅓ a third · ¾ three **quarters** · 0.5 nought / zero point five | Phân số, thập phân | |
+| **per** = a / an | Đơn vị trên | 60 km **an** hour, $5 **a** kilo |
+| How long / high / wide / deep / far / much / many …? | Hỏi kích thước, số lượng | **How far** is it? |
+
+## 25. ➕ QUY TẮC CHÍNH TẢ
+
+| Quy tắc | Khi nào | Ví dụ |
+|---|---|---|
+| **Gấp đôi phụ âm cuối** trước -ed / -ing / -er / -est | Từ 1 âm tiết kết thúc *1 nguyên âm + 1 phụ âm*; từ 2 âm tiết nhấn âm cuối | stop → sto**pp**ed, big → bi**gg**er, begin → begi**nn**ing |
+| Không gấp đôi | Kết thúc w, x, y; hai nguyên âm; nhấn âm đầu | play → played, rain → raining, visit → visited |
+| (Anh – Anh) gấp đôi **-l** dù không nhấn | | travel → trave**ll**ed (Mỹ: traveled) |
+| **Bỏ -e câm** trước hậu tố bắt đầu bằng nguyên âm | | make → making, hope → hoped |
+| Giữ -e trước hậu tố phụ âm (-ment, -ful, -ly) | | hope → hopeful, care → careful |
+| -ce / -ge **giữ e** trước -able / -ous | Giữ âm mềm | notice**able**, coura**geous** |
+| -ie → **-ying** | | lie → lying, die → dying |
+| phụ âm + **y** → **i** (trừ -ing) · nguyên âm + y giữ nguyên | | carry → carried, happy → happiness / play → played |
+| **i trước e**, trừ sau c | | believe, receive (ngoại lệ: weird, seize) |
+| **-ful** chỉ một chữ l | | beautiful, careful (full → -ful) |
+| Gạch nối: tính từ ghép trước danh từ · số 21–99 · một số tiền tố (ex-, self-) | | a well-known writer, twenty-one, self-confident |
+
+## 26. ➕ ĐỘNG TỪ BẤT QUY TẮC — CÁC NHÓM DỄ NHỚ
+
+| Nhóm | Mẫu | Ví dụ |
+|---|---|---|
+| **A – A – A** (3 dạng giống nhau) | cut – cut – cut | put, set, let, hit, cost, shut, hurt, quit, spread, bet |
+| **A – B – B** (V₂ = V₃) | buy – bought – bought | bring, think, teach, catch, seek, fight · send/sent, spend, build, lend · keep/kept, sleep, feel, meet, leave · say/said, pay, lay · make/made, have/had, hear, find, stand, understand, sell, tell, hold |
+| **A – B – A** (V₃ = V₀) | come – came – come | become, run |
+| **A – B – C** (3 dạng khác) | | i – a – u: begin, drink, ring, sing, swim · ow / ew – own: know/knew/known, grow, throw, blow, fly · -en: take/took/taken, give, eat, fall, forget, choose, speak, break, write, drive, ride, rise, see, do, go |
+| **A – A – B** | beat – beat – beaten | |
+| Hai dạng đều đúng (Anh – Anh / Mỹ) | learn – learnt / learned | burn, dream, smell, spell, spoil |
