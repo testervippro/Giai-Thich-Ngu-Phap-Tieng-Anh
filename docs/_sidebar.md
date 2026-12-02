@@ -2,6 +2,7 @@
 - [📖 Xem tất cả (1 trang)](all.md)
 - [🗂️ Mục lục đầy đủ ngữ pháp (26 chương)](muc-luc-ngu-phap.md)
 - [📐 Bảng công thức ngữ pháp (26 chương)](cong-thuc-ngu-phap.md)
+- [📚 Ngữ pháp tổng hợp — 1 file (mục lục + 428 công thức)](Ng%E1%BB%AF%20Ph%C3%A1p%20T%E1%BB%95ng%20H%E1%BB%A3p.md)
 
 # 📘 Ngữ pháp tiếng Anh
 
