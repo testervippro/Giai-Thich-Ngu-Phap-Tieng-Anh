@@ -26,6 +26,7 @@
 - [Chương 4: Câu](SENTENCES.md)
 - [Chương 5: Phối hợp thì](SEQUENCE%20OF%20TENSES.md)
 - [Chương 6: Đảo ngữ](%C4%90%E1%BA%A3o%20Ng%E1%BB%AF.md)
+- [Chương 7: ➕ Bổ sung (sai khiến, giả định, lời mời, sở thích, số, chính tả, động từ BQT)](B%E1%BB%95%20Sung%20Ng%E1%BB%AF%20Ph%C3%A1p.md)
 - **❌ Lỗi sai thường gặp**
   - [📕 Collins Common Errors in English (lỗi của người học, ✅/❌ theo từ loại)](collins-common-errors.md)
   - [❌ 100 Tragically Common Mistakes (100 lỗi kinh điển, có câu sửa)](100-tragically-common-mistakes.md)
