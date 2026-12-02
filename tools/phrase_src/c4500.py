@@ -24,7 +24,10 @@ TYPO = {"familly": "family", "takhe": "take", "lght": "light", "stidk": "stick",
         "bein": "be in", "beinno": "be in no", "beinthe": "be in the", "jabel": "label", "pive": "give", "juck": "luck",
         "inthe": "in the", "atthe": "at the", "onthe": "on the", "tothe": "to the", "ofthe": "of the", "ina": "in a",
         "ona": "on a", "goto": "go to", "offa": "off a", "belike": "be like", "ofa": "of a", "indribs": "in dribs", "schoo": "school", "leaveln": "leave in",
-        "hoggle": "boggle", "siturn": "turn", "alotof": "a lot of", "fect": "feet", "binal": "final", "reglons": "regions", "susplelon": "suspicion", "oll": "oil", "alotof": "a lot of"}
+        "hoggle": "boggle", "siturn": "turn", "alotof": "a lot of", "ata": "at a", "puta": "put a", "missa": "miss a", "runupa": "run up a",
+        "fora": "for a", "toa": "to a", "asa": "as a", "callin": "call in", "upto": "up to", "pickup": "pick up", "toa": "to a",
+        "ahead-on": "a head-on", "venem": "venom", "deprade": "degrade", "fenewable": "renewable", "jand": "land",
+        "anlmposing": "an imposing", "vererony": "ceremony", "fect": "feet", "binal": "final", "reglons": "regions", "susplelon": "suspicion", "oll": "oil", "alotof": "a lot of"}
 KEEP = re.compile(r"(^|/)(sb|sth|sb's|sth's|someone|somebody|something|someone's|somebody's|oneself|one's)\W*($|/)", re.I)
 TWO = set("a i an am as at be by do go he if in is it me my no of on or so to up us we".split())
 BADPIECE = {"goin", "ina", "ona", "inthe", "atthe", "thewind", "ofa", "toa"}
@@ -130,6 +133,8 @@ def fix(p):
     p = re.sub(r"[A-Za-z][A-Za-z']+", lambda m: TYPO.get(m.group(0).lower(), m.group(0)), p)
     p = re.sub(r"[A-Za-z][A-Za-z']+\b(?!\))", lambda m: split_word(m.group(0)), p)     # "origina)" = original: để nguyên
     p = p.replace("ind ribs", "in dribs")
+    if re.match(r"(?i)(c[uy]m|sm|cumtu)", p) and sum(w.isupper() for w in p.split()) >= 1 and len(p.split()) <= 4:
+        return ""                             # tiêu đề mục OCR: "cum TUCO", "CUMTUCODINN afforestation effort"
     if re.fullmatch(r"c[uy]m\b.*|sm\b.*|\w{1,4},?", p, re.I) and not re.search(r"[a-z]{3}.*\s", p):
         return ""                             # tiêu đề mục OCR ("CUM TU CO DINH") / mẩu chữ lẻ
     p = re.sub(r"(?<=\w) [b-hj-zB-HJ-Z] (?=\w)", " ", p)        # chữ cái lẻ lạc giữa cụm: "movable t feast"
