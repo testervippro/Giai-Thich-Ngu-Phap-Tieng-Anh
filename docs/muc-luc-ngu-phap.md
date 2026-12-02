@@ -449,3 +449,4 @@
 - **24. Số, ngày tháng, đơn vị đo** — a five-year plan · hundreds of · số thứ tự · đọc năm, phân số · per
 - **25. Quy tắc chính tả** — gấp đôi phụ âm · bỏ -e câm · -y → -i · i trước e · -ful · gạch nối
 - **26. Động từ bất quy tắc theo nhóm** — AAA · ABB · ABA · ABC · AAB
+- **Đối chiếu toàn bộ 364 mục của sách tham khảo** — thêm 76 mẫu vào các chương 1, 2, 4, 5, 6, 7, 9, 10, 12, 16, 17, 24 (bảng "➕ Bổ sung" cuối mỗi chương trong [📐 Bảng công thức](cong-thuc-ngu-phap.md)): *a piece of* · *We all* · *What's he like?* · *most + adj* · *easy to read* · *be bound to* · *never felt better* · *than I am / than me* · *will / would thói quen* · *must be V-ing* · *could have V₃ (trách)* · *be about to* · *bị động giữ giới từ* · *be supposed to* · *it takes … to V* · *find it + adj + to V* · *worth V-ing / feel like* · *prevent O from V-ing* · *so kind as to* · *It's a pity that* · *I hope so / I'm afraid not* · *if you would* · *if + should* · *Let's not* …
