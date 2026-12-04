@@ -177,6 +177,8 @@
 # 🇨🇳 Tiếng Trung
 
 - [🗣️ Phát âm (pinyin) — có audio](tieng-trung-phat-am.md)
+- [🎬 Phát âm qua video — 12 bài theo thứ tự](tieng-trung-phat-am-video.md)
+- [🔤 Bảng pinyin đầy đủ — 23 thanh mẫu · 39 vận mẫu · 410 âm tiết](tieng-trung-bang-pinyin.md)
 - [1000 câu ngắn Trung – Anh](1000-short-phrases-Chinese-English.md)
 - [📖 Học chữ Hán — 3.115 thẻ · câu chuyện · chuyển động · luyện viết](hanzi-viewer/write.html)
 - [🔍 So 2136 Kanji với 3000 chữ Hán](hanzi-viewer/kanji-vs-3000.html)

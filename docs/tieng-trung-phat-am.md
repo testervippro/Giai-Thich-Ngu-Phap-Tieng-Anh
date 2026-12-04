@@ -2,6 +2,7 @@
 
 > Tóm tắt và viết lại từ video **"HỌC HẾT 100% PHÁT ÂM TIẾNG TRUNG"** của kênh *Tiếng Trung 21 Ngày* (cô Phương Thảo): [xem video trên YouTube](https://www.youtube.com/watch?v=kSkw8WL3Nn0).
 > Ví dụ trong video được ghi lại bằng chữ Hán + pinyin chuẩn (phụ đề tự động của YouTube chỉ ghi theo âm tiếng Việt). Bấm 🔊 để nghe giọng Trung đọc (giọng của trình duyệt).
+> 🎬 Muốn xem video từng phần (thanh mẫu, vận mẫu, thanh điệu, biến điệu) theo thứ tự: [Phát âm qua video — 12 bài](tieng-trung-phat-am-video.md).
 
 Một âm tiết pinyin gồm 3 phần, giống tiếng Việt:
 
