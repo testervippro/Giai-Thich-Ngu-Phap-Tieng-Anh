@@ -1,6 +1,6 @@
 # TOEIC ETS 2026 Reading – Cụm từ & Fixed Expressions (gộp)
 
-Gồm 2 phần: **Phần A** – Fixed expressions cho Speaking (mẫu câu giao tiếp/thư từ/chat); **Phần B** – 2.973 cụm từ/collocation theo chủ đề.
+Gồm 2 phần: **Phần A** – Fixed expressions cho Speaking (mẫu câu giao tiếp/thư từ/chat); **Phần B** – 2.973 cụm từ/collocation theo chủ đề. **Phần C (mới)** – 686 cụm bổ sung từ bộ *TOEIC LR Collection 2* (Target 900+), không trùng Phần B.
 
 Nguồn: toeic-ets-2026-reading (Test 1–10, bản OCR; nghĩa tiếng Việt và phân nhóm chưa được kiểm tra thủ công).
 
@@ -3172,3 +3172,749 @@ Tổng: 2973 cụm (đã loại trùng). Nguồn: toeic-ets-2026-reading (Test 1
 | wish to | muốn | residents who wish to sell a home (P5-122) | T1 |
 | with any certainty | một cách chắc chắn | Analysts cannot say with any certainty (P5-113) | T1 |
 | with two more days to go | còn hai ngày nữa | with just two more days to go (P5-128) | T2 |
+
+<!-- C2-PHRASES:START -->
+
+---
+
+# PHẦN C – Cụm từ bổ sung từ TOEIC LR Collection 2 (Target 900+)
+
+Tổng: 686 cụm **mới** (đã loại những cụm trùng với Phần B). Nguồn: TOEIC LR Collection 2, Test 1–10, Part 5–7. Cột "Ví dụ" chỉ là đoạn ngắn trong đề; nghĩa tiếng Việt do AI viết, chưa kiểm tra thủ công.
+
+### Office (87)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| accept full responsibility for | chịu toàn bộ trách nhiệm về | accepts full responsibility for receiving deliveries (P5-114) | C2-T2 |
+| advance notice | thông báo trước | whether advance notice is required (P6-145) | C2-T6 |
+| advance permission | sự cho phép trước | without advance permission from the tenant (P5-121) | C2-T8 |
+| allow time for questions | dành thời gian cho câu hỏi | please allow time for their questions (P7-154) | C2-T6 |
+| an exception to the policy | ngoại lệ đối với quy định | a written exception to the equipment policy (P5-109) | C2-T7 |
+| as previously advised | như đã thông báo trước đó | remain as previously advised (P6-146) | C2-T8 |
+| assign a reference number | cấp mã số tham chiếu | assigned reference number WO-4817 (P6-135) | C2-T1 |
+| at unannounced intervals | định kỳ không báo trước | reviewed at unannounced intervals (P6-134) | C2-T9 |
+| at your earliest convenience | sớm nhất khi có thể | reply ... at your earliest convenience (P6-138) | C2-T1 |
+| be canceled automatically | bị hủy tự động | is canceled automatically (P7-159) | C2-T4 |
+| be checked against | được đối chiếu với | Corrections are checked against our records (P6-141) | C2-T7 |
+| be held for sth | được giữ lại/dời sang | automatically be held for the June edition (P7-151) | C2-T4 |
+| be held over to | bị dời sang (ngày sau) | held over to the next business day (P7-151) | C2-T9 |
+| be in order | hợp lệ, đầy đủ | Your file is otherwise in order (P7-154) | C2-T2 |
+| be issued a badge | được cấp thẻ | signed in, issued a badge (P6-131) | C2-T9 |
+| be redirected to | được chuyển hướng đến | will be redirected by mailroom staff to (P5-111) | C2-T7 |
+| be returned to general stock | được trả về kho chung | Anything not picked up... is returned to general stock (P7-185) | C2-T8 |
+| be routed to | được chuyển đến (bộ phận) | Routed to the Scheduling Team (P7-181) | C2-T4 |
+| be tied up | đang bận | she is tied up in a meeting (P7-154) | C2-T9 |
+| block out time | dành riêng, khóa lịch thời gian | the technician time ... has been blocked out (P6-140) | C2-T4 |
+| bring sth up to date | cập nhật | the register could be brought up to date (P7-194) | C2-T6 |
+| business day | ngày làm việc | held ... for five business days (P5-105) | C2-T2 |
+| by the close of business | trước giờ đóng cửa (cuối ngày làm việc) | by the close of business on Monday (P7-180) | C2-T1 |
+| check sth against sth | đối chiếu cái gì với cái gì | check their names against the day's appointment list (P5-108) | C2-T6, C2-T8 |
+| closing date | hạn chót | before the March 14 closing date (P7-151) | C2-T6, C2-T7, C2-T10 |
+| come due | đến hạn | routine tasks that come due during that period (P6-131) | C2-T7 |
+| confirm sth in writing | xác nhận bằng văn bản | a supervisor confirms the loss in writing (P5-123) | C2-T6, C2-T9 |
+| courier charges | phí chuyển phát | lowered the mailroom's monthly courier charges (P5-115) | C2-T4 |
+| cover sb's desk | làm thay phần việc của ai | agreed to cover my desk while I am out (P6-131) | C2-T7 |
+| create a record of | lập hồ sơ ghi nhận | to create a record of every article received (P6-131) | C2-T6 |
+| cut back sharply | cắt giảm mạnh | had already been cut back sharply (P7-189) | C2-T2 |
+| direct questions to | gửi thắc mắc đến | Please direct questions to Office Services (P6-134) | C2-T9 |
+| extension request | đơn xin gia hạn | only with a written extension request (P6-137) | C2-T4 |
+| feedback form | phiếu góp ý | a short feedback form before Friday (P5-104) | C2-T9 |
+| forward sth directly to sb | chuyển thẳng cái gì cho ai | should be forwarded directly to him (P5-117) | C2-T4 |
+| forward sth to sb for approval | chuyển cho ai phê duyệt | forward it to me for approval (P7-161) | C2-T1 |
+| hand in | nộp | all work must be handed in by Friday (P7-161) | C2-T6, C2-T8, C2-T9, C2-T10 |
+| hold sth on file | lưu hồ sơ | is held on file here (P7-169) | C2-T10 |
+| in writing | bằng văn bản | wants any change to the start time ... in writing (P7-165) | C2-T5 |
+| itemized list | danh sách liệt kê chi tiết từng món | Send us an itemized list of the pieces (P7-148) | C2-T3, C2-T9 |
+| keep detailed records of | lưu hồ sơ chi tiết về | keeps detailed ----- of every item loaned out (P5-101) | C2-T1 |
+| keep on record | lưu hồ sơ | A file that is missing a listed document is kept on record (P7-177) | C2-T5 |
+| keep sth on file | lưu giữ trong hồ sơ | the items listed below were kept on file (P7-149) | C2-T2, C2-T9 |
+| keep sth on hand | luôn có sẵn | keeps four spare toner cartridges on hand (P5-128) | C2-T2 |
+| leave sth with sb | để ai lo việc gì | Leave that part with me (P7-173) | C2-T10 |
+| look over sth | xem qua, rà soát | Please look over the attached summary (P6-142) | C2-T4 |
+| match sth against sth | đối chiếu cái gì với cái gì | matched against your own customer file (P7-182) | C2-T3 |
+| match the record on file | khớp với hồ sơ lưu | matches the record on file (P6-132) | C2-T6 |
+| notify sb in writing | thông báo cho ai bằng văn bản | notify the building office in writing (P5-121) | C2-T8 |
+| obtain written confirmation | nhận được xác nhận bằng văn bản | obtain written confirmation that our place is held (P7-200) | C2-T3 |
+| off-site storage | kho lưu trữ bên ngoài | will be moved to off-site storage (P7-155) | C2-T7 |
+| on a scale where | trên thang điểm mà | On a scale where 1 means poor (P7-147) | C2-T5 |
+| pass over | bỏ qua | that position is to be passed over (P7-148) | C2-T2 |
+| pass sth on | chuyển tiếp cho người khác | pass the packet on in the order shown (P7-147) | C2-T2, C2-T10 |
+| postage costs | chi phí bưu phí | kept monthly postage costs well below (P5-118) | C2-T9 |
+| prepaid envelope | phong bì trả cước sẵn | in the prepaid envelope by March 14 (P6-138) | C2-T10 |
+| provisionally place | tạm xếp (lịch, phòng) | We have provisionally placed the course (P7-149) | C2-T7 |
+| put sth in writing | xác nhận bằng văn bản | put the two o'clock in writing (P7-171) | C2-T8 |
+| read sth in full | đọc toàn bộ | have now read in full the product manual (P7-179) | C2-T2 |
+| records policy | chính sách lưu trữ hồ sơ | Under the records policy adopted last year (P5-107) | C2-T4 |
+| remain on file | vẫn được lưu trong hồ sơ | remains on file with this office (P7-169) | C2-T4 |
+| remain on the premises | phải để lại trong khuôn viên công ty | laptops must normally remain on the premises (P5-109) | C2-T7 |
+| renewal form | mẫu đơn gia hạn | permit renewal forms to every tenant (P5-104) | C2-T10 |
+| report to the reception desk | trình diện tại quầy lễ tân | please report to the reception desk (P6-144) | C2-T2 |
+| route calls to | chuyển cuộc gọi tới | route calls directly to the person concerned (P6-139) | C2-T7 |
+| run past noon | kéo dài quá trưa | My client meeting... usually runs past noon (P7-151) | C2-T7 |
+| save yourself the trip | khỏi phải mất công đi | Save yourself the trip (P7-175) | C2-T10 |
+| sign for sth | ký nhận cái gì | Our receiving desk can sign for them (P6-133) | C2-T8, C2-T10 |
+| sign out (a vehicle) | ký mượn (xe/thiết bị) | you signed out for the Site Surveys department (P7-149) | C2-T9 |
+| sign out sth | ký mượn | which supervisors sign out separately (P5-117) | C2-T10 |
+| sign up on sth | đăng ký trên (lịch, danh sách...) | sign up on the shared calendar (P5-101) | C2-T3 |
+| signed release form | giấy ủy quyền nhận hàng có chữ ký | without a signed release form (P7-152) | C2-T7 |
+| sit in | tham dự (ngồi nghe) | we cannot all sit in at once (P7-169) | C2-T8 |
+| standing appointments | lịch hẹn cố định | because of standing client appointments (P7-178) | C2-T1 |
+| standing booking | lịch đặt phòng cố định định kỳ | holds a standing booking for Room 214 (P6-143) | C2-T6 |
+| submission deadline | hạn chót nộp | before the Friday submission deadline (P5-116) | C2-T7 |
+| submit a discrepancy form | nộp mẫu báo sai lệch | submit a discrepancy form to Operations (P7-149) | C2-T1 |
+| submit a written request | nộp yêu cầu bằng văn bản | the driver submits a written request (P5-102) | C2-T3 |
+| take over sth | tiếp quản việc gì | the front desk to take over the evening handling (P7-176) | C2-T8, C2-T9 |
+| take receipt of | nhận (hàng) | whether I can take receipt of it (P7-153) | C2-T9 |
+| verify sth against sth | đối chiếu cái gì với cái gì | verified every customer address against the details (P5-125) | C2-T5 |
+| with reference to | liên quan đến, căn cứ theo | With reference to the placement notice (P7-194) | C2-T4 |
+| without further screening | không cần sàng lọc thêm | register new students without further screening (P5-109) | C2-T8 |
+| without interruption | không bị gián đoạn | keep working on the third floor without interruption (P5-110) | C2-T1 |
+| written approval | sự phê duyệt bằng văn bản | returned the draft with your written approval (P7-161) | C2-T8 |
+| written authorization from sb | sự cho phép bằng văn bản của ai | require written authorization from the finance director (P5-118) | C2-T3 |
+| written notice | thông báo bằng văn bản | ten days' written notice (P7-195) | C2-T9 |
+
+### HR-Jobs (73)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a shortage of | sự thiếu hụt | a temporary shortage of qualified teachers (P5-130) | C2-T6, C2-T9 |
+| accept a position | nhận một vị trí công việc | accepted positions at other schools (P5-130) | C2-T6 |
+| act as | đóng vai trò, làm | act as the contact person (P6-141) | C2-T10 |
+| advance to the second stage | vào vòng thứ hai | has advanced to the second stage (P6-143) | C2-T2 |
+| announce plans to do sth | công bố kế hoạch làm gì | has announced plans to retire (P6-139) | C2-T1 |
+| appoint sb to do sth | chỉ định ai làm gì | must appoint one person to confirm its shared listings (P6-140) | C2-T7 |
+| assume sb's responsibilities | đảm nhận trách nhiệm của ai | assume his day-to-day responsibilities (P7-160) | C2-T1 |
+| at sb's written request | theo yêu cầu bằng văn bản của ai | I am writing at your written request (P6-135) | C2-T6 |
+| availability form | phiếu đăng ký thời gian rảnh | the availability form you submitted (P7-168) | C2-T10 |
+| be chosen as sb's successor | được chọn làm người kế nhiệm | has been chosen as her successor (P6-141) | C2-T1 |
+| be deferred to | bị hoãn sang | is deferred to the next scheduling round (P7-173) | C2-T9 |
+| be in charge of | phụ trách | in charge of each night shift (P5-106) | C2-T1 |
+| be in place | được bố trí, sẵn sàng đảm nhiệm | expected to be in place by the end (P6-141) | C2-T1, C2-T4 |
+| be kept on | được giữ lại làm việc | have been kept on (P7-164) | C2-T9 |
+| be matched with sb | được ghép cặp với ai | matched with a partner from another team (P7-153) | C2-T4 |
+| be named + position | được bổ nhiệm làm | before being named branch manager in 2006 (P6-140) | C2-T1 |
+| be on personal leave | nghỉ phép việc riêng | away from the office on approved personal leave (P7-160) | C2-T1 |
+| benefit enrollment form | mẫu đăng ký phúc lợi | completed benefit enrollment forms will be collected (P5-126) | C2-T7 |
+| bring experience to the role | mang kinh nghiệm vào vị trí | brings considerable experience to the role (P6-142) | C2-T1 |
+| certificate lapses | chứng chỉ hết hạn | My certificate lapses on March 14 (P7-188) | C2-T6 |
+| certificate of participation | giấy chứng nhận tham gia | receive a certificate of participation (P5-123) | C2-T4 |
+| charge through payroll | trừ vào lương | charged through payroll under Clothing Standard CS-9 (P7-151) | C2-T6 |
+| competitive salaries | mức lương cạnh tranh | advertise competitive salaries for entry-level positions (P5-129) | C2-T4 |
+| complete N months of service | làm việc đủ N tháng | completes six months of service (P7-160) | C2-T8 |
+| continuing education | đào tạo liên tục, giáo dục thường xuyên | depends on continuing education rather than (P6-135) | C2-T4 |
+| continuous service | thâm niên làm việc liên tục | fewer than two years of continuous service (P7-159) | C2-T1 |
+| cooperate closely with | hợp tác chặt chẽ với | cooperates closely with line supervisors (P5-125) | C2-T1 |
+| entry-level work | công việc cấp đầu vào | he was hired for entry-level work (P6-135) | C2-T6 |
+| extend an offer | đưa ra lời mời làm việc | before any offer is extended (P5-117) | C2-T2 |
+| family commitments | việc gia đình | the fifth day for family commitments (P7-168) | C2-T4 |
+| formal interview | phỏng vấn chính thức | invited to a formal interview (P5-106) | C2-T9 |
+| hiring portal | cổng tuyển dụng trực tuyến | through the company's hiring portal (P5-123) | C2-T8 |
+| hold a hiring session | tổ chức buổi tuyển dụng | is holding an open hiring session (P6-139) | C2-T3 |
+| hold a valid license | có giấy phép còn hiệu lực | drivers must hold a valid license (P6-140) | C2-T3 |
+| home base | nơi làm việc chính được ghi nhận | My recorded home base is still the Dorwich Hub (P7-184) | C2-T2 |
+| in recognition of | để ghi nhận | In recognition of that effort (P6-141) | C2-T8 |
+| indicate a preference for | cho biết lựa chọn ưu tiên đối với | indicate a preference for either the early (P5-102) | C2-T4 |
+| internal candidate | ứng viên nội bộ | before the internal candidates are invited (P5-106) | C2-T9 |
+| make sth effective on (date) | cho có hiệu lực từ (ngày) | make the change effective on 1 April (P7-185) | C2-T2 |
+| night shift | ca đêm | operators assigned to the night shift (P5-106) | C2-T10 |
+| nomination period | thời gian nhận đề cử | The nomination period ... is now open (P7-158) | C2-T1 |
+| obtain sb's agreement | có được sự đồng ý của ai | Obtain the person's agreement before anything is sent (P7-159) | C2-T8 |
+| on duty | đang trực | valid first-aid certificates on duty (P7-188) | C2-T6 |
+| on short notice | trong thời gian báo trước ngắn | can be placed on short notice (P5-125) | C2-T8 |
+| on the spot | ngay tại chỗ | interviews will be held on the spot (P6-141) | C2-T3 |
+| overtime claim | yêu cầu thanh toán làm thêm giờ | authorization of each overtime claim (P5-126) | C2-T4 |
+| overtime request | đơn xin làm thêm giờ | weekend overtime requests require (P5-118) | C2-T3 |
+| paid time off | nghỉ phép có lương | your paid time off preference return (P7-172) | C2-T9 |
+| pay cycle | kỳ trả lương | until the following pay cycle (P5-102) | C2-T6 |
+| payroll deductions | khoản khấu trừ lương | before payroll deductions can begin (P5-121) | C2-T4 |
+| prior authorization | sự cho phép trước | Courses taken without prior authorization (P7-164) | C2-T1 |
+| promote professional growth | thúc đẩy phát triển nghề nghiệp | promote ongoing professional growth (P7-165) | C2-T1 |
+| prove successful | tỏ ra thành công | telephone interviews held last week proved successful (P5-109) | C2-T6 |
+| put forward sb | đề cử ai | put forward one staff member for a session (P7-190) | C2-T2 |
+| recommend sb without reservation | giới thiệu ai không chút do dự | I recommend Mr. Reyes without reservation (P6-138) | C2-T6 |
+| recruitment agency | công ty tuyển dụng | using an outside recruitment agency (P7-158) | C2-T8 |
+| register directly with sb | đăng ký trực tiếp với ai | register directly with the training coordinator (P5-101) | C2-T3 |
+| register in advance | đăng ký trước | may register in advance through Friday (P6-141) | C2-T3 |
+| regular duties | công việc thường ngày | while continuing your regular duties (P6-141) | C2-T10 |
+| remain current | luôn được cập nhật | numbers listed in personnel files must remain current (P5-101) | C2-T2 |
+| remain unfilled | vẫn còn trống (vị trí tuyển dụng) | two kitchen supervisor positions remain unfilled (P5-119) | C2-T5 |
+| report to sb | trình diện ai | please report to Victor Bergstrom (P7-171) | C2-T10 |
+| shift supervisor | giám sát ca | inspected by the shift supervisor (P5-112) | C2-T10 |
+| short-handed | thiếu người | We're short-handed at the counter (P7-149) | C2-T10 |
+| speak openly about | nói chuyện cởi mở về | speak openly about workplace difficulties (P7-153) | C2-T4 |
+| staffing request | yêu cầu bổ sung nhân sự | now enter staffing requests through the online system (P5-101) | C2-T10 |
+| step back from daily management | rút khỏi việc điều hành hằng ngày | will step back from daily management (P7-172) | C2-T7 |
+| submit a signed correction form | nộp mẫu đính chính có chữ ký | must submit a signed correction form (P5-119) | C2-T2 |
+| suggestion program | chương trình góp ý sáng kiến | the staff suggestion program (P6-139) | C2-T10 |
+| unclaimed days lapse | ngày nghỉ không đăng ký sẽ mất hiệu lực | after which unclaimed days lapse (P6-141) | C2-T8 |
+| vacant position | vị trí đang trống | the vacant accounting position (P5-120) | C2-T1 |
+| withdraw from consideration | rút khỏi danh sách xét tuyển | two of the finalists withdrew from consideration (P5-120) | C2-T1 |
+| written references | thư giới thiệu bằng văn bản | written references from two previous supervisors (P5-117) | C2-T2 |
+
+### Finance (87)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a batch is settled | một lô được thanh toán | A batch is settled only when (P7-174) | C2-T8 |
+| a considerable reduction in | sự giảm đáng kể về | a considerable and welcome reduction in total lodging costs (P5-117) | C2-T1 |
+| a full breakdown of | bảng chi tiết đầy đủ về | a full breakdown of the individual fees (P5-125) | C2-T2 |
+| a sharp rise in | sự tăng mạnh về | a sharp rise in paper and delivery costs (P5-107) | C2-T9, C2-T10 |
+| accounts payable | các khoản phải trả | the accounts payable team will begin (P5-101) | C2-T6 |
+| add up | cộng lại | I added those charges up (P7-195) | C2-T10 |
+| annual ceiling | hạn mức tối đa hằng năm | each category has its own annual ceiling (P7-166) | C2-T1 |
+| annual dues | hội phí hằng năm | whose annual dues have been paid (P5-120) | C2-T5 |
+| at no cost to sb | không tốn chi phí cho ai | at no cost to the tenant (P7-184) | C2-T7 |
+| at one's own cost | tự chịu chi phí | supplying an adapter frame ... at our own cost (P7-161) | C2-T2 |
+| at one's own expense | tự chịu chi phí | mailed to students at their own expense (P5-130) | C2-T8 |
+| be charged at the standard rate | bị tính phí theo mức tiêu chuẩn | charged at the standard extra-volume rate (P7-179) | C2-T3 |
+| be countersigned by | được ký xác nhận bởi | must be countersigned by the officer (P7-182) | C2-T9 |
+| be covered by | được chi trả bởi | covered by the city's recreation budget (P5-114) | C2-T10 |
+| be credited to your account | được ghi có vào tài khoản | unused days will be credited to your account (P7-166) | C2-T7 |
+| be exchanged for cash | được quy đổi thành tiền mặt | cannot be exchanged for cash (P7-164) | C2-T8 |
+| be fully covered by insurance | được bảo hiểm chi trả toàn bộ | fully covered by the shop's insurance policy (P5-124) | C2-T3 |
+| be quoted separately | được báo giá riêng | is quoted separately (P7-159) | C2-T10 |
+| be reimbursed for | được hoàn trả chi phí | are reimbursed for half of their monthly dues (P5-125) | C2-T4 |
+| be subject to approval | phải được phê duyệt | remain subject to approval by the regional office (P5-107) | C2-T5 |
+| bill directly to | tính tiền trực tiếp vào | room charge billed directly to the company account (P7-155) | C2-T5 |
+| billing cycle | kỳ thanh toán | beginning with the March billing cycle (P7-149) | C2-T5 |
+| billing terms | điều khoản thanh toán | existing contracts, schedules, and billing terms (P6-133) | C2-T3 |
+| carry across in full | được chuyển sang toàn bộ | Credit earned on supply orders carries across in full (P7-190) | C2-T5 |
+| certificate of liability insurance | giấy chứng nhận bảo hiểm trách nhiệm | Current certificate of liability insurance (P7-177) | C2-T5 |
+| charge sth to sb's department | tính chi phí vào bộ phận của ai | charges the cost to the borrower's department (P7-150) | C2-T9 |
+| claim the amount back | đòi hoàn lại số tiền | not pay for the room and claim the amount back (P7-155) | C2-T5 |
+| cover sb's share | trả thay phần của ai | I'll cover your share (P7-152) | C2-T8 |
+| cover the cost of | chi trả chi phí cho | arrange and cover the cost of a security attendant (P7-194) | C2-T1 |
+| credit toward sth | khoản tín dụng dùng cho | as credit toward a future rental (P6-145) | C2-T3 |
+| divide sth evenly between | chia đều giữa (hai bên) | divides the machine's monthly lease cost evenly (P5-128) | C2-T9 |
+| estimated usage | mức sử dụng ước tính | statement shows estimated usage (P7-147) | C2-T6 |
+| expense form | mẫu kê khai chi phí | attached to the online expense form (P5-113) | C2-T8 |
+| expense system | hệ thống quản lý chi phí | began using the new expense system (P5-104) | C2-T9 |
+| fall within the budget | nằm trong ngân sách | all three bids fell within the approved budget (P5-111) | C2-T4 |
+| file a reimbursement claim | nộp yêu cầu hoàn tiền | file a reimbursement claim along with the receipt (P7-164) | C2-T1 |
+| financing arrangement | thỏa thuận trả góp/tài trợ | under the financing arrangement agreed during your visit (P7-147) | C2-T1 |
+| fiscal year | năm tài chính | its last completed fiscal year (P7-191) | C2-T7 |
+| handling charge | phí xử lý | at a handling charge of $1.50 per copy (P7-150) | C2-T5 |
+| hold up payment | làm chậm việc thanh toán | arrives the next morning holds up payment (P7-175) | C2-T3 |
+| hourly rate | mức phí theo giờ | charged at an hourly rate (P7-159) | C2-T10 |
+| incur a charge | phát sinh/chịu một khoản phí | incurs an additional hourly charge (P5-114) | C2-T6 |
+| initial term | kỳ hạn hợp đồng ban đầu | Sign a three-year initial term (P6-141) | C2-T2 |
+| issue a fee agreement | phát hành thỏa thuận thù lao | the accounting office will issue your fee agreement (P7-150) | C2-T7 |
+| late fees | phí trả muộn | Late fees of 40 cents per day (P7-155) | C2-T6 |
+| lease cost | chi phí thuê | the machine's monthly lease cost (P5-128) | C2-T9 |
+| money changes hands | tiền được trao tay | No money changes hands before a sale (P7-153) | C2-T2 |
+| month to month | theo từng tháng (gia hạn tháng một) | Rental then continues month to month (P7-160) | C2-T5 |
+| monthly installment | trả góp hàng tháng | Payment by monthly installment will not be offered (P7-173) | C2-T4 |
+| no longer match | không còn khớp | no longer match the delivery records kept (P5-101) | C2-T6 |
+| open a checking account | mở tài khoản thanh toán | open a business checking account (P5-109) | C2-T3 |
+| overdue invoice | hóa đơn quá hạn | a two-week extension on the overdue invoice (P5-112) | C2-T4 |
+| pay for sth in full | thanh toán đầy đủ | must be paid for in full by (P6-144) | C2-T4 |
+| pay full value for | trả đủ giá trị cho | still pays full value for used copies (P5-116) | C2-T8 |
+| pay in full | thanh toán đầy đủ | pay in full on collection (P6-136) | C2-T9, C2-T10 |
+| payment cycle | kỳ thanh toán | included in the next payment cycle (P5-126) | C2-T4 |
+| payment is due at | thanh toán vào lúc | Payment is due at pickup (P7-199) | C2-T9 |
+| payment is due within | hạn thanh toán trong vòng | Payment is due within fourteen days (P7-175) | C2-T5 |
+| penalty charge | phí phạt | applying the standard penalty charge (P5-112) | C2-T4 |
+| printed value | mệnh giá in trên phiếu | taken at its printed value (P7-173) | C2-T8 |
+| protect sb against | bảo vệ ai khỏi | protect you against annual increases (P6-141) | C2-T2 |
+| prove profitable | hóa ra có lãi | have proved unexpectedly profitable (P5-109) | C2-T1 |
+| qualify for the reduced rate | đủ điều kiện hưởng giá ưu đãi | to qualify for the reduced rate (P5-107) | C2-T3 |
+| raise a credit limit | nâng hạn mức tín dụng | requests to raise a corporate client's credit limit (P5-107) | C2-T5 |
+| receive in full | nhận đủ toàn bộ | the annual fee ... has been received in full (P7-154) | C2-T2 |
+| reclaim a deposit | lấy lại tiền đặt cọc | can reclaim it by returning the crates (P7-173) | C2-T2 |
+| refundable balance | số dư được hoàn lại | the refundable balance of $180 (P6-144) | C2-T3 |
+| refundable deposit | tiền đặt cọc được hoàn lại | A refundable deposit of $50 (P7-151) | C2-T10 |
+| relocation budget | ngân sách di dời | which our relocation budget covered easily (P7-160) | C2-T6 |
+| relocation costs | chi phí chuyển địa điểm | analysis of the estimated relocation costs (P5-120) | C2-T7 |
+| remain valid until | còn hiệu lực đến | quoted price ... remains valid until the end of March (P5-115) | C2-T9 |
+| remaining balance | số dư còn lại | any remaining balance is transferred (P5-109) | C2-T10 |
+| renewal date | ngày gia hạn | at least ten days before the next renewal date (P7-160) | C2-T5 |
+| replacement price | giá bồi thường thay thế | charged separately at its replacement price (P7-166) | C2-T7 |
+| request for reimbursement | yêu cầu hoàn tiền | an employee's request for reimbursement (P5-113) | C2-T8 |
+| request written estimates from | yêu cầu báo giá bằng văn bản từ | requested written estimates from three local suppliers (P5-113) | C2-T1 |
+| resume billing | tiếp tục tính phí | resume billing as soon as the facility reopens (P5-130) | C2-T5 |
+| retain original receipts | giữ lại biên lai gốc | retain all original travel receipts (P5-129) | C2-T3 |
+| running costs | chi phí vận hành | Running costs were nearly equal (P6-136) | C2-T7 |
+| settle up on sth | thanh toán, chia tiền sau | we can settle up on fuel afterward (P7-164) | C2-T3 |
+| share the cost equally | chia đều chi phí | share the installation cost equally (P7-158) | C2-T2 |
+| spending limit | hạn mức chi tiêu | the department's monthly spending limit (P5-103) | C2-T3 |
+| spending limits | hạn mức chi tiêu | checked the figures against the site's spending limits (P7-186) | C2-T6 |
+| trade account | tài khoản mua hàng doanh nghiệp | Your application for a trade account (P7-181) | C2-T9 |
+| utility bill | hóa đơn tiện ích (điện, nước) | must present a recent utility bill (P5-117) | C2-T6 |
+| waive a charge | miễn một khoản phí | This charge is waived for premises (P7-179) | C2-T3 |
+| waiver of a charge | việc miễn một khoản phí | approved in writing the waiver of the $75 charge (P7-193) | C2-T8 |
+
+### Marketing-Sales (45)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a narrow selection of | lựa chọn ít, hạn chế về | a much narrower selection of imported coffees (P5-106) | C2-T4 |
+| answer demand for sth | đáp ứng nhu cầu về | answers growing demand for a single supplier (P6-132) | C2-T3 |
+| arrange a walk-through | sắp xếp buổi xem trực tiếp | To arrange a private walk-through (P6-142) | C2-T2 |
+| attract steady demand | thu hút nhu cầu ổn định | have attracted steady demand since the building opened (P6-140) | C2-T2 |
+| be out of stock | hết hàng | is currently out of stock (P7-189) | C2-T1 |
+| be withdrawn from the sale | rút khỏi đợt bán | withdrawing the large wardrobe from the sale (P7-167) | C2-T1 |
+| buy back | mua lại | buys back used textbooks (P5-116) | C2-T10 |
+| carry a model | có bán (mẫu hàng) | we do not carry this model here (P7-177) | C2-T4 |
+| carry a price list | mang theo bảng giá | must carry a printed price list (P5-127) | C2-T3 |
+| carry over | chuyển tiếp sang (kỳ sau) | items are seldom carried over (P7-186) | C2-T5, C2-T9 |
+| classified services pages | trang quảng cáo rao vặt dịch vụ | run in the Classified Services pages (P7-172) | C2-T5 |
+| clear the stockroom | giải phóng hàng tồn kho | the store must clear its stockroom (P5-113) | C2-T5 |
+| complimentary pass | vé/thẻ vào cửa miễn phí | request a complimentary pass (P5-114) | C2-T10 |
+| deeply discounted prices | giá giảm sâu | offered at deeply discounted prices this month (P5-113) | C2-T5 |
+| differ sharply from | khác hẳn với | differed sharply from those of other age groups (P5-126) | C2-T9 |
+| draw shoppers into | thu hút người mua sắm vào | draw shoppers into the smaller streets (P7-192) | C2-T9 |
+| further analysis of | phân tích thêm về | requested further analysis of the survey data (P5-126) | C2-T9 |
+| gift certificate | phiếu quà tặng | A gift certificate will also be presented (P7-153) | C2-T6 |
+| go on sale | được bán ra | before the report goes on sale (P6-137) | C2-T10 |
+| go to press | đưa đi in (xuất bản) | before we went to press (P7-197) | C2-T7 |
+| hold up well | duy trì tốt, vẫn vững | Orders for the line have held up well (P7-163) | C2-T2 |
+| keep sth in stock | có sẵn hàng trong kho | the main downtown store keeps in stock (P5-106) | C2-T4 |
+| loyalty program | chương trình khách hàng thân thiết | Customers enrolled in the store's loyalty program (P5-103) | C2-T5 |
+| marketing budget | ngân sách tiếp thị | the resort's entire marketing budget (P5-119) | C2-T4 |
+| meet with sb's approval | được ai chấp thuận | none of the four trucks ... met with your approval (P7-155) | C2-T9 |
+| obstacle to (doing) sth | trở ngại đối với | the greatest obstacle to shopping downtown (P6-144) | C2-T1 |
+| pay for itself | đáng đồng tiền bỏ ra, tự bù được chi phí | the trip paid for itself (P7-170) | C2-T3 |
+| place a reorder | đặt hàng bổ sung | before we place the reorder (P7-168) | C2-T8 |
+| place an order for | đặt hàng | placing an order for new reception area furniture (P5-113) | C2-T1 |
+| place sb on a hold list | đưa ai vào danh sách chờ | place any remaining contacts on a hold list (P7-169) | C2-T3 |
+| priced by volume | tính giá theo thể tích | Bulk garden materials, priced by volume (P7-153) | C2-T7 |
+| prospective buyers | khách hàng tiềm năng | so that prospective buyers can compare models (P5-127) | C2-T3 |
+| prospective renters | người có ý định thuê | showing an occupied apartment to prospective renters (P5-122) | C2-T2 |
+| qualify for discounted rates | đủ điều kiện hưởng giá ưu đãi | qualify for discounted rates of five dollars (P5-106) | C2-T7 |
+| redirect sth toward sth | chuyển hướng (nguồn lực) sang | was redirected toward attracting business travelers (P5-119) | C2-T4 |
+| reward points | điểm thưởng | Reward points that customers earn (P5-108) | C2-T9 |
+| set up a display | dựng quầy/khu trưng bày | a temporary display set up near (P5-105) | C2-T3 |
+| ship separately | giao riêng | ships separately from the main order (P7-186) | C2-T1 |
+| sold as displayed | bán nguyên trạng như hàng trưng bày | Goods are sold as displayed (P6-145) | C2-T4 |
+| steady demand | nhu cầu ổn định, tăng đều | hiring plan assumes steady demand (P5-108) | C2-T7 |
+| strong demand from | nhu cầu cao từ | strong demand from the south side (P6-133) | C2-T1 |
+| trade show | hội chợ thương mại | on the morning of the trade show (P5-126) | C2-T8 |
+| while stock lasts | trong khi còn hàng | can be supplied while stock lasts (P6-133) | C2-T5 |
+| word spreads | tin đồn lan truyền (truyền miệng) | we hope word spreads among nearby offices (P7-156) | C2-T8 |
+| written quotation | báo giá bằng văn bản | a written quotation follows (P7-163) | C2-T9 |
+
+### Manufacturing (29)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| adjust to a routine | thích nghi với quy trình | adjusting to a different routine takes some effort (P7-173) | C2-T1 |
+| approved supplier list | danh sách nhà cung cấp được phê duyệt | entered on the approved supplier list (P7-176) | C2-T5 |
+| be due within ten days | dự kiến đến trong vòng mười ngày | It is due within ten days (P7-148) | C2-T4 |
+| be held at the warehouse | được lưu giữ tại kho | Returned items are held at the warehouse (P7-183) | C2-T10 |
+| damaged in transit | hư hỏng trong quá trình vận chuyển | any crate damaged in transit (P7-174) | C2-T2 |
+| emergency shutdown procedure | quy trình dừng máy khẩn cấp | the plant's emergency shutdown procedure (P5-101) | C2-T5 |
+| fall inside a range | nằm trong khoảng | If your serial number falls inside that range (P7-152) | C2-T3 |
+| fill an order in stages | giao đơn hàng theo từng đợt | The order will be filled in two stages (P7-166) | C2-T8 |
+| freight rate | cước vận chuyển | invoiced at a single freight rate (P5-110) | C2-T6 |
+| frequency of deliveries | tần suất giao hàng | the standard weekly frequency of deliveries (P5-120) | C2-T4 |
+| go back into general stock | trả về kho chung | they go back into general stock (P7-183) | C2-T10 |
+| in reserve | dự trữ | A further 40 units are held in reserve (P7-191) | C2-T6 |
+| inventory count | kiểm kê hàng tồn kho | during the annual inventory count (P5-105) | C2-T3 |
+| keep sth to a minimum | giữ ở mức tối thiểu | keep production downtime to a minimum (P5-120) | C2-T2 |
+| label sth with | dán nhãn ghi | labeled with the buyer's account number (P5-123) | C2-T2 |
+| lay sth open flat | mở phẳng (sách, tài liệu) | lay them open flat on a workbench (P7-183) | C2-T5 |
+| loading dock | khu bốc dỡ hàng | Deliveries to the loading dock (P5-102) | C2-T3, C2-T8 |
+| loading yard | bãi bốc dỡ hàng | entering the loading yard (P5-107) | C2-T10 |
+| narrow a product range | thu hẹp dòng sản phẩm | the manufacturer narrowed its product range (P6-133) | C2-T5 |
+| no longer in production | không còn được sản xuất | this film is no longer in production (P6-131) | C2-T5 |
+| off the road | ngừng chạy (xe) | Only three vans are off the road at a time (P6-141) | C2-T4 |
+| production run | đợt sản xuất | Our second production run (P7-169) | C2-T3 |
+| production volume | sản lượng sản xuất | production volume in those two months (P5-117) | C2-T8 |
+| prove inadequate for | tỏ ra không đủ đáp ứng cho | proved inadequate for long-distance shipments (P5-121) | C2-T7 |
+| run out of | hết sạch | We'd completely run out of the neutral base paint (P7-184) | C2-T1 |
+| scheduled replacement | thay thế theo định kỳ | This is a scheduled replacement (P7-152) | C2-T6 |
+| spare capacity | năng lực (sản xuất) còn dư | the spare capacity in next month's production schedule (P5-102) | C2-T7 |
+| stay on schedule | đúng tiến độ | your order will stay on the current schedule (P6-137) | C2-T1 |
+| with space to spare | còn dư chỗ | leave the distribution centers with space to spare (P7-170) | C2-T9 |
+
+### Travel-Events (45)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a place opens up | có một chỗ trống mới | a place has opened up in our course (P7-169) | C2-T1 |
+| advance ticket sales | doanh số vé bán trước | advance ticket sales have been unusually strong (P5-112) | C2-T6 |
+| be billed to the room | tính vào hóa đơn phòng | shorter stays are billed to the room (P7-180) | C2-T8 |
+| be issued in sb's name | được cấp đứng tên ai | is issued in your name (P6-144) | C2-T8 |
+| be provided with | được cung cấp | routinely provided with a company payment card (P5-121) | C2-T2 |
+| be released to | được nhường lại cho | released to participants on the term waiting list (P7-176) | C2-T9 |
+| be set aside for | được dành riêng cho | Four spaces have been set aside (P7-191) | C2-T9 |
+| be sold out | bán hết sạch | nearly sold out by Wednesday (P5-106) | C2-T3 |
+| book tickets several days ahead | đặt vé trước vài ngày | book their tickets several days ahead (P5-106) | C2-T3 |
+| check in at the desk | làm thủ tục tại quầy | once you have checked in at the desk (P7-151) | C2-T5 |
+| claim ticket | phiếu nhận lại đồ | returns with the numbered claim ticket (P5-110) | C2-T8 |
+| collect name badges | nhận thẻ tên | to collect their name badges (P5-129) | C2-T9 |
+| confirm sth in advance | xác nhận trước | confirm their equipment needs two days in advance (P5-105) | C2-T8 |
+| confirmation of a reservation | xác nhận đặt chỗ | confirmation of a reservation is issued (P5-101) | C2-T4 |
+| conveniently located | nằm ở vị trí thuận tiện | is conveniently located just three blocks (P5-128) | C2-T10 |
+| designated area | khu vực được chỉ định | wait in the designated boarding area (P5-115) | C2-T10 |
+| discounted group rate | giá ưu đãi cho đoàn | The discounted group rate offered to conference organizers (P5-106) | C2-T8 |
+| during peak hours | trong giờ cao điểm | every fifteen minutes during peak hours (P6-133) | C2-T1 |
+| expected attendance | số người dự kiến tham dự | the expected attendance for the evening (P5-109) | C2-T9 |
+| extend a reservation by + time | gia hạn đặt chỗ thêm (bao lâu) | ----- her current reservation by two additional days (P5-102) | C2-T9 |
+| extend a route to | mở rộng tuyến đến | gradually extend its route to a new pickup point (P6-131) | C2-T1 |
+| extend an exhibit | kéo dài thời gian triển lãm | extend the popular photography exhibit through (P5-112) | C2-T6 |
+| go through the menu with sb | xem lại thực đơn cùng ai | go through the menu with their event coordinator (P7-153) | C2-T3 |
+| hold a reservation | có (giữ) chỗ đặt trước | must hold a reservation for a specific entry time (P7-161) | C2-T7 |
+| hold seats by telephone | giữ chỗ qua điện thoại | seats may be held by telephone (P5-101) | C2-T4 |
+| incidental charges | chi phí phát sinh | Incidental charges such as meals and parking (P7-155) | C2-T5 |
+| leave sth unattended | để không người trông | Stands may be left unattended (P7-189) | C2-T10 |
+| low attendance | số người tham dự thấp | disappointed by the unusually low attendance (P5-105) | C2-T6 |
+| make reservations in advance | đặt chỗ trước | reservations are made in advance (P7-161) | C2-T7 |
+| put forward a proposal | đưa ra đề xuất | may put forward one proposal (P7-155) | C2-T10 |
+| put one's name down | ghi tên đăng ký | Twenty-six have put their names down (P7-165) | C2-T2 |
+| put one's name forward | tự đề cử, ứng cử | people who put their names forward (P7-191) | C2-T4 |
+| reclaim belongings | nhận lại đồ đạc | wish to reclaim belongings left in the cabin (P5-107) | C2-T2 |
+| reissue tickets | cấp lại vé | the box office will reissue all tickets (P5-107) | C2-T8 |
+| request a later checkout | yêu cầu trả phòng muộn | requests for a later checkout are promptly reviewed (P5-106) | C2-T2 |
+| secure a place | giữ chỗ | To secure this place, please call (P7-169) | C2-T1 |
+| secure the lowest fare | giành được giá vé thấp nhất | secure the lowest available fare (P5-128) | C2-T4 |
+| set up | bố trí, sắp đặt | we'll have to set up something larger (P7-149) | C2-T6 |
+| skill level | trình độ kỹ năng | activities, times, and skill levels you would like (P6-135) | C2-T5 |
+| standard fares | giá cước tiêu chuẩn | charged at standard fares at every level (P7-159) | C2-T7 |
+| take part in | tham gia | how many students will take part (P5-127) | C2-T2 |
+| time slot | khung giờ | There are only a few open time slots (P6-137) | C2-T5 |
+| turn sb away | từ chối, không cho tham gia | I don't want to turn twelve of them away (P7-165) | C2-T2, C2-T5 |
+| waiting list | danh sách chờ | join the waiting list for the advanced session (P7-148) | C2-T5, C2-T6, C2-T9 |
+| within a ten-minute walk of | cách ... trong vòng 10 phút đi bộ | within a ten-minute walk of the hotel (P7-191) | C2-T2 |
+
+### Facilities-Tech (54)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a basic requirement rather than an optional extra | nhu cầu cơ bản chứ không phải tiện ích tùy chọn | a basic requirement rather than an optional extra (P5-115) | C2-T2 |
+| access permit | giấy phép ra vào | send us the access permit number (P7-185) | C2-T10 |
+| access rights | quyền truy cập | the access rights requested for you are already active (P6-133) | C2-T7 |
+| answer routine inquiries | trả lời các câu hỏi thường gặp | answering routine inquiries from staff (P5-124) | C2-T2 |
+| approve in principle | chấp thuận về nguyên tắc | has been approved in principle (P7-194) | C2-T1 |
+| arrival allowance | thời gian dự phòng để đến nơi trước khi bắt đầu làm | the arrival allowance, which is the time we set aside (P7-179) | C2-T6 |
+| assembly point | điểm tập trung (khi sơ tán) | the assembly point has been moved (P5-129) | C2-T6 |
+| be consistently recorded | được ghi nhận đều đặn, nhất quán | have been consistently recorded (P5-119) | C2-T3 |
+| be on duty | đang trực, đang làm ca | no attendant is on duty after seven (P5-129) | C2-T1, C2-T9 |
+| be on hold | bị tạm hoãn | the installation here is on hold (P7-149) | C2-T3 |
+| be out of service | ngừng hoạt động | imaging unit will be out of service (P5-129) | C2-T2 |
+| be relocated temporarily | được tạm thời dời chỗ | will be relocated temporarily to the small room (P5-119) | C2-T7 |
+| be under way | đang được tiến hành | Construction of the extension is under way (P7-158) | C2-T4 |
+| between tenants | trong thời gian chờ người thuê mới | shop windows that stand empty between tenants (P7-199) | C2-T5 |
+| built-in fixtures | đồ gắn cố định | a full set of built-in fixtures (P6-139) | C2-T2 |
+| carry out a review | tiến hành đánh giá | carries out workplace energy reviews at no charge (P7-196) | C2-T3 |
+| clear the space around | dọn trống khu vực xung quanh | clear the space around each machine (P7-198) | C2-T2 |
+| clear wall space | khoảng tường trống | at least 1.2 meters of clear wall space (P7-190) | C2-T8 |
+| close out a job | hoàn tất, đóng hồ sơ một công việc | closing out a job will include (P7-172) | C2-T3 |
+| commit to a lease term | cam kết thời hạn thuê | to commit to the longer lease term (P5-113) | C2-T3 |
+| condition list | biên bản tình trạng tài sản | the condition list signed at the start (P7-182) | C2-T7 |
+| dedicated circuit | mạch điện riêng | 2.4 meters clear wall, dedicated circuit (P7-190) | C2-T8 |
+| designate sth as sth | chỉ định cái gì làm | designating the unused area ... as a temporary pickup counter (P5-127) | C2-T5 |
+| drop off sth | bị loại khỏi (danh sách) | Anything without one drops off the printed order (P7-199) | C2-T2 |
+| drown out | át tiếng, lấn át âm thanh | the drilling drowns out conversation at their counters (P7-164) | C2-T5 |
+| electricity consumption | mức tiêu thụ điện | increased household electricity consumption (P5-118) | C2-T10 |
+| enter sth into a database | nhập dữ liệu vào cơ sở dữ liệu | correctly entered into the utility's customer database (P5-127) | C2-T4 |
+| escort sb to | dẫn/hộ tống ai đến | escorts each of them to the loading dock (P5-130) | C2-T1 |
+| evacuation drill | buổi diễn tập sơ tán | a full-building evacuation drill (P6-135) | C2-T8 |
+| go live | chính thức đi vào hoạt động | before the new entrance system goes live (P5-107) | C2-T7 |
+| increase the frequency of | tăng tần suất của | increase the frequency of its routine service visits (P5-112) | C2-T7 |
+| keep sth clear | giữ thông thoáng | keep the floor and doorway clear (P6-145) | C2-T10 |
+| lease agreement | hợp đồng thuê | the standard lease agreement covers climate control (P5-114) | C2-T6 |
+| lease agreement with sb | hợp đồng thuê với ai | a ten-year lease agreement with Underhill (P5-114) | C2-T4 |
+| leave sth untouched | để nguyên, không động vào | anything ... that the crew must leave untouched (P7-176) | C2-T6 |
+| lock up | khóa cửa | came back at 12:30 to lock up (P7-178) | C2-T6 |
+| open for lease | đang cho thuê | units ... are now open for lease (P6-139) | C2-T2 |
+| out for servicing | đang được bảo dưỡng | The machine here is out for servicing (P7-165) | C2-T6 |
+| out of service | ngừng hoạt động | Elevators will be out of service (P6-138) | C2-T8 |
+| prospective tenant | người thuê tiềm năng | appointments with prospective tenants (P5-119) | C2-T9 |
+| prospective tenants | người thuê tiềm năng | monthly rents quoted to prospective tenants (P5-120) | C2-T6 |
+| reach capacity | đạt sức chứa tối đa | sessions now regularly reach capacity (P7-154) | C2-T1 |
+| reach structural completion | hoàn thành phần kết cấu | has reached structural completion (P6-131) | C2-T4 |
+| report an omission | báo thiếu sót | report the omission to the help desk (P7-167) | C2-T10 |
+| reset a password | đặt lại mật khẩu | any request to reset an employee's account password (P5-103) | C2-T8 |
+| serve as the assembly point | dùng làm điểm tập trung | the courtyard selected to serve as the assembly point (P6-137) | C2-T8 |
+| service call | cuộc gọi sửa chữa/bảo trì | without a single service call (P5-124) | C2-T4 |
+| setup session on site | buổi hướng dẫn lắp đặt tại chỗ | includes a short setup session on site (P6-138) | C2-T7 |
+| stay in service | tiếp tục được sử dụng | Existing machines stay in service until replacement (P6-137) | C2-T7 |
+| the lease expires | hợp đồng thuê hết hạn | the current lease expires in June (P5-112) | C2-T1 |
+| turn off | khóa, tắt | the water will be turned off (P7-164) | C2-T10 |
+| under construction | đang được xây dựng | two more office buildings are under construction (P6-144) | C2-T5 |
+| under repair | đang sửa chữa | main entrance is under repair (P5-115) | C2-T10 |
+| verify sth separately | kiểm tra riêng | will be verified separately by the IT Services Department (P7-150) | C2-T1 |
+
+### Customer-Service (81)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| accommodate sb's request | đáp ứng yêu cầu của ai | agreed to accommodate the client's request (P5-102) | C2-T7 |
+| allow an additional (time) | dự trù thêm (thời gian) | allow an additional four to six weeks (P7-148) | C2-T1 |
+| arrange a second attempt | sắp xếp giao lại lần hai | To arrange a second attempt, reply with (P6-141) | C2-T5 |
+| arrange service by + date | sắp xếp bảo hành trước ngày | Please arrange service by November 30 (P7-151) | C2-T3 |
+| as a courtesy to sb | như một sự ưu ái dành cho ai | As a courtesy to a client of twenty years (P5-110) | C2-T7 |
+| as part of the job | như một phần của công việc | puts it back as part of the job (P7-180) | C2-T6 |
+| at no additional charge | không tính thêm phí | a replacement car at no additional charge (P5-115) | C2-T8 |
+| at no extra charge | không tính thêm phí | stubborn marks treated at no extra charge (P7-173) | C2-T5, C2-T9 |
+| be applied to | được áp dụng/trừ vào | applied automatically to their next purchase (P5-108) | C2-T9 |
+| be covered by a service agreement | được bao trả theo hợp đồng dịch vụ | covered by your current service agreement (P6-136) | C2-T2 |
+| be due back | phải được trả lại (vào thời điểm) | the unit is due back with us in early August (P7-192) | C2-T5 |
+| be out of date | lỗi thời, không còn cập nhật | addresses appear to be out of date (P5-114) | C2-T1 |
+| by appointment | theo lịch hẹn | Lenses installed in your own frame: By appointment (P7-196) | C2-T9 |
+| carry a warranty | có bảo hành | its parts carry a warranty valid for five years (P7-198) | C2-T10 |
+| claim a service credit | yêu cầu khoản bồi hoàn dịch vụ | To claim a service credit of $8.50 (P7-151) | C2-T1 |
+| coordinate sth with sb | sắp xếp, phối hợp với ai | coordinate all appointment times with the current tenant (P5-122) | C2-T2, C2-T9 |
+| courtesy car | xe cho mượn miễn phí (trong lúc sửa xe) | may borrow a courtesy car at no charge (P5-128) | C2-T6 |
+| credit voucher | phiếu tín dụng mua hàng | use her $20 credit voucher (P7-147) | C2-T9 |
+| customer survey | khảo sát khách hàng | comments... in last year's customer survey (P7-161) | C2-T8 |
+| delivery attempt | lần giao hàng thử | Delivery attempt at your office (P6-139) | C2-T5 |
+| detailed instructions | hướng dẫn chi tiết | following the detailed instructions displayed (P5-108) | C2-T3 |
+| express sincere regret for | bày tỏ sự lấy làm tiếc chân thành về | express our sincere regret for the delays (P7-151) | C2-T1 |
+| extend the loan period | kéo dài thời hạn mượn | extended the standard loan period (P5-122) | C2-T4 |
+| extended parts coverage | gói bảo hành linh kiện mở rộng | add the extended parts coverage (P7-148) | C2-T8 |
+| extended service plan | gói bảo hành mở rộng | Under the extended service plan (P5-113) | C2-T10 |
+| fail to appear | không có mặt, vắng | only two patients failed to appear (P5-114) | C2-T8 |
+| fall inside the plan | nằm trong phạm vi bảo hành | a hub failure of this kind falls inside the plan (P7-174) | C2-T6 |
+| file a report | nộp báo cáo/trình báo | the report you filed through our website (P7-161) | C2-T10 |
+| first-time client | khách hàng lần đầu | many first-time clients are unsure (P5-105) | C2-T10 |
+| freeze a membership | tạm khóa (bảo lưu) hội viên | cannot freeze a membership over the telephone (P5-103) | C2-T6 |
+| go on a waiting list | được đưa vào danh sách chờ | later requests go on a waiting list (P6-137) | C2-T3 |
+| in order of arrival | theo thứ tự đến trước | buyers are served in order of arrival (P6-145) | C2-T4, C2-T10 |
+| in person | trực tiếp | complete a temporary hold form in person (P5-103) | C2-T6, C2-T10 |
+| in the order of arrival | theo thứ tự đến | seen in the order of arrival (P6-141) | C2-T3, C2-T5 |
+| in-home assembly service | dịch vụ lắp ráp tại nhà | the optional in-home assembly service (P5-110) | C2-T2 |
+| inspect sth for damage | kiểm tra xem có hư hại không | inspect each vehicle for new dents (P5-127) | C2-T1 |
+| issue cash refunds | hoàn tiền mặt | issues cash refunds only on full-price merchandise (P5-117) | C2-T3 |
+| loan period | thời hạn mượn | once the two-week loan period ends (P5-113) | C2-T7 |
+| make up for the inconvenience | bù đắp cho sự bất tiện | offer something for the inconvenience (P7-185) | C2-T1 |
+| meet a service target | đạt chỉ tiêu dịch vụ | the team met every service target (P6-139) | C2-T8 |
+| next-day courier | chuyển phát ngày hôm sau | sent to the Lowden Street store by next-day courier (P7-200) | C2-T9 |
+| notify sb of sth | thông báo cho ai về điều gì | notified the buyer of the revised arrival date (P5-102) | C2-T1, C2-T5 |
+| of equal value | có giá trị tương đương | a store voucher of equal value (P5-117) | C2-T3 |
+| offer no guarantee that | không bảo đảm rằng | offers customers no guarantee that (P5-114) | C2-T3 |
+| on request | khi có yêu cầu | can be arranged on request (P7-178) | C2-T2, C2-T5, C2-T7, C2-T10 |
+| ordinary wear | hao mòn thông thường | show ordinary wear only (P7-172) | C2-T6 |
+| outside opening hours | ngoài giờ mở cửa | telephones outside the opening hours listed (P7-169) | C2-T2 |
+| pause billing | tạm ngừng tính phí | lets you pause billing for a set number (P7-164) | C2-T4 |
+| photo identification | giấy tờ tùy thân có ảnh | bringing photo identification and the reference number (P6-141) | C2-T5, C2-T10 |
+| pick sth up | đến lấy | visit a branch office to pick them up (P5-104) | C2-T6 |
+| pick up in person | trực tiếp đến lấy | must be picked up in person (P7-150) | C2-T2 |
+| place a special order | đặt hàng theo yêu cầu riêng | customers may place special orders (P6-141) | C2-T6 |
+| present the original sales receipt | xuất trình hóa đơn bán hàng gốc | presents the original sales receipt for the purchase (P5-111) | C2-T1 |
+| proof of insurance | giấy chứng nhận bảo hiểm | bring your proof of insurance (P7-148) | C2-T1 |
+| proof of purchase | bằng chứng mua hàng | proof of purchase is not needed (P7-148) | C2-T3 |
+| provide assistance with | hỗ trợ việc gì | provides free assistance with measurements (P5-105) | C2-T10 |
+| put sth back in working order | sửa cho hoạt động lại | puts them back in working order (P7-188) | C2-T9 |
+| receive a full refund | được hoàn tiền toàn bộ | receive a full refund (P5-110) | C2-T3 |
+| receive credit toward | được tính khoản tín dụng cho | still receive credit toward a ticket (P5-109) | C2-T2 |
+| release a security deposit | hoàn trả tiền đặt cọc | release a security deposit only after (P5-130) | C2-T2 |
+| remain available until | vẫn phục vụ cho đến | will remain available until eight o'clock (P5-125) | C2-T7 |
+| remain on the waiting list | vẫn trong danh sách chờ | remained first on the waiting list (P7-170) | C2-T1 |
+| request a free replacement | yêu cầu thay mới miễn phí | may request a free replacement (P5-109) | C2-T10 |
+| reserve days in advance | đặt trước nhiều ngày | is reserved days in advance (P5-127) | C2-T6 |
+| returned undelivered | bị gửi trả lại vì không phát được | renewal notice was returned undelivered (P5-127) | C2-T7 |
+| satisfaction ratings | mức điểm hài lòng | the higher satisfaction ratings (P5-117) | C2-T7 |
+| service complaint | khiếu nại về dịch vụ | forty-one leaks and service complaints (P6-132) | C2-T10 |
+| service guarantee | bảo hành dịch vụ | a one-year service guarantee (P6-146) | C2-T4 |
+| service history | lịch sử dịch vụ | account details and service history (P5-107) | C2-T6 |
+| set sth aside | để dành, giữ riêng cho | To have a unit set aside (P7-178) | C2-T4, C2-T6, C2-T8, C2-T10 |
+| settle on | quyết định chọn | tested several formulas before settling on the right one (P7-181) | C2-T1 |
+| sign sb in | ghi tên cho ai vào | The desk staff sign visitors in (P7-195) | C2-T2 |
+| step-by-step instructions | hướng dẫn từng bước | despite the step-by-step instructions printed (P5-115) | C2-T6 |
+| suspend a membership | tạm ngưng tư cách hội viên | suspend existing memberships for one month (P5-130) | C2-T5 |
+| take a chore off sb's hands | gánh hộ ai một việc vặt | takes that chore off your hands (P6-135) | C2-T3 |
+| throughout the closure | suốt thời gian đóng cửa | placed by e-mail throughout the closure (P7-175) | C2-T7 |
+| under warranty | trong thời hạn bảo hành | repaired under the extended warranty (P5-111) | C2-T1 |
+| while you wait | làm lấy ngay | Adjustments and screw replacement: While you wait (P7-196) | C2-T9 |
+| within ten business days of receipt | trong vòng 10 ngày làm việc kể từ khi nhận | returned ... within ten business days of receipt (P5-108) | C2-T2 |
+| written estimate | bảng báo giá bằng văn bản | explain each written estimate to the customer (P5-104) | C2-T7 |
+| written verification | xác nhận bằng văn bản | receive a written verification from the client (P5-130) | C2-T9 |
+
+### General-Business (71)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a poor fit for | không phù hợp với | it is a poor fit for teams (P7-158) | C2-T6 |
+| accept responsibility for | chịu trách nhiệm về | you accept responsibility for the conduct of your guests (P7-171) | C2-T6 |
+| act for sb | đại diện, thay mặt cho ai | Cordell Group, acting for the building owner (P7-181) | C2-T7 |
+| adopt a schedule | áp dụng một lịch trình | decided to adopt the completed trial schedule (P5-104) | C2-T1 |
+| an inexpensive alternative | lựa chọn thay thế rẻ | a dependable and inexpensive alternative (P5-112) | C2-T9 |
+| anticipate a sharp rise in | dự đoán sự tăng mạnh về | anticipates a sharp rise in laundry volume (P5-126) | C2-T1 |
+| apply for a permit | xin giấy phép | applies for an overnight street parking permit (P5-117) | C2-T6 |
+| arrive in full | đến đầy đủ | The paper arrived in full (P6-132) | C2-T8 |
+| be fit for | phù hợp, dùng được cho | perfectly fit for daily use (P6-135) | C2-T9 |
+| be held over | bị hoãn sang kỳ sau | Outcome: held over (P7-157) | C2-T2 |
+| be linked to | có liên quan đến, do | linked to higher fuel prices (P5-124) | C2-T9 |
+| be well received | được đón nhận tích cực | Last year's Student Visit Week was well received (P7-168) | C2-T7 |
+| be widely used | được sử dụng rộng rãi | they are already widely used by commuters (P5-108) | C2-T5 |
+| bidding process | quy trình đấu thầu | the second stage of the bidding process (P5-118) | C2-T8 |
+| bring sb together around a goal | gắn kết mọi người quanh một mục tiêu | bring residents together around a shared goal (P7-199) | C2-T1 |
+| carry the greatest weight | có trọng số lớn nhất | Running cost per page carries the greatest weight (P7-197) | C2-T7 |
+| come up for renewal | đến kỳ gia hạn | when an agreement comes up for renewal (P7-165) | C2-T9 |
+| competitive bidding | đấu thầu cạnh tranh | selected through competitive bidding (P6-143) | C2-T5 |
+| comply with | tuân thủ | must comply fully with the state privacy rules (P5-130) | C2-T10 |
+| decide the matter | quyết định vấn đề | that decided the matter (P7-187) | C2-T8 |
+| demand for | nhu cầu về | Demand for morning dock appointments has risen (P5-102) | C2-T10 |
+| differ from branch to branch | khác nhau tùy chi nhánh | differs from branch to branch (P7-178) | C2-T10 |
+| draw conclusions | rút ra kết luận | before any conclusions are drawn (P7-186) | C2-T2 |
+| enroll sb for | ghi danh ai trong (thời hạn) | enroll your organization for one year (P7-176) | C2-T10 |
+| expand the scope of | mở rộng phạm vi | gradually expanding its scope (P6-145) | C2-T1 |
+| extension of the rental | việc gia hạn thuê | confirms the extension of the rental (P7-164) | C2-T7 |
+| fall below the cutoff | dưới mức điểm chuẩn | scores fall just below the cutoff (P5-102) | C2-T2 |
+| fall below the minimum | thấp hơn mức tối thiểu | enrollment falls below the minimum of ten (P5-103) | C2-T7 |
+| fall outside | nằm ngoài (phạm vi) | fall outside the project (P7-199) | C2-T10 |
+| fall under an agreement | thuộc phạm vi một hợp đồng | falls under the current servicing agreement (P7-148) | C2-T4 |
+| far above the goal | vượt xa mục tiêu | far above its goal of 4,000 (P6-131) | C2-T2 |
+| go to the back of the line | bị đẩy xuống ưu tiên sau | the shelf count goes to the back of the line (P7-169) | C2-T8 |
+| hand sth over | bàn giao | If the units are not handed over (P7-183) | C2-T4 |
+| heavy demand | nhu cầu cao | a sustained period of heavy demand (P6-135) | C2-T6 |
+| in force | có hiệu lực | Version 3, in force from September 1 (P7-197) | C2-T6, C2-T9 |
+| in good standing | có tư cách hợp lệ (đóng phí đầy đủ) | Any member in good standing (P7-155) | C2-T10 |
+| in strict confidence | được bảo mật tuyệt đối | treated in strict confidence (P6-138) | C2-T10 |
+| joint statement | tuyên bố chung | said in a joint statement (P6-142) | C2-T3 |
+| keep pace | theo kịp | To keep pace, Sedgwick has hired eighteen employees (P6-143) | C2-T5 |
+| leave sth unchanged | giữ nguyên, không thay đổi | leave the store's opening hours unchanged (P5-101) | C2-T7 |
+| make a case for | đưa ra lập luận ủng hộ | a thoroughly persuasive case for moving (P5-112) | C2-T1 |
+| mark N years in business | kỷ niệm N năm hoạt động | marks its twentieth year in business (P7-162) | C2-T8 |
+| measure sth against a target | đối chiếu với mục tiêu | measured against the company-wide target (P7-187) | C2-T2 |
+| more than double | tăng hơn gấp đôi | Enrollment ... has more than doubled since January (P5-124) | C2-T1 |
+| new ground | lĩnh vực mới mẻ | Shops are new ground for us (P7-186) | C2-T8 |
+| on a trial basis | trên cơ sở thử nghiệm | later evening hours on a trial basis (P6-143) | C2-T1 |
+| plan ahead | lên kế hoạch trước | planning ahead prevents trouble (P6-134) | C2-T10 |
+| play no part in | không đóng vai trò gì trong | demand has played no part in the matter (P7-163) | C2-T2 |
+| proof of business registration | giấy chứng nhận đăng ký kinh doanh | with proof of business registration (P7-158) | C2-T5 |
+| prove remarkably dependable | tỏ ra đáng tin cậy đáng kể | have proved remarkably dependable (P5-111) | C2-T6 |
+| raise a point | nêu ra một vấn đề | I raised one point during the preparation visit (P7-189) | C2-T3 |
+| reach a final decision | đi đến quyết định cuối cùng | could not reach a final decision (P5-112) | C2-T2 |
+| remain in effect | vẫn còn hiệu lực | the current operating schedule will remain in effect (P7-157) | C2-T1 |
+| renewal cycle | chu kỳ gia hạn | From the coming renewal cycle (P7-172) | C2-T4 |
+| rental agreement expires | hợp đồng thuê hết hạn | Once a rental agreement expires (P5-122) | C2-T3 |
+| respond warmly to | hưởng ứng nhiệt tình | Residents responded warmly to a simple request (P6-133) | C2-T2 |
+| rest with sb | thuộc quyền/trách nhiệm của ai | final acceptance ... rests with the show's organizing committee (P5-128) | C2-T5 |
+| run as a trial | chạy thử nghiệm | The arrangement will run as a trial (P7-155) | C2-T8 |
+| run short | bị thiếu hụt | run short most often in the middle (P6-134) | C2-T2 |
+| signs of wear | dấu hiệu hao mòn | normal signs of wear will not disqualify (P6-136) | C2-T9 |
+| sit unused | bị để không, không được sử dụng | current vehicle sits unused on most working days (P5-104) | C2-T5 |
+| speak for themselves | tự nói lên tất cả | The numbers really do speak for themselves (P7-173) | C2-T1 |
+| stand until | còn hiệu lực đến | Both arrangements will stand until March 11 (P7-191) | C2-T8 |
+| standing arrangement | thỏa thuận cố định, thường lệ | Under your standing arrangement, our crews collect (P7-177) | C2-T3 |
+| take effect | có hiệu lực | revised safety rules take effect next Monday (P5-106) | C2-T1, C2-T3, C2-T6, C2-T8, C2-T9, C2-T10 |
+| take effect at once | có hiệu lực ngay | The change takes effect at once (P7-194) | C2-T4 |
+| take effect from | có hiệu lực từ | takes effect from the following business day (P7-170) | C2-T2 |
+| take on the business jointly | cùng nhau tiếp quản doanh nghiệp | will take on the business jointly (P7-173) | C2-T7 |
+| trial period | thời gian dùng thử | during last month's trial period (P5-122) | C2-T6 |
+| under the terms of | theo các điều khoản của | under the terms of the service agreement (P5-128) | C2-T3 |
+| under way | đang diễn ra | The cycle now under way differs in one respect (P7-191) | C2-T5 |
+
+### Grammar-Pattern (114)
+
+| Cụm từ | Nghĩa | Ví dụ | Test |
+|---|---|---|---|
+| a considerable number of | một số lượng đáng kể | a considerable number of applications (P5-104) | C2-T4 |
+| a reduction in sth | sự cắt giảm về cái gì | a modest reduction in the number of tables (P5-125) | C2-T3, C2-T5 |
+| account for sth | giải thích được (nguyên nhân) | missing pieces that we could not account for (P7-173) | C2-T3 |
+| adj + enough + to V | đủ ... để làm gì | experienced enough to cover residential routes (P5-121) | C2-T3 |
+| advise sb to do sth | khuyên/yêu cầu ai làm gì | advised all warehouse staff to report (P5-109) | C2-T4 |
+| ahead of sth | trước (thời điểm/lượt) của | enter a stairway ahead of its own slot (P7-193) | C2-T3 |
+| ahead of the completion date | sớm hơn ngày hoàn thành | four days ahead of the completion date (P5-122) | C2-T8 |
+| aim to do sth | nhằm, đặt mục tiêu làm gì | aims to survey two hundred regional companies (P6-135) | C2-T10 |
+| allow time for sth | dành thời gian cho việc gì | allow about ten minutes for wrapping (P7-148) | C2-T7 |
+| along with | cùng với | along with their flight number (P5-107) | C2-T2, C2-T4 |
+| announce sth to sb | thông báo điều gì cho ai | announced a revised... procedure to all department heads (P5-107) | C2-T7 |
+| arrange for sth to be done | sắp xếp để việc gì được thực hiện | arrange for the four missing boxes to be sent (P6-133) | C2-T8 |
+| as usual | như thường lệ | process renewals as usual (P5-123) | C2-T10 |
+| at least ten business days before | ít nhất mười ngày làm việc trước | at least ten business days before the first night (P7-156) | C2-T5 |
+| at this stage | ở giai đoạn này | no further instructions are needed from you at this stage (P7-181) | C2-T5 |
+| attribute sth to sth | cho rằng điều gì là do điều gì | attributed the higher satisfaction ratings... to (P5-117) | C2-T7 |
+| be accompanied by | kèm theo | must be accompanied by a signed authorization (P5-119) | C2-T10 |
+| be advised to do sth | được khuyên nên làm gì | will be advised in advance to fill (P5-104) | C2-T2 |
+| be assured that | được cam đoan rằng | are assured by the service desk that (P5-115) | C2-T8 |
+| be combined with | được gộp với | will be combined with the pallet load (P5-110) | C2-T6, C2-T9 |
+| be committed to doing sth | cam kết/kiên trì làm gì | remain committed to combining all outgoing packages (P5-118) | C2-T9 |
+| be comparable to | tương đương với | broadly comparable to those charged (P5-120) | C2-T6 |
+| be consistent with | phù hợp, nhất quán với | fully consistent with the installation dates (P5-111) | C2-T4 |
+| be covered | thuộc phạm vi áp dụng | Hand-carried packages and courier envelopes are not covered (P7-154) | C2-T5 |
+| be expected to do sth | được yêu cầu/kỳ vọng phải làm gì | are expected to briefly explain each (P5-104) | C2-T7 |
+| be given over to | được dành cho | will be given over to work by our customers (P7-162) | C2-T6 |
+| be hesitant to do sth | ngần ngại, do dự làm gì | remain hesitant to commit (P5-113) | C2-T3 |
+| be meant to do sth | nhằm mục đích làm gì | The new plan is meant to reduce (P6-144) | C2-T7 |
+| be ready with sth | chuẩn bị sẵn thông tin gì | call our office and be ready with (P7-160) | C2-T7 |
+| be responsible for doing sth | chịu trách nhiệm làm gì | responsible for carefully reviewing each employee's time sheet (P5-116) | C2-T7, C2-T10 |
+| be shared between A and B | được chia sẻ giữa A và B | will be shared between the driver ... and (P5-111) | C2-T3 |
+| before doing sth | trước khi làm gì | before completing the visit report (P5-111) | C2-T10 |
+| beyond sb's reach | ngoài tầm với, vượt khả năng | I expect that is beyond our reach (P7-190) | C2-T5 |
+| by the time + S + V | trước lúc / vào lúc mà | by the time automated readers are installed (P5-128) | C2-T7 |
+| carry forward | chuyển sang (kỳ sau) | only ten hours may be carried forward (P6-137) | C2-T4 |
+| comparable in scope to | tương đương về phạm vi với | safety training comparable in scope to that (P5-105) | C2-T7 |
+| consider doing sth | cân nhắc làm gì | consider nominating two members of your staff (P6-138) | C2-T8 |
+| correspond to | tương ứng với | corresponds directly to one of the four course levels (P5-109) | C2-T8 |
+| cut it close | sát giờ, gần như không kịp | That first one is cutting it close (P7-165) | C2-T3 |
+| decide how best to do sth | quyết định cách tốt nhất để làm gì | decide how best to sort the client files (P5-122) | C2-T1 |
+| each of the + plural N | mỗi (cái) trong số | Each of the four buses ... is inspected (P5-105) | C2-T4 |
+| encourage sb to do sth | khuyến khích ai làm gì | encourages vendors to assemble their booths (P5-126) | C2-T8, C2-T9 |
+| fall short of | không đạt tới, thấp hơn mức | falls well short of the sixty employees (P5-121) | C2-T5 |
+| find sth easy to do | thấy cái gì dễ làm | find the redesigned cereal cartons far easier to read (P5-119) | C2-T6 |
+| first thing tomorrow | việc đầu tiên vào sáng mai | ask for a fresh set first thing tomorrow (P7-167) | C2-T6, C2-T10 |
+| for the time being | trong thời gian này, tạm thời | For the time being, however (P7-158) | C2-T4 |
+| given + noun | xét đến, vì có | given the unusually heavy passenger traffic (P5-110) | C2-T9 |
+| Had + S + V3, S + could have V3 | đảo ngữ điều kiện loại 3: nếu đã... thì đã có thể | Had a building manager been available (P5-129) | C2-T8 |
+| have not yet been approved | vẫn chưa được phê duyệt | have not yet been approved by the plant supervisor (P5-125) | C2-T6 |
+| have trouble doing | gặp khó khăn khi làm gì | report trouble placing orders (P5-115) | C2-T6 |
+| hold off on | tạm hoãn | Hold off on both of those (P7-154) | C2-T9 |
+| in a row | liên tiếp | for three quarters in a row (P5-109) | C2-T1 |
+| in case + clause | phòng khi | in case a patient calls with a sudden problem (P5-128) | C2-T1 |
+| in considerably less time | mất ít thời gian hơn đáng kể | in considerably less time than (P5-109) | C2-T3 |
+| in favor of | để thay bằng, nghiêng về | in favor of online submissions (P5-108) | C2-T1 |
+| in order of preference | theo thứ tự ưu tiên | ranked three blocks of leave in order of preference (P7-172) | C2-T9 |
+| in place of | thay cho | a three-year term in place of (P7-173) | C2-T4, C2-T5 |
+| in spite of | mặc dù, bất chấp | in spite of the two-day delay (P5-102) | C2-T8 |
+| in the hope of | với hy vọng | in the hope of an equally successful outcome (P5-113) | C2-T2 |
+| in the order in which | theo thứ tự mà | in the order in which bookings reached us (P7-190) | C2-T10 |
+| in turn | lần lượt | Our mobile teams visit each district in turn (P7-176) | C2-T7 |
+| instead of + V-ing | thay vì làm gì | instead of receiving them by mail (P5-104) | C2-T3 |
+| keep sth from doing sth | ngăn cái gì khỏi việc... | To keep urgent cases from waiting (P5-128) | C2-T1 |
+| link sth to sth | cho rằng cái gì do cái gì | links higher summer bills to increased (P5-118) | C2-T10 |
+| meet the limits | đáp ứng giới hạn quy định | must meet the block limits shown above (P7-167) | C2-T4 |
+| neither A nor B | không A cũng không B | Neither the west entrance nor the parking garage (P5-108) | C2-T4 |
+| no longer need sth | không còn cần đến | usable furnishings they no longer need (P7-147) | C2-T3 |
+| no matter how | bất kể thế nào | no matter how full the tray is (P7-152) | C2-T9 |
+| Not until ... will sth be done | mãi đến khi ... thì mới (đảo ngữ) | Not until the hub has been certified (P7-153) | C2-T1 |
+| now that | giờ đây khi mà, vì giờ đã | Now that the last of the completed rider surveys (P5-123) | C2-T5, C2-T9 |
+| now that + S + V | giờ đây khi mà, vì giờ đã | Now that the sales floor has been rearranged (P6-143) | C2-T7 |
+| on one's own | tự mình | correct pricing errors on their own (P5-106) | C2-T6 |
+| on or before + date | vào hoặc trước ngày | completed on or before that date (P7-188) | C2-T3 |
+| on sb's behalf | thay mặt ai | placed by this desk on your behalf (P7-155) | C2-T5 |
+| one at a time | từng cái một | instead of being sent out one at a time (P5-115) | C2-T4, C2-T10 |
+| over a period of | trong khoảng thời gian | over a period of six weeks (P6-136) | C2-T10 |
+| perfectly adequate for | hoàn toàn đủ cho | remains perfectly adequate for the building's needs (P5-113) | C2-T9 |
+| postpone doing sth | hoãn làm việc gì | has postponed issuing the final results (P5-115) | C2-T3 |
+| praise sb/sth for | khen ngợi vì | praised it for removing repeated steps (P6-139) | C2-T10 |
+| range from A to B | dao động từ A đến B | reservations range from two-person interviews to all-day seminars (P5-103) | C2-T1 |
+| recommend doing sth | khuyên nên làm gì | We also recommend clearing the space (P6-138) | C2-T2 |
+| regardless of | bất kể, bất chấp | full refund regardless of the ticket type (P5-110) | C2-T3 |
+| remain subject to | vẫn phải chịu (quy định, phí) | remain subject to the usual daily charge (P7-157) | C2-T6 |
+| respond to sth by doing | đối phó với việc gì bằng cách | have responded to a sharp rise in online orders by (P5-127) | C2-T5 |
+| rest on | dựa vào | The decision will rest on a simple count (P7-153) | C2-T10 |
+| result from | bắt nguồn từ, do ... gây ra | resulted from the theater's own scheduling error (P5-117) | C2-T5 |
+| set out in the table | được nêu trong bảng | as set out in the table below (P7-176) | C2-T2 |
+| side by side | cạnh nhau | packed side by side in the same area (P5-123) | C2-T2 |
+| so that sb can do sth | để ai có thể làm gì | so that the human resources office can process (P5-126) | C2-T7 |
+| stand at | ở mức, lên tới | The number of staff passes we need now stands at (P7-188) | C2-T10 |
+| stand in place of | thay thế cho | stands in place of the meetings (P7-179) | C2-T9 |
+| strong enough to justify sth | đủ mạnh để biện minh cho | strong enough to justify reducing weekday home delivery (P5-130) | C2-T4 |
+| subject to | tùy thuộc vào | subject to the technician's remaining time (P7-199) | C2-T2 |
+| suit sb best | phù hợp nhất với ai | the one that suits you best (P6-145) | C2-T2 |
+| take part | tham gia | Ninety households took part (P7-191) | C2-T5, C2-T9, C2-T10 |
+| the bulk of | phần lớn của | the bulk of the bakery's morning orders (P5-118) | C2-T5 |
+| twice as many ... as | nhiều gấp đôi | nearly twice as many binding jobs (P5-110) | C2-T4 |
+| twice as many N as | nhiều gấp đôi so với | twice as many inspection hours... as (P5-123) | C2-T7 |
+| under any circumstances | trong bất kỳ trường hợp nào | not eligible for reimbursement under any circumstances (P7-164) | C2-T1 |
+| upon completion of | khi hoàn thành | upon completion of the mandatory safety training (P5-123) | C2-T4 |
+| upon sb's approval | ngay khi được ai chấp thuận | Upon your approval of the change (P6-146) | C2-T6 |
+| upon sb's return | khi ai quay lại | review them upon his return (P7-161) | C2-T1 |
+| warn sb of sth | cảnh báo ai về điều gì | warned the sales team of a possible paper shortage (P5-129) | C2-T7 |
+| weigh no more than | nặng không quá | must weigh no more than 25 pounds (P7-156) | C2-T7 |
+| weigh sth alongside sth | cân nhắc cái gì cùng với cái gì | weighing response times alongside price (P6-145) | C2-T5 |
+| well ahead of | trước khá lâu so với | well ahead of the assessors' visit (P7-187) | C2-T7 |
+| well before | trước khá lâu | well before their eight o'clock opening time (P5-118) | C2-T5 |
+| well in advance | trước khá lâu | announced well in advance (P7-167) | C2-T9 |
+| with particular attention to | đặc biệt chú ý đến | with particular attention to the size of headings (P5-113) | C2-T4 |
+| with these points in mind | lưu ý những điểm này | With these points in mind (P7-200) | C2-T10 |
+| within N days of | trong vòng N ngày kể từ | within ten business days of the renewal notice (P5-104) | C2-T8 |
+| within thirty days of | trong vòng ba mươi ngày kể từ | within thirty days of a trip's completion (P5-102) | C2-T6 |
+| within two weeks of + V-ing | trong vòng hai tuần kể từ khi | within two weeks of receiving the organizer's invitation (P5-107) | C2-T3 |
+| would rather do sth | thích làm gì hơn | I would much rather settle this myself (P7-154) | C2-T2 |
+
+<!-- C2-PHRASES:END -->

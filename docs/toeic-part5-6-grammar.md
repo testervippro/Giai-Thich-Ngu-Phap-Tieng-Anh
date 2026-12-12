@@ -4,6 +4,8 @@ Phạm vi: 460 câu (Q101–130 Part 5 và Q131–146 Part 6 × 10 Test). Đáp 
 
 Phần "Quy tắc" ở mỗi nhóm là kiến thức ngữ pháp chung (không phải trích từ đề); các dòng bảng bên dưới là dữ liệu thật từ đề.
 
+> 🆕 **Mục 2b** bổ sung 460 câu Part 5–6 từ bộ *TOEIC LR Collection 2* (Test 1–10, mức Target 900+), phân loại theo cùng 17 nhóm.
+
 ## 1. Thống kê theo nhóm
 
 | Nhóm | Part 5 | Part 6 | Tổng |
@@ -608,6 +610,580 @@ Phần "Quy tắc" ở mỗi nhóm là kiến thức ngữ pháp chung (không p
 | T6-143 | result connector "As a result" | A (As a result) | "reduction in mail-room staffing. -----, starting on October 7, mail will no longer be delivered" | Instead, Nevertheless, "If so" do not express cause-effect | H |
 | T5-144 | time connector "Before you do" referring to pitching | C (Before you do) | "send your pitch ... ----- be sure to spend some time reading our publication" | "In any event" and "On the contrary" do not fit; "If you cannot" creates wrong logic | M |
 | T2-131 | time transition "Before long" after initial reaction | D Before long | "Everyone loved them! ___, Ms. Sweeney started sharing muffins with anyone" | Now that needs a clause and subject; After all and Otherwise do not fit narrative sequence | H |
+
+<!-- C2-GRAMMAR:START -->
+
+## 2b. Bổ sung: TOEIC LR Collection 2 (Test 1–10, mức Target 900+)
+
+Phạm vi: 460 câu (Q101–146 × 10 Test của bộ *TOEIC LR Collection 2*). Đề **không có answer key**: đáp án do AI tự giải, độ tin cậy cao 438 câu, vừa 22 câu, thấp 0 câu — nên đối chiếu khi luyện. Cột "Manh mối" chỉ trích đoạn ngắn quanh chỗ trống, không chép nguyên câu đề.
+
+| Nhóm | Part 5 | Part 6 | Tổng |
+|---|---|---|---|
+| Từ vựng – collocation | 83 | 48 | 131 |
+| Dạng từ (chọn loại từ theo vị trí) | 66 | 16 | 82 |
+| Chèn câu (Part 6) | 0 | 40 | 40 |
+| Giới từ | 30 | 7 | 37 |
+| Liên từ / từ nối | 31 | 1 | 32 |
+| Trạng từ / tính từ | 24 | 4 | 28 |
+| Thì / thể của động từ | 9 | 12 | 21 |
+| Đại từ / sở hữu / phản thân | 13 | 3 | 16 |
+| Câu bị động | 8 | 7 | 15 |
+| Động từ không chia (to-V / V-ing / V3) | 7 | 6 | 13 |
+| Từ nối / liên kết đoạn văn (Part 6) | 0 | 10 | 10 |
+| Danh từ (đếm được/không đếm được, danh từ ghép) | 7 | 2 | 9 |
+| Hòa hợp chủ ngữ – động từ | 4 | 4 | 8 |
+| Mệnh đề quan hệ | 7 | 0 | 7 |
+| So sánh | 5 | 0 | 5 |
+| Lượng từ / hạn định từ / mạo từ | 4 | 0 | 4 |
+| Điều kiện / giả định | 2 | 0 | 2 |
+| **Tổng** | 300 | 160 | 460 |
+
+### 2b.1 Từ vựng – collocation (131 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-101 | keep records of: lưu hồ sơ về (mỗi món cho mượn) | A. records | keeps detailed ----- of every item loaned | estimates (ước tính), instructions (hướng dẫn), forms (mẫu đơn) không đi với 'of every item loaned out' theo nghĩa theo dõi đồ cho mượn. | H |
+| C2-T1-102 | notify sb of sth: thông báo cho ai về điều gì | A. notified | the supplier ----- the buyer of | announce/explain/describe không nhận tân ngữ chỉ người trực tiếp + of (phải là announce sth to sb). | H |
+| C2-T1-103 | versatile: linh hoạt, đa năng (dùng cho nhiều loại sự kiện) | C. versatile | furniture ... must remain ----- | punctual (đúng giờ), courteous (lịch sự), grateful (biết ơn) dùng cho người, không cho đồ nội thất. | H |
+| C2-T1-108 | elimination of A in favor of B: bỏ A để chuyển sang B | A. elimination | the ----- of printed forms in favor of | maintenance/circulation/arrangement không hợp với 'in favor of online submissions'. | H |
+| C2-T1-113 | written estimates: báo giá bằng văn bản (trước khi đặt hàng) | A. estimates | Before placing an order ... written ----- | invoices/receipts chỉ có sau khi mua; guarantees không so sánh 'totals'. | H |
+| C2-T1-119 | bill collectively: lập hóa đơn gộp (đối lập với từng sự kiện) | D. collectively | bills these events ----- rather than ... each | separately trái nghĩa với 'rather than ... after each one'; temporarily, invariably không hợp nghĩa. | H |
+| C2-T1-126 | anticipate a rise in: dự đoán sự gia tăng | D. anticipates | ----- a sharp rise in laundry volume | recalls (nhớ lại) sai thời gian; complains cần 'about'; prevents trái với việc đã đặt thêm khăn. | H |
+| C2-T1-127 | inspect sth for damage: kiểm tra tìm hư hại | B. inspect | ----- each vehicle for new dents | authorize/reserve/clean không đi với 'for new dents' theo nghĩa kiểm tra. | H |
+| C2-T1-130 | escort sb to a place: hộ tống/dẫn ai đến | C. escorts | ----- each of them to the loading dock | notifies/instructs không đi với 'to + địa điểm'; supplies sai nghĩa. | H |
+| C2-T1-133 | Đọc ngữ cảnh: thử nghiệm 3 tuần, 2 tuần đầu chạy song song | B. weeks | For the first two ----- | days/months/periods không khớp với 'three-week trial' và 'final week'. | H |
+| C2-T1-136 | dimensions: kích thước (panel cắt theo kích thước chính xác) | B. dimensions | list of ----- for the desk surfaces | specifications quá chung; quantities đã có (40); features không liên quan đến 'exact size'. | M |
+| C2-T1-142 | bring considerable experience to the role | A. experience | She brings considerable ----- to the role | reluctance (miễn cưỡng) mang nghĩa xấu; revenue, inventory không hợp với người. | H |
+| C2-T1-144 | respondents: người trả lời khảo sát | C. respondents | Nearly 60 percent of ----- identified | retailers/merchants là cửa hàng, không phải người mua sắm; visitors quá chung, không gắn với kết quả khảo sát. | H |
+| C2-T2-101 | remain current: luôn được cập nhật | D. current | numbers ... must remain ----- even when | permanent (cố định) trái ý cập nhật khi chuyển; final, eventual không hợp nghĩa. | H |
+| C2-T2-104 | be advised to V: được khuyên nên làm gì | D. advised | will be ----- in advance to fill | informed/notified đi với of/that, không đi với to-V; suggest không dùng 'sb be suggested to V'. | H |
+| C2-T2-112 | reach a decision: đi đến quyết định | B. reach | could not ----- a final decision | arrive cần 'at'; conclude/settle không đi tự nhiên với 'a decision'. | H |
+| C2-T2-115 | a basic requirement rather than an optional extra | C. requirement | a basic ----- rather than an optional extra | reminder sai nghĩa; privilege/reward gần nghĩa 'optional extra', không đối lập với nó. | H |
+| C2-T2-116 | accommodate sb: đáp ứng nhu cầu của ai | B. accommodate | upgraded its ... line to ----- borrowers | anticipate, compensate (bồi thường), reschedule không hợp với tân ngữ borrowers gọi ngoài giờ. | H |
+| C2-T2-120 | keep sth to a minimum: giữ ở mức tối thiểu | C. minimum | keep production downtime to a ----- | decrease/reduction không đi với 'keep sth to a ...'; standstill (đình trệ) trái nghĩa. | H |
+| C2-T2-121 | be provided with sth: được cấp cái gì | A. provided | routinely ----- with a company payment card | charged with (bị buộc tội), granted không đi với 'with', handed cần 'sth to sb'. | H |
+| C2-T2-122 | coordinate sth with sb: phối hợp, sắp xếp với ai | B. coordinate | must ----- all appointment times with the | participate cần 'in'; anticipate, compensate không hợp với 'times with the tenant'. | H |
+| C2-T2-124 | routine inquiries: câu hỏi thường lệ | B. inquiries | answering routine ----- from staff about | objections (phản đối), reminders (nhắc nhở), instructions (hướng dẫn) không hợp với 'answering ... about account access'. | H |
+| C2-T2-125 | a full breakdown of: bảng chi tiết từng khoản | A. breakdown | a full ----- of the individual fees | estimate (ước tính) sai vì phí đã phát sinh; reminder sai nghĩa; copy không chỉ việc tách khoản. | H |
+| C2-T2-126 | a temporary stop: điểm dừng xe tạm thời | A. stop | collect passengers at a temporary ----- | route (tuyến) không phải nơi đón; seat, step sai nghĩa. | H |
+| C2-T2-127 | provisional: tạm thời, chưa chính thức | D. provisional | dates remain ----- because ... not yet confirmed | hesitant/reluctant chỉ dùng cho người; premature (quá sớm) không hợp với 'remain'. | H |
+| C2-T2-128 | keep sth on hand: luôn có sẵn | B. on hand | keeps four spare toner cartridges ----- | at length (dài dòng), in return (đổi lại), as follows (như sau) sai nghĩa. | H |
+| C2-T2-132 | households: hộ gia đình (người dân quyên góp) | B. households | Nearly 900 ----- that had not taken part | volunteers chỉ có 40; employees có 60; schools là nơi nhận. | H |
+| C2-T2-137 | refill the tray: nạp lại giấy (khay nhỏ hơn) | B. refill | smaller ... staff to ----- the tray | reorder, reset, remove không xử lý vấn đề khay giấy nhỏ. | H |
+| C2-T2-139 | built-in fixtures: đồ gắn cố định (kệ, quầy, đèn) | B. fixtures | a full set of built-in ----- | appliances (thiết bị điện), furnishings (đồ nội thất rời), shelves (chỉ kệ) không bao quát kệ, quầy và đèn. | H |
+| C2-T2-146 | preferred time: giờ mà ứng viên chọn | C. preferred | Your ----- time will be confirmed | usual, spare không hợp; assigned mâu thuẫn vì ứng viên tự chọn giờ. | M |
+| C2-T3-105 | temporary display = quầy trưng bày tạm thời (trong lúc kiểm kê) | D. temporary | browse a ----- display set up near | A routine = thường lệ, B costly = đắt đỏ, C voluntary = tự nguyện; không hợp với tình huống tạm thời trong đợt kiểm kê. | H |
+| C2-T3-108 | detailed instructions = hướng dẫn chi tiết | C. detailed | following the ----- instructions displayed | A punctual = đúng giờ (cho người), B grateful = biết ơn, D durable = bền; không bổ nghĩa cho 'instructions'. | H |
+| C2-T3-113 | be hesitant to do sth = ngần ngại làm gì (nên phải gia hạn) | A. hesitant | remain ----- to commit to the longer lease | B qualified, C determined, D confident đều mang nghĩa sẵn sàng, mâu thuẫn với việc phải gia hạn hạn chót. | H |
+| C2-T3-114 | offer no guarantee that = không bảo đảm rằng | B. guarantee | offers customers no ----- that the marks will disappear | A warning, C estimate, D reminder không hợp nghĩa với 'vết bẩn sẽ hết hoàn toàn'. | H |
+| C2-T3-120 | remain approximate = vẫn chỉ là ước tính (chưa chính xác) | B. approximate | the price quoted ... remains ----- | A occasional = thỉnh thoảng; C acceptable, D reasonable không liên quan đến việc giá phụ thuộc kiểm tra thực tế. | M |
+| C2-T3-122 | sturdy containers = thùng chứa chắc chắn để đóng gói | D. containers | supplies sturdy ----- in which the ... machines can be packed | A extensions, B platforms, C attachments không phải vật để 'pack ... in'. | H |
+| C2-T3-126 | remain voluntary = vẫn là tùy chọn (vì bản in vẫn tiếp tục) | A. voluntary | will remain ----- for subscribers who joined | C mandatory ngược nghĩa; B urgent, D inconvenient không khớp lý do 'vẫn in bản tuần'. | H |
+| C2-T3-129 | retain receipts = giữ lại biên lai | D. retain | must ----- all original travel receipts until | A collect, B submit, C replace không hợp với 'until the payment appears' (phải giữ lại). | H |
+| C2-T3-132 | growing demand = nhu cầu ngày càng tăng (orders have doubled) | A. growing | The merger answers ----- demand for a single supplier | B seasonal, C limited trái với 'doubled in two years'; D combined không hợp nghĩa. | H |
+| C2-T3-134 | announce a timetable = công bố lịch trình (chuyển các phòng ban) | B. timetable | not yet announced a ----- for the final two departments | A merger đã xong; C location đã biết (Fifth Street); D lineup không hợp ngữ cảnh 'move in July'. | H |
+| C2-T3-136 | garments = quần áo (aprons and uniforms) | C. garments | so your ----- come back folded | A menus, B boxes, D curtains không phải thứ đã nhắc (tạp dề, đồng phục). | H |
+| C2-T3-137 | a limited number of = số lượng có hạn | C. limited | accepts a ----- number of accounts. Once a route is full | D limitless ngược nghĩa; A growing, B round không khớp với 'once a route is full'. | H |
+| C2-T3-140 | added positions = vị trí mới bổ sung (cần thêm 30 người) | D. added | Most of the ----- positions are for order pickers | A restored, B transferred, C inspected không khớp với việc tuyển thêm do đơn hàng tăng. | M |
+| C2-T3-144 | remove the charge applied to the deposit = gỡ khoản phí tạm trừ vào tiền cọc | A. charge | removed the ----- that was originally applied to your deposit | B discount, D refund ngược logic (không cần sửa → bỏ khoản trừ); C estimate không 'applied to deposit'. | M |
+| C2-T4-102 | indicate a preference for = cho biết ưu tiên chọn | B. preference | indicate a ----- for either the early | A permission, C reference, D distinction không đi với 'for either A or B' theo nghĩa lựa chọn. | H |
+| C2-T4-111 | be consistent with = phù hợp, khớp với | B. consistent | fully ----- with the installation dates | A acceptable to, C dependent on, D familiar with (về người quen biết) không hợp nghĩa 'khớp lịch'. | H |
+| C2-T4-112 | approve an extension on an invoice = gia hạn thanh toán hóa đơn | C. extension | approved a two-week ----- on the overdue invoice | A expansion = mở rộng; B advance = ứng trước; D reduction = giảm giá, không hợp 'two-week'. | H |
+| C2-T4-132 | be expecting that = dự kiến rằng (chưa chọn người thuê) | A. expecting | No tenants ... yet. Officials are ----- that | B announcing mâu thuẫn với 'chưa chọn'; C reviewing không đi với that-clause; D warning không hợp nghĩa tích cực. | H |
+| C2-T4-135 | hours of approved instruction = giờ học được công nhận | A. instruction | thirty hours of approved ----- | B renewal, C providers, D paperwork không đo bằng 'giờ' để tích lũy đào tạo liên tục. | H |
+| C2-T4-142 | look over = xem qua, kiểm tra lại | D. over | Please look ----- the attached summary | A look up = tra cứu; B look after = chăm sóc; C look into = điều tra; không hợp 'xem qua bản tóm tắt'. | H |
+| C2-T4-143 | clear (stock) = bán thanh lý hàng trưng bày | B. clearing | Averill Home Appliance is ----- every refrigerator | A reducing (giảm giá) cần 'the price of'; C displaying, D delivering không hợp 'display units must leave the floor'. | M |
+| C2-T5-102 | durable = bền (đối lập với 'tear apart') | A. durable | far more ----- than the cardboard boxes, which tear apart | spacious (rộng rãi), renewable (tái tạo được), replaceable (thay thế được) không đối lập với ý 'rách sau một lần dùng'. | H |
+| C2-T5-107 | be/remain subject to approval: phải chờ phê duyệt | D. subject to | credit limit remain ----- approval by the regional office | based on (dựa trên), aware of (biết), liable for (chịu trách nhiệm pháp lý) không đi với approval theo nghĩa 'phụ thuộc vào sự phê duyệt'. | H |
+| C2-T5-112 | leased temporarily: cho thuê tạm thời (vì sẽ lấy lại mặt bằng) | B. temporarily | will be leased ----- ... expects to reclaim the space | permanently mâu thuẫn với 'reclaim'; previously sai thì; jointly (cùng nhau) không có cơ sở. | H |
+| C2-T5-117 | waive the fee: miễn phí, bỏ qua khoản phí | D. waive | agreed to ----- the ten-dollar fee | collect/deduct (thu/khấu trừ) ngược ý (lỗi do rạp); confirm fee không hợp ngữ cảnh. | H |
+| C2-T5-118 | the bulk of = phần lớn của | D. bulk | the ----- of the bakery's morning orders reaches | cost/size/rate của đơn hàng không thể 'đến cửa hàng'; chỉ 'phần lớn đơn hàng' giao đến mới hợp lý. | H |
+| C2-T5-120 | be eligible for: đủ điều kiện hưởng | D. eligible | remains ----- for the discounted conference rate | applicable to (áp dụng cho) dùng cho quy định; available for không chỉ tư cách; capable of sai giới từ và nghĩa. | H |
+| C2-T5-121 | capacity of a room: sức chứa phòng | B. capacity | The ----- of the third-floor classroom falls short | quantity/volume (số lượng, thể tích) và extent (mức độ) không diễn tả sức chứa người của phòng. | H |
+| C2-T5-122 | refund separately: hoàn tiền riêng từng món (→ hai khoản ghi có) | A. separately | refund them ----- ... two credits rather than | promptly (nhanh) không giải thích 'hai khoản'; consequently là từ nối; formerly sai thì. | H |
+| C2-T5-125 | verify sth against sth: đối chiếu, kiểm tra | C. verified | ----- every customer address against the details | printed/collected/mailed không đi với 'against the details' theo nghĩa đối chiếu. | H |
+| C2-T5-126 | notify sb of sth: thông báo cho ai về việc gì | A. notify | must ----- the scheduling coordinator of any change | report/confirm/mention không có cấu trúc V + người + of + việc (report sth to sb, mention sth to sb). | H |
+| C2-T5-127 | designate sth as sth: chỉ định khu vực làm ... | D. designating | by ----- the unused area ... as a temporary pickup | converting đi với into; appointing dùng cho người; renovating không đi với 'as'. | M |
+| C2-T5-130 | suspend memberships: tạm ngưng hội viên (rồi resume billing) | C. suspend | will ----- existing memberships for one month and resume | postpone dùng cho sự kiện; withdraw (rút) và release (giải phóng) không mang nghĩa tạm ngưng rồi tiếp tục. | H |
+| C2-T5-132 | delivery schedule: lịch giao hàng | C. schedule | your monthly delivery ----- all stay as | quantity sẽ thay đổi theo đơn; receipt/estimate không đi với 'monthly delivery' giữ nguyên. | H |
+| C2-T5-134 | confirm the quantity: xác nhận số lượng | A. confirm | reply by April 30 to ----- the quantity | khách không deliver/approve/measure số lượng qua thư trả lời. | H |
+| C2-T5-135 | preferences for: mong muốn, sở thích về | B. preferences | consider your ----- for the activities, times | reservations (đặt chỗ) chưa có lịch; reviews/records không phù hợp với 'would like to see offered'. | H |
+| C2-T5-137 | send promptly: gửi sớm (vì ít khung giờ trống) | A. promptly | Please send yours -----. There are only a few | later ngược ý; otherwise/twice không hợp logic. | H |
+| C2-T5-139 | deliver the cartons: giao kiện hàng | B. deliver | in order to ----- the two cartons addressed to you | arrive là nội động từ; collect (đi lấy) ngược ý; hand cần 'hand over/hand sb sth'. | H |
+| C2-T5-143 | double the volume of work: tăng gấp đôi khối lượng công việc | D. volume | will double the ----- of work the firm handles | variety/standard không hợp với 'double' + phải tuyển thêm người; shortage ngược ý. | H |
+| C2-T6-103 | freeze a membership: tạm đóng băng thẻ hội viên (temporary hold) | B. freeze | cannot ----- a membership over the telephone ... temporary hold | postpone dùng cho sự kiện; terminate (chấm dứt) và transfer (chuyển nhượng) không khớp 'temporary hold'. | H |
+| C2-T6-110 | be combined with: được gộp chung với | A. combined | will be ----- with the pallet load ... single freight rate | exchanged/compared/attached không giải thích việc tính chung một mức cước. | H |
+| C2-T6-112 | extend an exhibit through: kéo dài thời gian triển lãm | C. extend | ----- the popular photography exhibit through the end of August | expand (mở rộng quy mô) không đi với mốc thời gian; advance (đẩy sớm) và exceed (vượt quá) sai nghĩa. | H |
+| C2-T6-113 | exchange sth for sth: đổi cái này lấy cái kia | C. exchange | may ----- their unused tickets for seats | replace đi với 'with'; confirm/recover không có cấu trúc 'for seats'. | H |
+| C2-T6-114 | incur a charge: phát sinh khoản phí | A. incurs | every request ... ----- an additional hourly charge | occurs là nội động từ; acquires (thu được) và concerns (liên quan) không đi với charge theo nghĩa phải chịu phí. | H |
+| C2-T6-119 | find + O + adj: thấy cái gì như thế nào | C. find | ----- the redesigned cereal cartons far easier to read | know/view không có cấu trúc O + tính từ (view cần 'as'); seem là động từ nối không có tân ngữ. | H |
+| C2-T6-130 | a shortage of: sự thiếu hụt | B. shortage | despite a temporary ----- of qualified teachers | quantity/capacity không nói lên sự thiếu; vacancy đi với 'for/in', không 'vacancy of teachers'. | H |
+| C2-T6-131 | create a record: lập hồ sơ ghi nhận | D. create | bring them to the Guest Services Desk to ----- a record | collect/deliver a record vô nghĩa; confirm a record chưa có gì để xác nhận. | M |
+| C2-T6-135 | a sustained period: một giai đoạn kéo dài liên tục | C. sustained | Throughout a ----- period of heavy demand | durable dùng cho đồ vật; permanent mâu thuẫn với 'March through August'; frequent không đi với 'a period'. | H |
+| C2-T6-139 | consistent expansion: mở rộng đều đặn | C. consistent | maintained ----- expansion, adding one store every three years | sudden/temporary mâu thuẫn với 'every three years'; generous không đi với expansion. | H |
+| C2-T6-145 | be willing to: sẵn lòng | B. willing | though we are ----- to meet on Wednesday | capable đi với of; reluctant ngược ý 'if necessary'; possible không dùng với chủ ngữ chỉ người. | H |
+| C2-T6-146 | Upon your approval: ngay khi bạn chấp thuận | B. approval | Upon your ----- of the change, we will release | inspection/reservation không hợp với 'of the change'; cancellation ngược ý. | H |
+| C2-T7-102 | accommodate a request: đáp ứng yêu cầu | A. accommodate | agreed to ----- the client's request | consolidate (hợp nhất), compensate (bồi thường), anticipate (dự đoán) không đi với request theo nghĩa đáp ứng. | H |
+| C2-T7-106 | discounted rates: giá ưu đãi | C. discounted | qualify for ----- rates of five dollars | 5 đô thay vì 8 là giảm giá; advanced, increased, extended không hợp nghĩa. | H |
+| C2-T7-107 | announce sth to sb (notify/inform cần tân ngữ chỉ người trước) | B. announced | ----- a revised visitor sign-in procedure to | notified/informed phải là notify sb of sth; talked là nội động từ, không có tân ngữ trực tiếp. | H |
+| C2-T7-108 | steady demand: nhu cầu tăng đều | C. steady | two percent in each... assumes ----- demand | seasonal (theo mùa), occasional (thỉnh thoảng), abrupt (đột ngột) mâu thuẫn với mức tăng đều 2% mỗi tháng. | H |
+| C2-T7-109 | an exception to the policy: ngoại lệ đối với quy định | D. exception | a written ----- to the equipment policy | permission/authorization đi với for/to do, không đi với 'to the policy'; reference sai nghĩa. | H |
+| C2-T7-110 | waive a fee: miễn phí | A. waived | As a courtesy... ----- the standard fee | collected/approved không phải ưu đãi; renewed (gia hạn) không đi với phí mở tài khoản. | H |
+| C2-T7-111 | outdated: lỗi thời, không còn đúng (số phòng cũ) | A. outdated | the accounting department's ----- suite number | expired dùng cho giấy tờ có hạn; delayed và misplaced không hợp với số phòng đã đổi. | H |
+| C2-T7-112 | increase the frequency of visits: tăng tần suất | D. frequency | increase the ----- of its routine service visits | 'four per year' chỉ tần suất; duration (thời lượng), thoroughness (độ kỹ), capacity (sức chứa) không hợp. | H |
+| C2-T7-130 | a request is not confirmed until deposit received | C. confirmed | will not be ----- until the... deposit | refunded, transferred, canceled không hợp với điều kiện chờ tiền đặt cọc. | H |
+| C2-T7-131 | routine tasks: công việc thường kỳ | C. tasks | Listed below are the routine ----- | danh sách gồm nộp đơn hàng và gửi báo cáo, không phải payments, renewals hay approvals. | H |
+| C2-T7-132 | submit an order: gửi đơn đặt hàng | B. submit | please ----- the supply order to the warehouse | return (trả lại), refer (giới thiệu/tham chiếu), approve (duyệt) không hợp với việc gửi đơn tới kho. | H |
+| C2-T7-135 | daily volume: lượng in mỗi ngày | D. daily | page count for each working day... ----- volume | số liệu theo từng ngày làm việc nên không phải monthly; reporting, expected không hợp. | H |
+| C2-T7-137 | interruptions: sự gián đoạn (máy dừng giữa chừng) | D. interruptions | caused none of the ----- that supervisors described | câu trước nói CP-200 dừng giữa chừng → gián đoạn; expenses, reliability, repairs không khớp. | H |
+| C2-T7-144 | reduce the distance: rút ngắn khoảng cách | D. reduce | too far apart... meant to ----- the distance | khách phàn nàn quá xa nên cần giảm; increase ngược nghĩa; measure, mark không giải quyết vấn đề. | H |
+| C2-T8-106 | a rate expires: mức giá hết hiệu lực | B. expires | group rate ----- ten days before arrival | 'after which... standard price' cho thấy giá ưu đãi kết thúc; continues, extends, resumes ngược nghĩa. | H |
+| C2-T8-109 | correspond to: tương ứng với (nội động từ + to) | C. corresponds | ----- directly to one of the levels | determines/identifies là ngoại động từ, không đi với to; contributes to (đóng góp) sai nghĩa. | H |
+| C2-T8-113 | request for reimbursement: yêu cầu hoàn tiền | B. reimbursement | request for ----- until copies of... receipts | cần đính kèm hóa đơn và expense form → hoàn chi phí; authorization, notification, enrollment không hợp. | H |
+| C2-T8-121 | notify sb in writing: thông báo cho ai bằng văn bản | C. notify | must ----- the building office in writing | announce/mention không nhận tân ngữ chỉ người theo nghĩa báo cho; respond cần to. | H |
+| C2-T8-125 | on short notice: báo gấp, trong thời gian ngắn | D. notice | can be placed on short ----- | cụm cố định là 'on short notice'; warning, supply, schedule không tạo collocation. | H |
+| C2-T8-126 | encourage sb to do sth | D. encourages | the office ----- vendors to assemble their booths | emphasize/determine/guarantee không dùng với cấu trúc V + sb + to V. | H |
+| C2-T8-130 | at one's own expense: tự chịu chi phí | C. expense | mailed to students at their own ----- | cụm cố định là 'at one's own expense'; payment, charge, funds không tạo thành cụm này. | H |
+| C2-T8-132 | vật tư máy photocopy ngoài giấy: hộp mực | C. cartridges | only two of the six boxes of ----- | paper đã đến đủ; invoices không phải hàng đặt; batteries không phải vật tư máy photocopy. | H |
+| C2-T8-136 | orderly exit: thoát ra trật tự | D. exit | permit the orderly ----- of all occupants | diễn tập sơ tán là rời tòa nhà; arrival, seating, inspection sai nghĩa. | H |
+| C2-T8-138 | consider nominating sb for a role: đề cử | B. nominating | consider ----- two members... for the role | câu sau: tên gửi đến, văn phòng sẽ đào tạo → đề cử; training do văn phòng làm; scheduling, contacting sai. | H |
+| C2-T8-141 | in recognition of that effort: để ghi nhận nỗ lực | A. effort | In recognition of that -----, every... agent | thưởng ngày nghỉ để ghi nhận nỗ lực; volume, request, shortage không phải điều được ghi nhận. | H |
+| C2-T8-146 | prompt reply: phản hồi nhanh | D. reply | Thank you for your prompt ----- | người nhận được yêu cầu xác nhận trước 18/4 → reply; arrival, approval, decision không khớp. | H |
+| C2-T9-102 | extend a reservation by + khoảng thời gian: gia hạn đặt chỗ | D. extend | ----- her current reservation by two additional days | expand = mở rộng kích thước; advance = đẩy sớm lên; transfer = chuyển nhượng, không hợp với 'by two days'. | H |
+| C2-T9-109 | expected attendance: số người dự kiến tham dự | D. attendance | the expected ----- for the evening changes | enrollment dùng cho khóa học; preference (sở thích), assistance (hỗ trợ) không đi với 'changes by more than ten'. | H |
+| C2-T9-115 | confirm that + mệnh đề: xác nhận rằng | A. confirms | the supplier ----- that the quoted price | inform cần tân ngữ người (inform sb that); obtain, renew không đi với mệnh đề that. | H |
+| C2-T9-117 | printed instructions: hướng dẫn in sẵn | C. instructions | complete a transaction without help | restrictions (hạn chế), corrections (sửa lỗi), impressions (ấn tượng) không giúp khách tự giao dịch. | H |
+| C2-T9-118 | remain committed to + V-ing: kiên trì cam kết | A. committed | remain ----- to combining all outgoing packages | determined + to V; attributed to = quy cho; related to = liên quan — không hợp nghĩa. | H |
+| C2-T9-120 | be eligible for: đủ điều kiện hưởng | C. eligible | are ----- for the two extra vacation days | responsible for = chịu trách nhiệm; acceptable, applicable không dùng cho người được hưởng quyền lợi. | H |
+| C2-T9-123 | coordinate sth with sb: phối hợp/sắp xếp với | D. coordinate | ----- each visit with the receiving office | notify cần tân ngữ người; anticipate (dự đoán) và accompany (đi cùng) không đi với 'with the office'. | H |
+| C2-T9-124 | increase in costs: sự tăng chi phí (do giá nhiên liệu cao) | B. increase | linked to higher fuel prices | reduction trái logic giá nhiên liệu cao; shortage, balance không hợp với 'delivery costs'. | H |
+| C2-T9-129 | collect name badges: nhận thẻ tên | B. collect | to ----- their name badges, since any that remain | Thẻ đã để sẵn trên bàn nên cần nhận; print, return, reserve không khớp. | H |
+| C2-T9-131 | at least + số lượng: ít nhất (đến sớm vì phải xếp hàng) | C. at least | arrive at the desk ----- ten minutes before | at most trái ý (xếp hàng lâu); about kém nhấn mạnh; every sai ngữ pháp. | H |
+| C2-T9-132 | submit names in advance: gửi trước danh sách tên | B. submit | ----- visitors' names in advance | collect, check, withdraw không giúp thẻ được chuẩn bị sẵn. | H |
+| C2-T9-139 | the clear success of a trial: thành công rõ rệt | A. success | where lines moved twice as quickly | demand, approval không hợp 'of a trial' với kết quả tốt; organizer là người. | H |
+| C2-T9-142 | Unregistered employees: nhân viên chưa đăng ký | B. Unregistered | employees are asked to visit the reception desk | Chỉ người chưa đăng ký mới cần đến quầy; Enrolled, Undecided, Assigned không hợp. | H |
+| C2-T10-105 | provide assistance with: hỗ trợ việc gì | D. assistance | provides free ----- with measurements | attendance (tham dự), permission (cho phép), acceptance (chấp nhận) không đi với 'with measurements'. | H |
+| C2-T10-109 | request a free replacement: yêu cầu thay mới miễn phí | C. replacement | transferred to the new card | Có 'new card' nên là thay thế; adjustment, extension, correction không phù hợp. | H |
+| C2-T10-114 | complimentary pass: vé miễn phí | D. complimentary | cost of each visit is covered | comparable (tương đương), competitive (cạnh tranh), commendable (đáng khen) không mang nghĩa miễn phí. | H |
+| C2-T10-115 | designated area: khu vực được chỉ định | A. designated | wait in the ----- boarding area | delegated, nominated, entrusted dùng cho người/nhiệm vụ, không đi với area. | H |
+| C2-T10-121 | in anticipation of: để phòng trước, đón trước | B. anticipation | in ----- of the freezing temperatures | in preparation for (đi với for); prevention, protection không tạo cụm 'in ... of' hợp nghĩa. | H |
+| C2-T10-123 | as usual: như thường lệ | A. as usual | process renewals ----- throughout the entire closure | at first, by then, at last mang nghĩa thời điểm, không hợp 'throughout the closure'. | H |
+| C2-T10-131 | pipelines: đường ống (khớp 'Most pipes') | C. pipelines | Most pipes in the area were laid | meters, hydrants, cables không khớp với 'pipes' ở câu sau. | H |
+| C2-T10-138 | in strict confidence: bảo mật tuyệt đối | A. confidence | treated in strict ----- | privacy, silence, protection không tạo cụm cố định với 'in strict'. | H |
+| C2-T10-142 | proposal: đề xuất gửi cho hội đồng | C. proposal | the ----- you sent to the committee | invitation, invoice không hợp; response không phải là bài dự thi gửi đi. | H |
+| C2-T10-144 | complete the log: điền vào sổ | B. complete | Each entry must show your name | approve, collect, review không phải hành động người gửi đồ phải làm với sổ. | H |
+| C2-T10-145 | missing identification: thiếu nhãn nhận dạng | B. identification | Tag every box ... missing ----- | instruction, inspection, permission không liên quan việc gắn thẻ/ghi tên. | H |
+
+### 2b.2 Dạng từ (chọn loại từ theo vị trí) (82 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-104 | Trạng từ bổ nghĩa cho phân từ-tính từ: successfully completed | A. successfully | the ----- completed trial schedule | successful/succeeded không bổ nghĩa cho tính từ completed; success là danh từ. | H |
+| C2-T1-106 | Danh từ chỉ người số nhiều làm chủ ngữ (hợp với 'have') | C. supervisors | the ----- in charge of ... have | supervision là danh từ trừu tượng, không 'nhận checklist'; supervisory là tính từ; supervise là động từ. | H |
+| C2-T1-109 | prove + tính từ (động từ nối): proved profitable | B. profitable | have proved unexpectedly ----- | prove là linking verb nên cần tính từ; profitably là trạng từ; profit(s) là danh từ. | H |
+| C2-T1-112 | Tính từ giữa trạng từ và danh từ: thoroughly persuasive case | C. persuasive | a thoroughly ----- case for moving | Vị trí trước danh từ case cần tính từ; persuasion (danh từ), persuades (động từ), persuasively (trạng từ). | H |
+| C2-T1-117 | Tính từ song song: a considerable and welcome reduction | B. considerable | a ----- and welcome reduction | Song song với tính từ welcome nên cần tính từ; considerably (trạng từ), consideration (danh từ), considering. | H |
+| C2-T1-118 | Câu thiếu động từ chính: chủ ngữ số ít + concludes | C. concludes | the review session ... ----- promptly | Câu chưa có động từ chính; conclusion (danh từ), conclusively (trạng từ), conclusive (tính từ). | H |
+| C2-T1-120 | Danh từ sau sở hữu cách: the agency's selection of | B. selection | the agency's ----- of a replacement | Sau sở hữu cách cần danh từ; selective (tính từ), selectively (trạng từ), selects (động từ). | H |
+| C2-T1-125 | Câu thiếu động từ chính: the office cooperates closely with | D. cooperates | the personnel office ... ----- closely with | Cần động từ chia số ít; cooperation (danh từ), cooperatively (trạng từ), cooperative (tính từ). | H |
+| C2-T1-137 | Tính từ trước danh từ: the specific details | C. specific | we require the ----- details | Trước danh từ details cần tính từ; specifically (trạng từ), specification (danh từ), specify (động từ). | H |
+| C2-T1-139 | Danh từ chỉ người sau tính từ: a longtime manager | C. manager | a longtime ----- of Selby Home | Sau 'a longtime' cần danh từ; manage (động từ), managing/managed (phân từ). | H |
+| C2-T2-106 | Trạng từ chen giữa be và V3 (bị động): are promptly reviewed | C. promptly | requests ... are ----- reviewed by | Bổ nghĩa cho reviewed cần trạng từ; prompt (tính từ), promptness (danh từ), prompting. | H |
+| C2-T2-107 | Danh từ sau tính từ: a brief written description of | A. description | a brief written ----- of each item | Sau mạo từ + tính từ cần danh từ; descriptive (tính từ), descriptively (trạng từ), describing. | H |
+| C2-T2-110 | Câu thiếu động từ chính: customers ... selected | D. selected | customers who purchased large wardrobes ----- the | Cần động từ chính quá khứ; selection (danh từ), selecting (V-ing), selective (tính từ). | H |
+| C2-T2-113 | Tính từ sau trạng từ, trước danh từ: equally successful outcome | D. successful | an equally ----- outcome | Trước danh từ outcome cần tính từ; successfully (trạng từ), success, successor (danh từ). | H |
+| C2-T2-114 | accept full responsibility for: nhận toàn bộ trách nhiệm | A. responsibility | accepts full ----- for receiving deliveries | Sau tính từ full cần danh từ; responsible (tính từ), responsibly (trạng từ), responds (động từ). | H |
+| C2-T2-118 | Danh từ sau tính từ: each additional replacement | B. replacement | for each additional ----- issued | Sau additional cần danh từ; replaceable (tính từ), replacing, replaced không làm danh từ. | H |
+| C2-T2-123 | Trạng từ bổ nghĩa V3 trong bị động: be consistently labeled | B. consistently | every carton must be ----- labeled | Bổ nghĩa cho labeled cần trạng từ; consistency (danh từ), consistent/more consistent (tính từ). | H |
+| C2-T2-129 | Trạng từ bổ nghĩa cho so sánh hơn: considerably longer | A. considerably | may wait ----- longer than usual | Bổ nghĩa cho 'longer' cần trạng từ; considerable (tính từ), consideration (danh từ), considers (động từ). | H |
+| C2-T2-130 | Danh từ sau a + tính từ: a brief inspection of | C. inspection | after a brief ----- of the vehicle's | Sau 'a brief' cần danh từ; inspect (động từ), inspecting, inspected không phù hợp. | H |
+| C2-T2-133 | Trạng từ bổ nghĩa cho động từ: responded warmly | D. warmly | Residents responded ----- to a simple request | Sau động từ thường cần trạng từ; warm (tính từ), warmth (danh từ), warmed (V3). | H |
+| C2-T2-136 | Tính từ trước danh từ: a comparable model | A. comparable | we will deliver a ----- model | Giữa a và model cần tính từ; comparably (trạng từ), compares (động từ), compared không đứng đơn trước danh từ theo nghĩa này. | H |
+| C2-T2-142 | Tính từ trước danh từ: Affordable retail units | D. Affordable | ----- retail units in this district | Trước cụm danh từ cần tính từ; Affordably (trạng từ), Affordability (danh từ), Afford (động từ). | H |
+| C2-T3-109 | Trạng từ bổ nghĩa cho so sánh hơn 'less time': considerably less | A. considerably | in ----- less time than | B tính từ không bổ nghĩa cho 'less'; C danh từ; D động từ. | H |
+| C2-T3-118 | Sau tính từ 'written' cần danh từ: written authorization | B. authorization | require written ----- from the finance director | A, D là phân từ/tính từ; C động từ; không làm tân ngữ sau tính từ. | H |
+| C2-T3-119 | Trạng từ chen giữa have been và V3 | A. consistently | have been ----- recorded | B danh từ, C tính từ, D động từ quá khứ; không bổ nghĩa cho phân từ 'recorded'. | H |
+| C2-T3-125 | a modest + danh từ: reduction in sth | B. reduction | approved a modest ----- in the number | A V-ing, C V3/tính từ, D động từ chia; sau mạo từ + tính từ cần danh từ. | H |
+| C2-T3-143 | be + (completely) + tính từ: completely operational | C. operational | every unit was completely ----- | A động từ, B trạng từ, D danh từ số nhiều; sau 'was completely' cần tính từ. | H |
+| C2-T4-101 | Chủ ngữ của mệnh đề cần danh từ: confirmation of | C. confirmation | ----- of a reservation is issued | A, B là động từ; D V-ing (danh động từ) không đi với 'of' tự nhiên bằng danh từ 'confirmation'. | H |
+| C2-T4-104 | a + tính từ + number: a considerable number of | C. considerable | processed a ----- number of applications | A danh từ, B trạng từ, D động từ; trước danh từ 'number' cần tính từ. | H |
+| C2-T4-106 | a narrower + danh từ: a narrower selection of | D. selection | a much narrower ----- of imported coffees | A, B là tính từ/phân từ; C trạng từ; sau tính từ so sánh cần danh từ. | H |
+| C2-T4-113 | with particular attention to = đặc biệt chú ý đến | B. attention | with particular ----- to the size of headings | A động từ, C trạng từ, D tính từ; sau tính từ 'particular' cần danh từ. | H |
+| C2-T4-116 | Trạng từ giữa have (already) và V3 | D. significantly | have already ----- lowered | A danh từ, B V-ing, C tính từ; không bổ nghĩa cho phân từ 'lowered'. | H |
+| C2-T4-120 | the standard weekly + danh từ: frequency of deliveries | C. frequency | the standard weekly ----- of deliveries | A tính từ, B trạng từ, D động từ quá khứ; sau 'the ... weekly' cần danh từ. | H |
+| C2-T4-124 | Trạng từ giữa have và V3 | A. reliably | have ----- handled the department's month-end | B tính từ, C danh từ, D động từ nguyên mẫu; không bổ nghĩa cho 'handled'. | H |
+| C2-T4-126 | Sau sở hữu cách cần danh từ: manager's authorization of | B. authorization | The branch manager's ----- of each overtime claim | A, C là động từ; D phân từ; sau sở hữu cách cần danh từ. | H |
+| C2-T4-127 | Trạng từ bổ nghĩa cho phân từ bị động: was correctly entered | D. correctly | was ----- entered into the utility's | A danh từ; B tính từ; C phân từ không đứng trước 'entered'. | H |
+| C2-T4-129 | Tính từ trước danh từ: competitive salaries | C. competitive | to advertise ----- salaries for entry-level | A danh từ, B động từ, D trạng từ; trước danh từ 'salaries' cần tính từ. | H |
+| C2-T4-130 | Chủ ngữ cần danh từ: Response to ... has been | A. Response | ----- to the newspaper's digital edition ... has been | B tính từ, C trạng từ, D động từ quá khứ; không làm chủ ngữ. | H |
+| C2-T4-133 | Tính từ song song với 'affordable': a reliable and affordable base | D. reliable | gives traders a ----- and affordable base | A trạng từ, B danh từ, C động từ quá khứ; cần tính từ song song với 'affordable'. | H |
+| C2-T5-108 | Trạng từ đứng giữa be và V3: widely used | C. widely | they are already ----- used by commuters | wide/widest là tính từ; width là danh từ; chỉ trạng từ bổ nghĩa cho phân từ 'used'. | H |
+| C2-T5-111 | spend time + adv: trạng từ bổ nghĩa cho động từ spend (far more productively) | C. productively | spend the final hour ... far more ----- | production là danh từ; productive là tính từ (không bổ nghĩa cho hành động spend); produced là V3. | H |
+| C2-T5-113 | Trạng từ bổ nghĩa tính từ: deeply discounted prices | B. deeply | offered at ----- discounted prices | deep là tính từ, không bổ nghĩa cho tính từ discounted; depth là danh từ; deepen là động từ. | H |
+| C2-T5-116 | Sau mạo từ + tính từ cần danh từ: the noticeable reduction in | B. reduction | the noticeable ----- in laundry volume | reduces/reduce là động từ; reduced là tính từ/V3, không làm chủ ngữ. | H |
+| C2-T5-119 | the opening of a location: việc khai trương | B. opening | the ----- of the restaurant chain's second | openness (sự cởi mở) sai nghĩa; openly trạng từ; opens động từ. | H |
+| C2-T5-123 | Chủ ngữ cần danh từ: preparation of the final report | C. preparation | ----- of the final report will begin | prepare là động từ; prepared là V3/tính từ; preparatory là tính từ. | H |
+| C2-T5-128 | Sau tính từ final cần danh từ: final acceptance of | A. acceptance | final ----- of each booth application rests with | accepting là V-ing (không đi sau tính từ như danh từ ở đây); accepts động từ; acceptable tính từ. | H |
+| C2-T5-141 | Sau tính từ sở hữu your cần danh từ: your selection of a date | A. selection | reply with your ----- of a date | selected/selective là tính từ/V3; select là động từ. | H |
+| C2-T6-101 | Sau mạo từ + tính từ (a detailed and independent) cần danh từ | A. verification | a detailed and independent ----- of every charge | verifiably là trạng từ; verifiable là tính từ; verify là động từ. | H |
+| C2-T6-105 | Sau tính từ low cần danh từ: low attendance | A. attendance | the unusually low ----- at Thursday's session | attend là động từ; attended/attending là phân từ, không làm danh từ ở đây. | H |
+| C2-T6-107 | Trạng từ bổ nghĩa động từ enter: far more accurately | D. accurately | enter ... far more ----- than the old paper forms | accurate là tính từ; accuracy/accuracies là danh từ. | H |
+| C2-T6-116 | Trạng từ giữa be và V3: are automatically transferred | D. automatically | wages are now ----- transferred | automation danh từ; automate động từ; automatic tính từ không bổ nghĩa cho phân từ. | H |
+| C2-T6-120 | be comparable to: tương đương với | A. comparable | rents ... are broadly ----- to those charged | compares động từ; comparison danh từ; comparably trạng từ, không làm bổ ngữ sau are. | H |
+| C2-T6-133 | Tính từ song song với 'labeled' trước danh từ container: secure and labeled | B. secure | stored in a ----- and labeled container | securely là trạng từ; security danh từ; secures động từ. | H |
+| C2-T6-138 | appreciate your attention: cảm ơn sự quan tâm | D. attention | appreciate your ----- | attentive tính từ; attendance (sự có mặt) và attendant (người phục vụ) sai nghĩa. | H |
+| C2-T6-140 | a wide selection of: nhiều lựa chọn | A. selection | offer a wide ----- of pots | selective tính từ; selecting V-ing; selects động từ. | H |
+| C2-T7-104 | trạng từ chen giữa to và động từ nguyên mẫu | B. briefly | expected to ----- explain | brief (tính/động từ), briefing (V-ing/danh từ), briefed (V3) không bổ nghĩa cho động từ explain. | H |
+| C2-T7-105 | tính từ sau danh từ: comparable in scope to | D. comparable | safety training ----- in scope to | comparison là danh từ; comparing mang nghĩa chủ động sai; comparably là trạng từ không bổ nghĩa cho danh từ training. | H |
+| C2-T7-114 | trạng từ giữa will và động từ chính | B. automatically | will ----- update whenever an item | automate là động từ (thừa động từ); automation là danh từ; automatic là tính từ. | H |
+| C2-T7-118 | danh từ sau tính từ sở hữu + current | C. selection | the market's current ----- of regional cheeses | selectively là trạng từ; selected/selective là tính từ, không làm chủ ngữ. | H |
+| C2-T7-120 | danh từ sau a brief written | B. analysis | a brief written ----- of the | analyze là động từ; analyzed V3; analytical tính từ, đều không làm đầu cụm danh từ. | H |
+| C2-T7-134 | tính từ trước danh từ assistance | B. prompt | Thank you for your ----- assistance | promptness là danh từ; promptly là trạng từ; prompted (V3) sai nghĩa. | H |
+| C2-T8-101 | trạng từ giữa be và V3 (bị động) | B. consistently | minor errors are ----- identified | consistent (tính từ), consistency (danh từ), consisting (V-ing) không bổ nghĩa cho phân từ identified. | H |
+| C2-T8-108 | trạng từ bổ nghĩa cho động từ write | B. clearly | write the item count ----- on the outside | clarity (danh từ), clear (tính từ), clearing (V-ing) không bổ nghĩa cho hành động viết. | H |
+| C2-T8-112 | trạng từ bổ nghĩa cho phân từ organized | B. efficiently | an ----- organized collection calendar | efficient là tính từ không bổ nghĩa cho phân từ; efficiency/efficiencies là danh từ. | H |
+| C2-T8-120 | trạng từ bổ nghĩa cho tính từ so sánh hơn | A. considerably | has become ----- shorter than | considerable là tính từ; considers là động từ; consideration là danh từ. | H |
+| C2-T8-124 | trạng từ giữa modal và động từ | D. safely | clerks can ----- stack archived file boxes | safe/safer là tính từ; safety là danh từ, không đứng trước động từ stack. | H |
+| C2-T8-140 | phân từ V3 làm tính từ: approved dates | C. approved | on the ----- dates listed | approves là động từ; approval là danh từ; approving mang nghĩa chủ động sai. | H |
+| C2-T9-103 | Tính từ remaining (còn lại) bổ nghĩa cho danh từ | D. remaining | offer the ----- appointment times | remain/remains là động từ; remainder là danh từ, không đứng trước 'appointment times' làm bổ ngữ tự nhiên. | H |
+| C2-T9-106 | Sau Each cần danh từ số ít: application (đơn ứng tuyển) | C. application | Each ----- for the assembly supervisor opening | applicable là tính từ; applies là động từ; applying là V-ing, không làm chủ ngữ sau Each. | H |
+| C2-T9-111 | a + adj + noun + of: shortage of (sự thiếu hụt) | C. shortage | a brief but noticeable ----- of | shorten là động từ; shortly là trạng từ; short là tính từ, không đứng sau tính từ làm danh từ. | H |
+| C2-T9-112 | Tính từ song song với 'inexpensive' trước danh từ | A. dependable | as a ----- and inexpensive alternative | dependability là danh từ; depends là động từ; dependably là trạng từ — không song song với tính từ inexpensive. | H |
+| C2-T9-126 | Sau tính từ further cần danh từ: further analysis of | A. analysis | requested further ----- of the survey data | analyze là động từ; analytical là tính từ; analytically là trạng từ. | H |
+| C2-T9-130 | a written + danh từ: written verification (xác nhận bằng văn bản) | C. verification | receive a written ----- from the client | verifies là động từ; verifiable là tính từ; verifying là V-ing. | H |
+| C2-T9-143 | seem + tính từ: seem disruptive | A. disruptive | may at first seem ----- | seem là động từ nối, cần tính từ; disruption danh từ; disrupts, disrupt là động từ. | H |
+| C2-T10-112 | Trạng từ giữa be và V3: are regularly inspected | B. regularly | are now ----- inspected by the supervisor | regular là tính từ; regularity danh từ; regulate động từ. | H |
+| C2-T10-119 | a signed + danh từ: signed authorization | B. authorization | accompanied by a signed ----- from | authorizing, authorized, authorizes không phải danh từ. | H |
+| C2-T10-122 | become + more + tính từ | D. predictable | have become noticeably more ----- | become cần tính từ; prediction danh từ; predictably trạng từ; predicting V-ing. | H |
+| C2-T10-124 | Trạng từ giữa must và V: must correctly enter | C. correctly | must ----- enter the weight | correction danh từ; corrective tính từ; correct là động từ sẽ tạo hai động từ liên tiếp. | H |
+| C2-T10-125 | sở hữu + adj + danh từ: final selection of dishes | D. selection | each client's final ----- of dishes | selects động từ; selected, selective là tính từ. | H |
+| C2-T10-129 | Trạng từ giữa been và V3 | A. automatically | have been ----- matched to | automatic tính từ; automation danh từ; automate động từ. | H |
+| C2-T10-132 | Phân từ quá khứ làm tính từ: the affected streets | D. affected | on the ----- streets | Đường bị ảnh hưởng nên dùng V3; affecting nghĩa chủ động; affects, affect là động từ. | H |
+| C2-T10-143 | an + tính từ + danh từ: initial period | D. initial | remain there for an ----- period | initially trạng từ; initiation danh từ; initiate động từ. | H |
+
+### 2b.3 Chèn câu (Part 6) (40 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-134 | Câu nối tiếp hạn đăng ký (after that date = March 12) | C. Seats are limited, so requests made after that date | register a seat ... by March 12. ----- | A, B, D không liên quan đến việc đăng ký và không có 'that date' để nối. | H |
+| C2-T1-138 | Câu kết hợp lý: 'it' = thông tin được yêu cầu | A. As soon as I receive it, I will confirm | reply with the requested information ... ----- | D mâu thuẫn (đơn vẫn chuyển sang chu kỳ sau, không bị dừng); B lạc đề; C nói về hóa đơn, không liên quan. | M |
+| C2-T1-140 | 'In that role' nối với 'named branch manager in 2006' | D. In that role, she oversaw the opening | named branch manager in 2006. ----- | C mâu thuẫn (bà bắt đầu là nhân viên bán hàng); A, B không nói về sự nghiệp của bà. | H |
+| C2-T1-146 | Câu kết nối với lịch sử khảo sát và báo cáo năm nay | A. This year's survey drew the largest response | conducted the survey ... twelve years ... ----- | B lạc đề; C, D thông tin rời rạc, không nối với ý mở rộng quy mô qua các năm. | M |
+| C2-T2-134 | 'Those two items' chỉ notebooks and pencils | D. Ms. Kessler said one bin will stay open all year | -----. Those two items, she added | A, B, C không nhắc tới hai món đồ cụ thể để 'Those two items' và 'she added' nối vào. | H |
+| C2-T2-135 | 'That inspection' cần câu trước nói về việc kiểm tra đã diễn ra | C. A technician from our team examined the unit | -----. That inspection identified a worn roller | B chỉ tương lai, mâu thuẫn với 'identified'; A, D không có việc kiểm tra cụ thể. | H |
+| C2-T2-141 | Thêm một ưu đãi cho hợp đồng 3 năm, trước 'also protect' | A. Your first month in the space will then be rent-free | will be reduced. -----. Longer terms also | B lặp ý đã nói; C lạc đề; D mâu thuẫn với hợp đồng 3 năm. | M |
+| C2-T2-144 | 'the completed form' nối với câu nhắc đến visitor form | A. The receptionist will ask you to fill out a visitor form | -----. A staff member will then collect | B, C, D không nhắc đến mẫu đơn nên 'the completed form' không có chỗ dựa. | H |
+| C2-T3-133 | Câu chuyển ý: khách giữ nguyên hợp đồng → thay đổi còn lại là nội bộ (văn phòng) | D. The changes still ahead are internal... | keep their existing contracts ... -----. The two offices | A mâu thuẫn với 'keep their existing contracts'; B không liên quan; C mâu thuẫn vì đã quyết định gộp văn phòng. | H |
+| C2-T3-138 | Câu nêu mốc ngày để câu sau 'after that date' tham chiếu | D. Businesses that reserve by April 25 receive a reduced weekly rate | -----. Accounts opened after that date | A, B, C không có mốc thời gian cho 'that date'; C nói về năm ngoái, sai mạch. | H |
+| C2-T3-141 | Phỏng vấn tại chỗ → người đến trực tiếp được xếp theo thứ tự đến; câu sau đối lập 'fixed time' | B. Those who arrive on the day will be seen in the order of arrival | interviews will be held on the spot. ----- | A mâu thuẫn 'on the spot'; C, D lạc đề, không nối với câu đăng ký trước. | H |
+| C2-T3-146 | Câu kết thư lịch sự, phù hợp nội dung (máy trả nguyên vẹn, chờ phản hồi) | A. We appreciate the care you took with the projectors... | contact me directly if any line ... -----. | B mâu thuẫn (công ty hoàn tiền cho khách); C không nhắc hợp đồng mới; D không có hai tài khoản. | H |
+| C2-T4-134 | Câu nối với 'upper level following in November' → giai đoạn sau | D. Twenty of those stalls open only in that later stage | the upper level following in November. ----- | A mâu thuẫn (tầng trên mở sau); B depot đã bỏ trước đó; C phí gửi xe không được nhắc. | H |
+| C2-T4-136 | Câu dẫn vào danh sách hoạt động được tính giờ | B. Most holders reach this total through activities... | -----. Formal courses, ... all qualify | A về phí không liên quan; C không nối với danh sách hoạt động; D mâu thuẫn 'Routine duties ... do not'. | H |
+| C2-T4-140 | Liệt kê thêm việc chuẩn bị (also) trước 'All of this will be in place' | A. A service record has also been opened for your account | technician time ... blocked out. -----. All of this | B mâu thuẫn 'không thể giao cả chín'; C chưa có lần nào diễn ra; D mâu thuẫn 'parts have been reserved'. | H |
+| C2-T4-145 | Câu tiếp nối về thanh toán đầy đủ: phương thức thanh toán | C. The full price may be settled in cash or with any credit card | must be paid for in full ... ----- | A trái 'paid in full' (không đặt cọc); B vô lý; D mâu thuẫn 'delivery ... included at no charge'. | H |
+| C2-T5-131 | Câu thông báo sản phẩm ngừng sản xuất, dẫn tới 'recommended replacement' | B. I am sorry to say that this film is no longer in production | --(131)--. Our recommended replacement ... follow below | A sai vì hàng chưa gửi; C mâu thuẫn (khách vừa đặt phim cũ); D về sửa máy, không liên quan. | H |
+| C2-T5-138 | Câu sau 'That note' cần câu trước nhắc tới 'a short note' | C. Program staff will also write a short note explaining these choices | --(138)--. That note will be posted | A, B, D không nhắc tới 'note' nên câu sau không có tham chiếu. | H |
+| C2-T5-140 | Câu giới thiệu hai cách: giao lại lần hai hoặc tự đến lấy | A. You now have two ways to complete this delivery | will remain secure. --(140)--. To arrange a second attempt | B mâu thuẫn (hàng vẫn ở kho); C sai (chính hãng yêu cầu chữ ký); D không liên quan. | H |
+| C2-T5-146 | 'It' thay cho 'a summary of the agreement' | D. It lists the services Sedgwick will provide at the site | a summary ... posted on the company's website. --(146)-- | A sai (toà nhà phía đông đang xây); B, C không liên quan tới bản tóm tắt. | H |
+| C2-T6-134 | Câu nêu cách xử lý riêng cho đồ có giá trị ('either arrangement') | A. These items are placed in the hotel safe and kept for one year | valuables are not held under this arrangement. --(134)-- | B nhắc 'form' không có; C không nêu cách bảo quản; D mâu thuẫn (đồ giá trị không theo quy định 30 ngày). | H |
+| C2-T6-137 | Even so: tuy quyền hạn chỉ một ca nhưng vẫn tự lập lịch → trả lời câu hỏi về kinh nghiệm xếp lịch | A. Even so, he built the weekly schedule for that shift himself | never extended beyond a single shift. --(137)--. He also corrected | B lạc đề; C mâu thuẫn (chỉ một ca); D tiêu cực, trái với thư giới thiệu. | H |
+| C2-T6-142 | Câu nối tiếp thông tin giờ mở cửa tuần đầu | D. Regular hours will take effect once that opening week ends | open until nine o'clock ... during its first week. --(142)-- | A mâu thuẫn (giờ dài hơn); B, C không liên quan tới giờ mở cửa tuần đầu. | H |
+| C2-T6-143 | Giải thích vì sao cần phòng lớn hơn (12 chỗ < 19 người) | C. Room 214 seats twelve, and several colleagues now have to stand | grown from eight to nineteen. --(143)-- | A mâu thuẫn (đang xin phòng); B và D không liên quan đến số chỗ ngồi. | H |
+| C2-T7-133 | câu chèn phải dẫn tới 'that file' ở câu sau | D. Last month's version of that report is saved... | -----. Please copy that file instead | A nói danh bạ kho, không liên quan 'copy that file'; B mâu thuẫn (quyền đã kích hoạt, người gửi đi vắng); C mâu thuẫn quyền đã có hiệu lực. | H |
+| C2-T7-138 | câu chèn nối tiếp 'setup session' bằng 'that session' | C. Regular users of the copier should attend that session | a short setup session on site. ----- | A, B lạc đề vì thử nghiệm đã kết thúc và đã chọn máy; D mâu thuẫn: máy cũ dùng tiếp đến hạn thay. | H |
+| C2-T7-142 | câu kết thư: cảm ơn và mời hỏi | A. Thank you for your help, and write to this office... | working copy remains at the front desk. ----- | B, C lặp lại ý đã nói; D (phân phòng) lạc đề. | H |
+| C2-T7-145 | however: khu vực không thay đổi, đối lập với các khu đã chuyển | B. The paint counter, however, remains in its usual place... | garden department has moved... ----- | A mâu thuẫn: biển mới vừa treo; C là chỉ thị cho nhân viên; D lạc đề khuyến mãi. | H |
+| C2-T8-133 | câu chèn nói về việc nhận hàng bù | D. Our receiving desk can sign for them any weekday morning | four missing boxes to be sent? ----- | A, B lạc ý; C sai vì người mua là bên nhận, xe của mình không giao đến kho bên bán. | H |
+| C2-T8-135 | câu nêu thời gian buổi diễn tập trước khi mô tả diễn biến | A. This year's first drill will begin at 10:00 A.M.... | twice each year. -----. The alarm will sound | B mâu thuẫn 'twice each year'; C sai vì công ty quản lý bật chuông; D lạc đề. | H |
+| C2-T8-142 | câu giới hạn số người nghỉ mỗi ngày dẫn tới 'first choice is already full' | B. Each shift must remain fully staffed, so only three agents... | -----. Anyone whose first choice is already full | A, D lặp lại thông tin đã nêu; C mâu thuẫn: báo cáo chưa đăng. | H |
+| C2-T8-145 | câu nêu lý do để hủy thẻ cũ ('destroy it') | C. The pass sent with the April 2 confirmation shows the wrong session | -----. For that reason, please destroy it | A, B không giải thích việc hủy; D mâu thuẫn: thẻ mới đã đính kèm. | H |
+| C2-T9-133 | Nhắc lại trách nhiệm của người mời khách; khớp 'None of these requirements is new' | A. Hosts remain responsible for each guest | None of these requirements is new | B (chính sách mới) và C (không cần thẻ) mâu thuẫn với 'không có gì mới'; D không liên quan. | H |
+| C2-T9-137 | Câu giải thích ngày thu gom và dẫn tới 'This free service' | C. On that date our own crew will take | can set a collection date | D nói tính phí, trái 'free service'; B trái 'pay in full on collection'; A không nối với 'This free service'. | H |
+| C2-T9-141 | Mô tả cách dùng thẻ (trừ tiền từ số dư) trước câu nạp tiền | B. At the register, the card is tapped | Value can be added at the machine | A lặp lại thông tin thử nghiệm; C không liên quan; D lặp ý 'cash payment ends'. | H |
+| C2-T9-146 | them = service record cards; hướng dẫn đặt thẻ ở mỗi phòng | D. Please display them in each room | printed service record cards, one for each room | A không liên quan thẻ; B, C không hợp việc khách nhận thẻ cho từng phòng. | M |
+| C2-T10-134 | Such conditions = nước đục, tiếng ồn; dẫn sang lời khuyên chuẩn bị | A. Such conditions will pass quickly | expect cloudy water ... and noise | B nói về quầy nước không có; C quá chi tiết lạc ý; D mâu thuẫn (ống cũ chưa thay). | H |
+| C2-T10-137 | Giới thiệu 'summary' và 'them' cho câu sau | A. Companies that take part also receive a free summary | That summary reaches them | B, C, D không nhắc 'summary' cho các công ty tham gia. | H |
+| C2-T10-141 | Nhắc 'final report' để câu sau dùng 'that report' | D. Writing the final report would not be your responsibility | Our office will prepare that report | A, B, C không nhắc 'report' một cách khớp với 'that report'. | H |
+| C2-T10-146 | them = đồ ở holding rack; nêu thời hạn nhận lại | A. Departments may claim them within ten days | moved to the holding rack | B lạc ý; C sai vì Howard xử lý gia hạn, không nói kiểm tra; D mâu thuẫn (đồ không thẻ bị chuyển đi). | H |
+
+### 2b.4 Giới từ (37 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-124 | because of + cụm danh từ (nguyên nhân) | B. because of | more than doubled ----- the free child care | even though cần mệnh đề; in spite of sai nghĩa; as a result phải là 'as a result of'. | H |
+| C2-T1-131 | during + khoảng thời gian: trong suốt (quá trình dần mở rộng) | D. During | ----- the next three weeks, ... gradually extend | In (sau khoảng thời gian), Until (mốc điểm), For (độ dài) kém hợp với 'gradually' diễn ra trong suốt giai đoạn. | M |
+| C2-T1-141 | by + mốc thời gian: chậm nhất là, trước | B. by | be in place ----- the end of August | until cần hành động kéo dài; despite/except sai nghĩa. | H |
+| C2-T1-145 | for the past + khoảng thời gian (hiện tại hoàn thành) | D. for | conducted the survey ----- the past twelve years | since cần mốc thời gian; from cần 'to'; across sai nghĩa. | H |
+| C2-T3-103 | beyond the limit = vượt quá hạn mức (đối lập với 'under that amount') | C. beyond | requests ----- the department's monthly spending limit | A within = trong hạn mức, ngược nghĩa với vế 'orders under that amount'; B toward, D among không hợp nghĩa. | H |
+| C2-T3-104 | instead of + V-ing = thay vì (cách cũ đã bị bỏ) | D. instead of | ----- receiving them by mail, a practice ... ended | A in addition to = thêm vào (nhưng cách gửi thư đã bỏ); B on behalf of = thay mặt; C in spite of = mặc dù, sai logic. | H |
+| C2-T3-107 | within + khoảng thời gian + of + V-ing = trong vòng ... kể từ khi | D. within | booth space ----- two weeks of receiving | A during, B before, C toward không đi với cấu trúc 'two weeks of receiving'. | H |
+| C2-T3-110 | regardless of = bất kể | A. regardless of | full refund ----- the ticket type | B in case of = phòng khi, C on behalf of = thay mặt, D beside = bên cạnh; không hợp nghĩa. | H |
+| C2-T3-116 | despite + cụm danh từ = mặc dù | C. despite | next month, ----- the higher supply costs | A although cần mệnh đề; B even là trạng từ; D besides = ngoài ra, sai logic nhượng bộ. | H |
+| C2-T3-128 | under the terms of = theo các điều khoản của | C. under | at no charge ----- the terms of the service agreement | A until, B across, D toward không tạo cụm cố định với 'the terms of'. | H |
+| C2-T3-130 | owing to = do, bởi vì + cụm danh từ | A. owing to | stay open two hours later ... ----- the steady demand | B such as = ví dụ như; C aside from = ngoài ra; D along with = cùng với; không chỉ nguyên nhân. | H |
+| C2-T4-114 | agreement with sb = thỏa thuận với ai | B. with | a ten-year lease agreement ----- Underhill Property Group | A of, C into, D among không đi với 'agreement' + bên ký kết. | H |
+| C2-T4-123 | upon completion of = khi hoàn thành | D. upon | a certificate ... ----- completion of the mandatory | A during = trong lúc; B since cần mốc thời gian; C within = trong vòng; không hợp 'nhận chứng chỉ khi hoàn thành'. | H |
+| C2-T4-131 | along with + cụm danh từ = cùng với | B. along with | sixty permanent stalls ----- a shared cold room | A instead of sai nghĩa; C in addition thiếu 'to'; D whenever là liên từ cần mệnh đề. | H |
+| C2-T4-144 | by + thời hạn = trước/chậm nhất vào lúc | B. by | paid for in full ----- the close of the sale day | A after mâu thuẫn 'nothing can be held overnight'; C since cần hoàn thành; D throughout không chỉ hạn chót. | H |
+| C2-T5-101 | Cụm cố định be/become familiar with (quen thuộc, nắm rõ) | B. with | become thoroughly familiar ----- the plant's | familiar from/over/for không phải cụm đúng; 'familiar to' dùng khi chủ ngữ là sự vật quen với người, ở đây là người nắm rõ quy trình nên dùng with. | H |
+| C2-T6-102 | within + khoảng thời gian: trong vòng | D. within | reach the finance office ----- thirty days of | between cần hai mốc; during không đi với 'thirty days of'; after ngược ý hạn chót. | H |
+| C2-T6-106 | without + V-ing: mà không cần | D. without | on their own ----- calling a supervisor | unless/whereas là liên từ cần mệnh đề; besides (ngoài ra) sai nghĩa. | H |
+| C2-T6-115 | despite + danh từ: mặc dù (nhượng bộ) | A. despite | trouble placing orders ... ----- the step-by-step instructions | owing to (vì) sai logic; amid (giữa lúc) và along with (cùng với) không thể hiện tương phản. | H |
+| C2-T6-126 | before + V-ing: trước khi | C. before | verify each file's contact details ----- placing the reminder calls | because/however không đi với V-ing; which là đại từ quan hệ không hợp. | H |
+| C2-T7-101 | despite + cụm danh từ (nhượng bộ) | D. despite | unchanged ----- the sharp rise | although là liên từ cần mệnh đề; nonetheless là trạng từ nối câu; yet là liên từ/trạng từ, không đứng trước cụm danh từ. | H |
+| C2-T7-117 | attribute A to B: cho rằng A là do B | B. to | attributed the... ratings almost entirely ----- the | attribute chỉ đi với to; on, with, for sai collocation. | H |
+| C2-T8-102 | in spite of + cụm danh từ: mặc dù | A. in spite of | standard weekly rate ----- the two-day delay | instead of sai nghĩa; even though cần mệnh đề; not only phải đi với but also. | H |
+| C2-T8-104 | within + khoảng thời gian: trong vòng | C. within | a signed request ----- ten business days of | during không đi với 'of the renewal notice'; beyond ngược nghĩa; before + khoảng thời gian không hợp cấu trúc 'days of'. | H |
+| C2-T8-107 | including: bao gồm cả (vé đã in cũng phải đổi vì giờ diễn thay đổi) | D. including | reissue all tickets... ----- those already printed | except loại trừ vé đã in, nhưng vé đó cũng sai giờ nên phải cấp lại; unless cần mệnh đề; among sai nghĩa. | M |
+| C2-T8-117 | throughout + khoảng thời gian: suốt | C. throughout | weekend shifts ----- July and August | alongside (bên cạnh), excluding (trừ), regarding (về) sai nghĩa. | H |
+| C2-T8-119 | be based on: dựa vào | B. on | is based largely ----- the dinner reservations | based chỉ đi với on/upon; in, of, to sai. | H |
+| C2-T8-122 | ahead of schedule/date: sớm hơn hạn | A. ahead | finished four days ----- of the completion date | early không đi với of; prior đi với to; sooner đi với than. | H |
+| C2-T8-123 | through: qua (kênh, hệ thống) | A. through | submit their letters ----- the company's hiring portal | across, along chỉ vị trí/chuyển động; away không phải giới từ đứng trước danh từ. | H |
+| C2-T8-134 | before + mốc: trước thời điểm | D. before | must reach us ----- March 10, when | until dùng với hành động kéo dài; after, since sai nghĩa với hạn chót. | H |
+| C2-T9-107 | As a result of + cụm danh từ: chỉ nguyên nhân | D. As a result of | ----- a sharp rise in paper costs | Even though là liên từ cần mệnh đề; In spite of chỉ nhượng bộ, trái logic; In order to + V nguyên mẫu. | H |
+| C2-T9-110 | given + danh từ = xét đến, vì | A. given | ----- the unusually heavy passenger traffic expected | since là liên từ cần mệnh đề (nghĩa 'vì'); along, upon không mang nghĩa nguyên nhân ở đây. | H |
+| C2-T9-128 | between dùng cho hai đối tượng | B. between | evenly ----- the two groups | among dùng cho từ ba trở lên; within, beside sai nghĩa chia đều. | H |
+| C2-T10-103 | Despite + cụm danh từ: mặc dù | B. Despite | ----- the sharp rise in claims | Although cần mệnh đề; Regardless phải là 'regardless of'; Unlike (không giống) sai nghĩa. | H |
+| C2-T10-117 | except + danh từ: ngoại trừ | A. except | any tool ... ----- the extension ladder | besides = ngoài ra còn (bao gồm); unless là liên từ; instead phải là 'instead of'. | H |
+| C2-T10-130 | comply with: tuân thủ | A. with | comply fully ----- the state privacy rules | comply luôn đi với with; toward, within, among sai. | H |
+| C2-T10-136 | over a period of: trong suốt khoảng thời gian | B. over | gathered replies ----- a period of six weeks | between cần hai mốc; besides (ngoài ra); by (trước hạn) sai nghĩa. | H |
+
+### 2b.5 Liên từ / từ nối (32 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-110 | even though: mặc dù (tương phản) | D. even though | without interruption ----- the renovation crew has | as if (như thể), now that (vì giờ đây), so that (để) không diễn tả ý tương phản. | H |
+| C2-T1-111 | cannot ... unless: không thể ... trừ khi | B. unless | cannot be repaired ... ----- the customer presents | as long as đi với câu khẳng định; in case (phòng khi) và whether (liệu) sai nghĩa. | H |
+| C2-T1-116 | as soon as + mệnh đề (hiện tại cho tương lai) | B. as soon as | ----- the guide assignments ... are finalized | following là giới từ, không đi với mệnh đề; in advance và meanwhile là trạng từ. | H |
+| C2-T1-121 | so that + can: để có thể (mục đích) | C. so that | ----- the maintenance crew can install | in case (phòng khi), rather than (thay vì), until (cho đến khi) không chỉ mục đích. | H |
+| C2-T1-123 | because: chỉ nguyên nhân (đặt cọc vì vải cắt theo số đo) | A. because | deposit is collected ----- the material is cut | although (tương phản), unless (trừ khi), until (cho đến khi) không hợp logic. | H |
+| C2-T1-128 | in case + mệnh đề: phòng khi | D. in case | slots unfilled ----- a patient calls | instead of là giới từ; even though (tương phản) và meanwhile (trạng từ) sai. | H |
+| C2-T2-105 | unless + mệnh đề: trừ khi | A. unless | five business days ----- the sender supplies | despite là giới từ; whether (liệu) sai nghĩa; instead là trạng từ. | M |
+| C2-T3-102 | Liên từ điều kiện as long as (miễn là) + mệnh đề | D. as long as | business hours ----- the driver submits | A instead of là giới từ, không nối mệnh đề; B even then là trạng từ; C whichever không hợp nghĩa/cấu trúc. | H |
+| C2-T3-111 | Cặp liên từ between A and B | D. and | shared between the driver ... ----- the assistant | between luôn đi với and; A or, B to, C with sai cấu trúc. | H |
+| C2-T4-108 | Cặp liên từ neither ... nor | C. Neither | ----- the west entrance nor the parking garage | A Either đi với or; B Whether đi với or; D Not only đi với but also. | H |
+| C2-T5-103 | once + mệnh đề = ngay khi (liên từ thời gian) | A. once | by e-mail ----- the total number of points reaches | upon là giới từ (cần danh từ/V-ing); whose là đại từ quan hệ sở hữu, không hợp; then là trạng từ, không nối hai mệnh đề. | H |
+| C2-T5-104 | although + mệnh đề: ý nhượng bộ (duyệt mua dù xe hiện tại ít dùng) | C. although | a second delivery van ----- the company's current vehicle sits unused | because vô lý (xe không dùng thì không phải lý do mua thêm); until sai nghĩa; despite là giới từ, không đi với mệnh đề. | M |
+| C2-T5-110 | as long as = miễn là (điều kiện) | C. as long as | at no charge ----- the bags are collected | even if (ngay cả khi) và whereas (trong khi đó) sai logic; rather than không nối mệnh đề điều kiện. | H |
+| C2-T6-121 | Unless = trừ khi (ngoại lệ cho quy định) | B. Unless | ----- a guest arranges an extension ... must be collected | Once/Since sai logic (gia hạn thì không cần lấy trước 6 giờ); Whether cần 'or'. | H |
+| C2-T6-124 | while + mệnh đề tiếp diễn: trong khi | B. while | ----- new carpeting is being installed | during là giới từ; until sai nghĩa với hành động song song; soon là trạng từ. | H |
+| C2-T7-103 | unless = trừ khi (điều kiện phủ định) | C. unless | as scheduled ----- enrollment falls below | in spite of cần danh từ; otherwise là trạng từ; provided = nếu (ngược nghĩa: tổ chức nếu số người thấp hơn mức tối thiểu là vô lý). | H |
+| C2-T7-115 | depending on whether + mệnh đề | D. whether | depending on ----- the packed order exceeds | sau giới từ on không dùng that/although; otherwise không mở mệnh đề danh từ. | H |
+| C2-T7-126 | so that + S + can: để mà | A. so that | ----- the human resources office can process | hence là trạng từ; whereas chỉ đối lập; in order phải là in order to + V. | H |
+| C2-T8-105 | Unless + mệnh đề: trừ khi | D. Unless | ----- event organizers confirm... cannot guarantee | Despite cần danh từ; Instead là trạng từ; Either phải đi với or. | H |
+| C2-T8-110 | until + mệnh đề: cho đến khi | A. until | stays in storage ----- the guest returns | while (trong khi) không chỉ điểm kết thúc; also là trạng từ; yet (nhưng) sai nghĩa. | H |
+| C2-T8-111 | provided that: miễn là, với điều kiện | D. provided that | accepted for store credit ----- the... tag | as a result of cần danh từ; consequently là trạng từ; in order that chỉ mục đích. | H |
+| C2-T8-115 | be assured that + mệnh đề | D. that | assured by the service desk ----- the shop | of cần danh từ; whether chỉ sự không chắc chắn; what cần thiếu thành phần trong mệnh đề. | H |
+| C2-T8-127 | so that + mệnh đề: để | B. so that | left unoccupied ----- the cleaning crew can | in order to/due to không đi với mệnh đề; therefore là trạng từ chỉ kết quả. | H |
+| C2-T9-114 | As long as + mệnh đề: miễn là (điều kiện) | D. As long as | ----- a customer's order includes at least ten | Owing to + danh từ; Even so là trạng từ nối; Whereas chỉ đối lập, không phải điều kiện. | H |
+| C2-T9-122 | Although + mệnh đề: mặc dù (nhượng bộ) | C. Although | ----- every completed project file was scanned | Despite + danh từ; Because sai logic; However là trạng từ, không nối hai mệnh đề như vậy. | H |
+| C2-T9-125 | Liên từ đẳng lập yet (nhưng) nối hai mệnh đề sau dấu phẩy | D. yet | assigned in March, ----- the show office continues | however là trạng từ, không nối mệnh đề sau dấu phẩy; despite + danh từ; unless sai nghĩa. | H |
+| C2-T10-106 | although nối hai mệnh đề, chỉ nhượng bộ | C. although | closes this Friday, ----- operators ... may complete | despite + danh từ; however không nối hai mệnh đề sau dấu phẩy; either cần 'or'. | H |
+| C2-T10-108 | Mệnh đề danh từ với where: nơi sẽ mở | B. where | not yet announced ----- the second bakery will open | who chỉ người; until chỉ thời gian; whichever cần danh từ/lựa chọn, không hợp. | H |
+| C2-T10-110 | once + mệnh đề: một khi, ngay khi | A. once | ----- the technology department has finished replacing | upon + danh từ/V-ing; then là trạng từ; that không chỉ thời gian. | H |
+| C2-T10-120 | unless + mệnh đề: trừ khi | D. unless | ----- a staff member has agreed in advance | without + danh từ; so that chỉ mục đích; either cần 'or'. | H |
+| C2-T10-126 | yet: nhưng (tương phản giữa hai mệnh đề) | A. yet | finished on Friday, ----- the office has since received | into là giới từ; once chỉ thời gian; what không nối hai mệnh đề độc lập. | H |
+| C2-T10-139 | and also: nối hai lời khen cùng chiều | D. and also | praised it for removing repeated steps | but rarely, yet also mang nghĩa đối lập; and therefore chỉ kết quả, không hợp. | H |
+
+### 2b.6 Trạng từ / tính từ (28 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T3-106 | nearly sold out = gần như bán hết | C. nearly | are ----- sold out by Wednesday, so | A hardly, B rarely mang nghĩa phủ định, mâu thuẫn với lời khuyên đặt sớm; D highly không đi với 'sold out'. | H |
+| C2-T3-121 | adj + enough + to V | B. enough | considered experienced ----- to cover | A rather, C hardly, D much đứng trước tính từ và không đi với 'to V' theo cấu trúc này. | H |
+| C2-T3-124 | fully covered by insurance = được bảo hiểm toàn bộ | C. fully | are ----- covered by the shop's insurance | A highly không đi với 'covered'; B barely, D rarely mâu thuẫn với 'never asked for an extra payment'. | H |
+| C2-T4-118 | conducted separately (đối lập với 'one combined class') | D. separately | are conducted ----- rather than as one combined class | B jointly ngược nghĩa; A promptly, C briefly không đối lập với 'combined'. | H |
+| C2-T4-128 | filed promptly = nộp ngay, kịp thời (vì giá vé tăng dần) | A. promptly | should be filed ----- so that ... lowest | B occasionally, C gradually, D briefly không phù hợp mục đích có giá rẻ nhất. | H |
+| C2-T5-105 | Trạng từ bổ nghĩa cho tính từ so sánh: remain steadily higher | C. steadily | have remained ----- higher on weekends | steady là tính từ, không bổ nghĩa cho tính từ higher; steadiness là danh từ; steadied là V3 không hợp. | H |
+| C2-T5-106 | the only + danh từ: những ... duy nhất (the only remaining spaces) | D. only | offer incoming tenants the ----- remaining spaces | almost/soon là trạng từ không đứng sau 'the' bổ nghĩa danh từ; over không hợp vị trí. | H |
+| C2-T6-109 | prove + tính từ (linking verb): proved successful | A. successful | the telephone interviews held last week proved ----- | prove là động từ nối nên cần tính từ, không dùng trạng từ successfully; success/successor là danh từ sai nghĩa. | H |
+| C2-T6-111 | prove + adv + adj: proved remarkably dependable | D. dependable | have proved remarkably ----- | depends là động từ; dependence là danh từ; dependably là trạng từ, không làm bổ ngữ cho proved. | H |
+| C2-T6-127 | Trạng từ tần suất rarely: hiếm khi (máy đã được đặt trước) | C. rarely | are ----- granted, since almost every machine ... is reserved | never quá tuyệt đối (almost every); often ngược ý; recently sai thì/nghĩa. | M |
+| C2-T6-141 | also: bổ sung thêm thông tin (ngoài sales floor còn có quầy dịch vụ) | B. also | The branch will ----- house a service counter | instead (thay vì) sai vì không thay thế; only và nearly vô nghĩa ở đây. | H |
+| C2-T7-113 | return promptly: trả đúng hạn, ngay | A. promptly | must be returned ----- once the... period ends | reluctantly (miễn cưỡng), sharply (mạnh), evenly (đều) không hợp ngữ cảnh trả sách. | H |
+| C2-T7-119 | temporarily: tạm thời (while... next week) | C. temporarily | relocated ----- ... while the... floor is resurfaced | permanently mâu thuẫn với 'while'; gradually, frequently không hợp việc di dời một lần. | H |
+| C2-T7-121 | prove inadequate: tỏ ra không đủ (kính bị nứt) | D. inadequate | has proved ----- for long-distance shipments | kính vỡ nên không thể là durable/affordable; unavailable trái với việc đang dùng. | H |
+| C2-T7-122 | gradually: dần dần (từ tháng 3 đến tháng 12) | D. gradually | plans to ----- replace... starting... finishing | immediately trái với lộ trình nhiều tháng; narrowly, evenly sai nghĩa. | H |
+| C2-T7-125 | remain available until: vẫn phục vụ đến | A. available | support line will remain ----- until eight | profitable, occupied, confidential không hợp với đường dây hỗ trợ mở muộn hơn. | H |
+| C2-T7-139 | route calls directly to: chuyển thẳng tới | C. directly | route calls ----- to the person concerned | câu sau: nếu không thì bị chuyển vòng vòng → directly; shortly, closely, evenly sai nghĩa. | H |
+| C2-T7-146 | be ready to do sth: sẵn sàng làm gì | C. ready | staff... are therefore always ----- to take you | helpful/possible không dùng 'be ~ to take you' tự nhiên; thankful sai nghĩa. | H |
+| C2-T8-114 | infrequent: hiếm khi xảy ra | A. infrequent | Missed appointments... have become ----- since | chỉ 2 bệnh nhân vắng → hiếm; common ngược nghĩa; punctual, brief không dùng cho lịch hẹn bị lỡ. | H |
+| C2-T8-116 | still: vẫn (đối lập với Even though) | A. still | Even though a newer edition... ----- pays | lately đi với hoàn thành; hardly mang nghĩa phủ định mâu thuẫn 'because two instructors will assign'; yet dùng trong câu phủ định. | H |
+| C2-T9-105 | temporarily moved: tạm thời chuyển đi (vì có 'returned once the work is finished') | A. temporarily | will be ----- moved to the storage area | frequently (thường xuyên), previously (trước đây), afterward (sau đó) không hợp nghĩa tạm thời rồi trả lại. | H |
+| C2-T9-108 | applied automatically: được áp dụng tự động | B. automatically | never have to request the discount | occasionally (thỉnh thoảng), arbitrarily (tùy tiện), sparingly (dè sẻn) mâu thuẫn với 'never have to request'. | H |
+| C2-T9-113 | perfectly adequate: hoàn toàn đủ | C. perfectly | remains ----- adequate for the building's needs | far/much bổ nghĩa cho so sánh hơn; well không đứng trước adequate với nghĩa này. | H |
+| C2-T9-121 | Trạng từ nhấn mạnh so sánh hơn: considerably faster | D. considerably | processes payments ----- faster than | considerable là tính từ; consideration là danh từ; considering là giới từ/V-ing — không bổ nghĩa cho faster. | H |
+| C2-T9-135 | perfectly fit for: hoàn toàn dùng tốt | D. perfectly | Yet much of this furniture is ----- | Yet chỉ đối lập với 'không ai cần' nên phải nghĩa tích cực; briefly, barely, rarely sai nghĩa. | H |
+| C2-T10-102 | risen considerably: tăng đáng kể | B. considerably | has risen ----- each month | temporarily (tạm thời) trái 'each month'; abundantly (dồi dào) không đi với rise; reportedly (nghe nói) sai nghĩa. | H |
+| C2-T10-116 | undamaged copies: bản không hư hỏng | B. undamaged | books with torn covers cannot be resold | incomplete, unavailable trái logic; unused quá hẹp vì là sách đã dùng (used textbooks). | H |
+| C2-T10-128 | conveniently located: nằm ở vị trí thuận tiện | D. conveniently | is ----- located just three blocks | affordably trái 'giá cao'; frequently, attentively không đi với located. | H |
+
+### 2b.7 Thì / thể của động từ (21 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-115 | Tương lai hoàn thành với 'by + mốc tương lai' | A. will have distributed | ----- ... by the middle of next month | have distributed sai hòa hợp với 'department' và không chỉ tương lai; had/would have không hợp mốc tương lai. | H |
+| C2-T1-132 | Hiện tại hoàn thành với 'for several years' | D. has served | which ----- only the north entrance for | served/serves/will serve không diễn tả hành động kéo dài đến hiện tại. | H |
+| C2-T1-135 | Quá khứ đơn với 'immediately' (sau đơn đặt hàng tuần trước) | A. entered | We ----- it in our system immediately | have entered kém tự nhiên với mốc quá khứ; entering không là động từ chính; will enter sai thời gian. | H |
+| C2-T1-143 | Tương lai: kế hoạch bắt đầu ngày 1/10 (chưa xảy ra) | B. will offer | participating stores ----- later evening hours | offered sai thời gian; would offer mang nghĩa giả định/kém tự nhiên khi sự việc chắc chắn sắp xảy ra; offering không là động từ chính. | M |
+| C2-T2-140 | Hiện tại hoàn thành với since + mốc | D. have attracted | units ----- steady demand since the building opened | attracted/attracts không hợp 'since'; had attracted là quá khứ hoàn thành sai mốc. | H |
+| C2-T3-131 | Quá khứ đơn cho sự việc đã xảy ra (took effect on June 1) | B. merged | Prescott Building Care ----- into one company | A may soon merge sai vì đã có hiệu lực; C V-ing thiếu trợ động từ; D quá khứ hoàn thành không có mốc quá khứ khác. | H |
+| C2-T3-139 | Hiện tại tiếp diễn diễn tả kế hoạch tương lai đã định (Saturday, March 14) | A. is holding | the company ----- an open hiring session | B held là quá khứ nhưng buổi tuyển dụng chưa diễn ra; C might, D would không hợp với thông báo chắc chắn. | H |
+| C2-T4-103 | Mệnh đề Once + hiện tại → mệnh đề chính dùng tương lai đơn | A. will send | Once ... is finished next spring, ... ----- | B V-ing thiếu trợ động từ; C hiện tại hoàn thành không hợp 'next spring'; D send không chia ngôi 3 số ít. | H |
+| C2-T4-109 | Quá khứ đơn chủ động với mốc 'last month'; advise sb to do | C. advised | ----- all warehouse staff to report ... last month | A hiện tại hoàn thành không dùng với mốc quá khứ xác định; B bị động sai vì có tân ngữ; D không phải động từ chính. | H |
+| C2-T4-110 | since + mốc quá khứ → hiện tại hoàn thành; chủ ngữ số ít | B. has handled | ----- nearly twice as many ... since | A are không hòa hợp; C tương lai không đi với since; D bị động và quá khứ sai. | H |
+| C2-T4-122 | Quá khứ đơn chủ động (at the beginning of last month), có tân ngữ | B. extended | department ----- the standard loan period | A to-V không làm động từ chính; C hiện tại sai thời gian; D bị động sai vì có tân ngữ. | H |
+| C2-T5-124 | Quá khứ hoàn thành bị động: had been delivered (trước một mốc quá khứ) | D. had been delivered | the cartons ... ----- to the receiving dock several hours before | were delivering là chủ động (thùng không tự giao); are being delivered sai thì; having been delivered không phải động từ chính. | H |
+| C2-T5-133 | Bị động quá khứ đơn + chủ ngữ số nhiều + mốc 'in February' | D. were discontinued | The Model 118 and its film cartridges ----- in February | have been không dùng với mốc quá khứ xác định; was số ít; discontinued chủ động sai. | H |
+| C2-T6-144 | Tương lai đơn sau mệnh đề once: we will need | A. will need | Once a larger room is assigned, we ----- no further changes | need là động từ trạng thái, ít dùng tiếp diễn; needed sai thì; would have needed là giả định quá khứ. | H |
+| C2-T7-127 | since + mốc thời gian → hiện tại hoàn thành | B. has contacted | Since Monday morning, the coordinator ----- | contacting thiếu trợ động từ; contact không hòa hợp chủ ngữ số ít; was contacted là bị động sai nghĩa. | H |
+| C2-T7-128 | by the time + hiện tại đơn → tương lai hoàn thành | A. will have issued | ----- reloadable cards... by the time... are installed | had issued là quá khứ; has been issuing không gắn mốc tương lai; will issue không thể hiện hoàn tất trước mốc. | H |
+| C2-T7-136 | tương lai: on July 1 (sắp tới) | A. will become | ----- our standard copier on July 1 | thư ngày 4/6 nên 1/7 là tương lai; became/has become sai thì; to become không phải động từ chính. | H |
+| C2-T7-143 | now that + hiện tại hoàn thành bị động (đã xong) | A. has been rearranged | Now that the sales floor -----, every section | is being rearranged mâu thuẫn 'open as usual'; rearranged chủ động thiếu tân ngữ; having been không phải động từ chính. | H |
+| C2-T8-131 | quá khứ hoàn thành tiếp diễn: had been + V-ing | B. checking | our clerk had been ----- each carton | sau had been + tân ngữ (chủ động) cần V-ing; checked tạo bị động sai; checks/check sai dạng. | H |
+| C2-T8-143 | since + mệnh đề quá khứ → hiện tại hoàn thành | A. has moved | Our staff ----- your place... since that confirmation | moved quá khứ đơn không đi với since; was moved bị động sai (có tân ngữ); will be moving sai thời. | H |
+| C2-T10-104 | Tương lai đơn chủ động: will send (once ... take effect) | C. will send | once the revised parking rates take effect | has sent sai thời điểm; will be sent là bị động nhưng có tân ngữ forms; sending thiếu động từ chính. | H |
+
+### 2b.8 Đại từ / sở hữu / phản thân (16 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-129 | Đại từ phản thân nhấn mạnh: tự mình mở cổng | C. themselves | tenants must unlock ... gate ----- | Sau tân ngữ 'gate' không cần they/them; their cần danh từ theo sau. | H |
+| C2-T2-111 | Phản thân nhấn mạnh, hòa hợp với 'participants': themselves | C. themselves | participants ... must print name badges ----- | himself/itself sai số và ngôi; yourselves là ngôi thứ hai. | H |
+| C2-T3-123 | Đại từ phản thân nhấn mạnh (tự mình làm) ở cuối câu | B. themselves | set out the donated titles ... -----. | A them là tân ngữ thừa; C their own cần danh từ (on their own); D theirs là đại từ sở hữu, không hợp nghĩa. | H |
+| C2-T3-127 | Tính từ sở hữu trước cụm danh từ: their scheduled appointments | B. their | to ----- scheduled appointments | A chủ ngữ, C tân ngữ, D đại từ sở hữu; không đứng trước danh từ. | H |
+| C2-T3-142 | Both thay cho hai người (Dana Kessler và Rafael Duarte) | B. Both | Kessler and ... Duarte ... ----- added | A He chỉ một người; C Someone, D Others không xác định, không hợp tham chiếu. | H |
+| C2-T4-117 | Tân ngữ sau giới từ 'to': him | B. him | forwarded directly to ----- rather than filed | A chủ ngữ; C sở hữu cần danh từ; D phản thân chỉ dùng khi chủ ngữ và tân ngữ trùng nhau. | H |
+| C2-T5-114 | Đại từ sở hữu hers = her order (làm tân ngữ của claim) | A. hers | she may claim ----- at the cafeteria's express window | her (tân ngữ) chỉ chính cô ấy – vô nghĩa; she là chủ ngữ; herself sai nghĩa (nhận chính mình). | M |
+| C2-T5-142 | Đại từ thay cho 'the cartons' (số nhiều) → them | C. them | we cannot release ----- to anyone | you/us sai đối tượng; it số ít trong khi có hai thùng. | M |
+| C2-T6-104 | Tân ngữ trong phrasal verb tách rời: pick them up | D. them | visit a branch office to pick ----- up | they là chủ ngữ; their là tính từ sở hữu cần danh từ; themselves sai nghĩa (chỉ khách hàng). | H |
+| C2-T6-108 | Tính từ sở hữu + danh từ: their names | B. their | check ----- names against the day's | they/them không đứng trước danh từ; theirs là đại từ sở hữu, không kèm danh từ. | H |
+| C2-T6-118 | Tân ngữ song song: notify both the office manager and us | C. us | notify both the office manager and ----- | we là chủ ngữ; our cần danh từ; ourselves chỉ dùng khi chủ ngữ là we. | H |
+| C2-T6-129 | familiarize oneself with: tự làm quen với | C. themselves | must familiarize ----- with the revised exit route | familiarize cần đại từ phản thân khi chủ ngữ và tân ngữ trùng nhau; they/their/theirs sai. | H |
+| C2-T7-124 | ask + tân ngữ (her) + to V | C. her | director asked ----- to summarize | she là chủ ngữ; hers là đại từ sở hữu; herself chỉ dùng khi chủ ngữ là cùng người (director khác Sylvia). | H |
+| C2-T8-144 | tính từ sở hữu: issued in your name | B. your | issued in ----- name and cannot be used | yours là đại từ không đứng trước danh từ; our/their sai người (thẻ cấp cho ông Zamora). | H |
+| C2-T9-116 | Đại từ phản thân nhấn mạnh: tự họ làm | A. themselves | will mark the boundaries ----- this spring | them thừa tân ngữ; their cần danh từ theo sau; theirs là đại từ sở hữu, không hợp. | H |
+| C2-T10-101 | Đại từ tân ngữ sau động từ telephone: them (= department managers) | C. them | rarely needs to telephone ----- about | they là chủ ngữ; their cần danh từ theo sau; themselves chỉ dùng khi chủ ngữ và tân ngữ trùng nhau. | H |
+
+### 2b.9 Câu bị động (15 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T2-102 | Bị động hiện tại, chủ ngữ số nhiều: Applicants ... are interviewed | C. are interviewed | Applicants whose ... scores fall ... ----- briefly | is interviewed sai hòa hợp (Applicants số nhiều); interviewing không là động từ chính; interview chủ động sai nghĩa (có 'by an instructor'). | H |
+| C2-T2-108 | Bị động sau modal: must be returned | B. be returned | the affected items must ----- to the supplier | Hàng hóa bị trả lại nên cần bị động; be returning chủ động; to return và returned sai sau must. | H |
+| C2-T2-143 | Bị động quá khứ, chủ ngữ số ít 'The review' | B. was completed | The review of your documents ----- on Tuesday | were completed sai số (chủ ngữ là review); will be completed mâu thuẫn với kết quả đã có; completing không là động từ chính. | H |
+| C2-T4-107 | Chủ ngữ số ít (every client file) + bị động hiện tại đơn | A. is transferred | every client file ... ----- to a secure off-site warehouse | B are không hòa hợp với chủ ngữ số ít; C, D không phải động từ chính. | H |
+| C2-T4-125 | Employees ... are reimbursed for = được hoàn tiền; chủ ngữ số nhiều | D. are reimbursed | Employees who join ... ----- for half | A V-ing không làm động từ chính; B is không hòa hợp; C chủ động sai nghĩa (nhân viên được hoàn). | H |
+| C2-T4-146 | Bị động tương lai: every buyer will be given | C. will be given | Upon completion of the sale, every buyer ----- | A to be given không phải động từ chính; B quá khứ sai thời gian; D have không hòa hợp với 'every buyer'. | H |
+| C2-T5-145 | Bị động quá khứ: bids were reviewed by a panel | C. were reviewed | All bids ----- by a panel | reviewing không phải động từ chính; have reviewed chủ động; are being reviewed sai thì (đã chọn xong). | H |
+| C2-T6-123 | Chủ ngữ số nhiều 'badges' + bị động hiện tại: are replaced | C. are replaced | Identification badges reported missing ... ----- at the security desk | is replaced số ít; replacing không phải động từ chính; have replaced chủ động. | H |
+| C2-T6-125 | Hiện tại hoàn thành bị động: have not yet been approved | D. been approved | the overtime hours ... have not yet ----- | being approved không đi sau have; approving/been approving là chủ động (giờ làm không tự duyệt). | H |
+| C2-T7-141 | bị động tương lai, chủ ngữ số nhiều entries | B. will be reproduced | entries for which no reply is received ----- | is reproduced sai số; are being reproduced/have been reproduced không hợp vì ấn bản mới phát hành tháng sau. | H |
+| C2-T8-103 | modal + be + V3 (bị động) | C. be approved | must still ----- by the help desk supervisor | sau must cần V nguyên mẫu; have approved là chủ động hoàn thành; to be/being sai dạng sau modal. | H |
+| C2-T8-139 | bị động tương lai (báo cáo đang soạn) | A. will be included | Results for each group ----- in a report | báo cáo đăng thứ Hai tới nên không dùng were; will include chủ động sai; having been không phải động từ chính. | H |
+| C2-T9-134 | Bị động tương lai: will be reviewed | D. will be reviewed | over the coming months | Sổ được kiểm tra nên cần bị động; was reviewed sai thì; will review chủ động sai; reviewing thiếu trợ động từ. | H |
+| C2-T9-140 | Bị động tương lai với mốc March 17 | C. will be activated | automatically on March 17 | were activated sai thì; are activating chủ động sai; would have been activated là giả định quá khứ. | H |
+| C2-T10-113 | must be + V3 (có 'by a customer support agent') | A. be confirmed | must ----- by a customer support agent | confirm chủ động sai; confirming sai sau modal; been confirmed thiếu be. | H |
+
+### 2b.10 Động từ không chia (to-V / V-ing / V3) (13 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-122 | decide how best to V: từ để hỏi + to-V | C. how | must decide ----- best to sort | that/since không đi với to-V; for không tạo cấu trúc 'decide ... best to'. | H |
+| C2-T2-109 | in order to + V nguyên mẫu: để | D. in order to | in advance ----- still receive credit | for the purpose of cần V-ing; even though cần mệnh đề; for instance (ví dụ) sai nghĩa. | H |
+| C2-T2-138 | recommend + V-ing | A. clearing | We also recommend ----- the space | recommend không đi trực tiếp với to-V; cleared, clear sai dạng. | H |
+| C2-T3-101 | Cấu trúc song song either ... or sau động từ khuyết thiếu may → V nguyên mẫu | C. register | may either sign up ... or ----- | A chia ngôi 3 số ít, B quá khứ/V3, D V-ing đều không song song với 'sign up' sau 'may'. | H |
+| C2-T3-115 | postpone + V-ing | B. issuing | has postponed ----- the final results | postpone không đi với to-V (A); C, D là động từ chia, sai cấu trúc. | H |
+| C2-T7-116 | giới từ for + (adv) + V-ing | B. reviewing | responsible for carefully ----- each employee's | sau giới từ cần V-ing có tân ngữ; review nguyên mẫu, reviewed V3, reviewer danh từ chỉ người đều sai. | H |
+| C2-T8-137 | phân từ V3 bổ nghĩa bị động: courtyard (which was) selected | C. selected | marks the courtyard ----- to serve as | selecting mang nghĩa chủ động sai; selection là danh từ; selects là động từ chia. | H |
+| C2-T9-104 | be asked to V (bị động của ask sb to V) | B. to complete | are being asked by the finance office ----- | Sau 'be asked' dùng to-V; completes là động từ chia, completing/having completed sai cấu trúc. | H |
+| C2-T9-138 | encourage sb to V | C. to reserve | we encourage you ----- yours soon | encourage + tân ngữ + to-V; reserving, reservation, reserve sai cấu trúc. | H |
+| C2-T9-144 | to + V nguyên mẫu chỉ mục đích: to ensure that | B. ensure | a written checklist to ----- that | Sau 'to' chỉ mục đích dùng V nguyên mẫu. | H |
+| C2-T10-111 | Giới từ before + V-ing | C. completing | reviews the record before ----- the visit report | Sau giới từ dùng V-ing; complete, to complete, completed sai. | H |
+| C2-T10-133 | To-V đầu câu chỉ mục đích | C. To reduce | ----- delays on the busiest routes, the authority | Reduction là danh từ; Having reduced sai thời gian; Reduces là động từ chia. | H |
+| C2-T10-135 | aim to V | C. to survey | Associates aims ----- two hundred | aim + to-V; surveying, being surveyed, surveys sai cấu trúc/nghĩa. | H |
+
+### 2b.11 Từ nối / liên kết đoạn văn (Part 6) (10 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T2-145 | For that reason: vì lý do đó (quản lý bận sau tuần đó) | C. For that reason | unavailable after that week. -----, your reply | Even so (tương phản), Instead (thay vào đó), Similarly (tương tự) không chỉ quan hệ nhân quả. | H |
+| C2-T3-145 | Otherwise = nếu không (không trả lời trước thứ Sáu) | D. Otherwise | please reply before Friday ... -----, the balance will remain | A However, C Even so chỉ tương phản; B For instance chỉ ví dụ; không diễn tả 'nếu không thì'. | H |
+| C2-T4-137 | Before that date: giờ học trước chu kỳ chỉ chuyển tối đa 10 giờ | A. Before | since this cycle began ... ----- that date, only ten hours | B After ngược logic (sau thì tính đủ); C Despite, D As for không hợp nghĩa thời gian. | H |
+| C2-T4-139 | Accordingly = do đó, theo đó (kết quả) | D. Accordingly | cannot give up all nine at the same time. -----, we have divided | A Even so là nhượng bộ; B In the meantime, C Until then chỉ thời gian, không chỉ kết quả. | H |
+| C2-T5-144 | Even so = dù vậy (tương phản: dự án mới cần nhiều đội nhưng khách cũ không bị ảnh hưởng) | B. Even so | require several crews each day. -----, existing clients will keep | In addition (bổ sung) và As a result (kết quả) sai quan hệ; For instance (ví dụ) không hợp. | M |
+| C2-T6-132 | Consequently = do đó (vì không xác nhận qua vẻ ngoài nên phải đối chiếu mô tả) | C. Consequently | cannot confirm ownership from appearance alone. -----, an item is released | On the other hand (tương phản), In particular (cụ thể), After all (rốt cuộc) không thể hiện quan hệ nhân quả. | H |
+| C2-T6-136 | Nevertheless = tuy vậy (không được yêu cầu nhưng vẫn làm) | D. Nevertheless | not expected to reorganize their own coverage. -----, he drafted | Consequently/For that reason (nhân quả) và Likewise (tương tự) sai logic. | H |
+| C2-T7-140 | In addition: bổ sung yêu cầu thứ hai | A. In addition | before March 20. -----, each department must appoint | However (đối lập), For that reason (nguyên nhân), Meanwhile (đồng thời) không hợp quan hệ bổ sung. | H |
+| C2-T9-136 | However: tương phản (phải nguyên vẹn, nhưng hao mòn bình thường vẫn nhận) | A. However | normal signs of wear will not disqualify | As a result (kết quả), Otherwise (nếu không), In addition (thêm vào) không thể hiện tương phản. | H |
+| C2-T9-145 | In addition: bổ sung thêm dịch vụ | D. In addition | we also take over the ordering | Có 'also' → thêm ý; In other words (diễn đạt lại), Instead (thay vào), In summary (tóm lại) sai. | H |
+
+### 2b.12 Danh từ (đếm được/không đếm được, danh từ ghép) (9 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T2-117 | Danh từ đếm được số nhiều hợp với 'are': written references | D. references | written ----- from two previous supervisors are | reference số ít không hợp 'are' và 'two supervisors'; referred/referring không phải danh từ. | H |
+| C2-T3-117 | store voucher = phiếu mua hàng của cửa hàng (thay cho hoàn tiền mặt) | D. voucher | given a store ----- of equal value | A receipt = hóa đơn, B purchase = món mua, C notice = thông báo; không có 'giá trị tương đương' để thay tiền. | H |
+| C2-T4-119 | Danh từ ghép marketing budget | C. marketing | the resort's entire ----- budget | A marketed, D marketable là tính từ sai nghĩa; B markets là danh từ số nhiều/động từ không tạo danh từ ghép đúng. | H |
+| C2-T4-141 | a complete + danh từ số ít: a complete inspection of | C. inspection | a complete ----- of the brakes | A V-ing, B động từ; D số nhiều không đi với mạo từ 'a'. | H |
+| C2-T6-117 | Every + danh từ chỉ người số ít: every resident ... who applies | B. resident | Every ----- of the city's central district who applies | residence (nơi ở) và residency (thời gian cư trú) không 'apply'; residential là tính từ. | H |
+| C2-T7-129 | paper shortage: thiếu giấy | C. shortage | a possible paper ----- next week | chỉ giao một nửa → thiếu, không phải surplus (dư); storage, quantity sai nghĩa. | H |
+| C2-T9-119 | Danh từ đếm được không có mạo từ phải ở số nhiều | B. appointments | now schedules ----- with prospective tenants | appointment số ít cần mạo từ; appointing là V-ing; appointees (người được bổ nhiệm) sai nghĩa. | H |
+| C2-T10-118 | electricity consumption: mức tiêu thụ điện | B. consumption | increased household electricity ----- | production (sản xuất), circulation (lưu thông), reduction (giảm) không hợp nghĩa hóa đơn tăng. | H |
+| C2-T10-140 | Danh từ ghép: delivery times | B. delivery | will record ----- times for outgoing shipments | delivers động từ; delivering V-ing; deliveries số nhiều không làm bổ ngữ danh từ ghép. | H |
+
+### 2b.13 Hòa hợp chủ ngữ – động từ (8 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T2-131 | Chủ ngữ số nhiều 'ten stores' + operate | C. operate | whose ten stores ----- in neighborhoods | operates sai số; operating không là động từ chính; operational là tính từ. | H |
+| C2-T3-135 | Song song với 'collects': a driver collects ... and returns | B. returns | a driver collects your laundry ... and ----- | A thiếu -s; C V-ing, D quá khứ không song song với 'collects'. | H |
+| C2-T4-121 | Every + N số ít → động từ số ít; cần động từ chính | D. requires | Every enrollment form submitted by ... ----- | A V-ing, B danh từ không làm động từ chính; C require không hòa hợp với chủ ngữ số ít. | H |
+| C2-T4-138 | Mệnh đề quan hệ that thay cho 'a statement' (số ít) → shows | C. shows | a statement of your reported hours that ----- the current total | A show không hòa hợp số ít; B tiếp diễn không dùng với 'show' ở nghĩa trạng thái; D quá khứ sai thời gian. | M |
+| C2-T5-109 | Chủ ngữ số nhiều 'the statements' (bỏ qua cụm bổ nghĩa) → include | A. include | the statements mailed to each enrolled household ----- | includes là số ít; are included là bị động nhưng sau có tân ngữ; including không phải động từ chính. | H |
+| C2-T5-136 | Chủ ngữ số nhiều 'Entries' + thì hiện tại → remain | D. remain | Entries from every member ----- welcome | remains số ít (every member chỉ là bổ ngữ); remained sai thì; remaining không phải động từ chính. | H |
+| C2-T8-128 | chủ ngữ số ít + now → hiện tại đơn có -s | A. delivers | the driver... now ----- clean uniforms | câu cần động từ chính; delivery là danh từ, delivering/to deliver không chia. | H |
+| C2-T10-127 | Chủ ngữ không đếm được attendance + has risen | D. attendance | ----- among managers ... has risen sharply | attendees số nhiều phải dùng 'have'; attending, attendant không hợp nghĩa 'tăng mạnh'. | H |
+
+### 2b.14 Mệnh đề quan hệ (7 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-114 | whose + danh từ: sở hữu trong mệnh đề quan hệ | D. whose | customers ----- mailing addresses appear | who/which không đứng trước danh từ khi đã có động từ appear; their không nối được mệnh đề. | H |
+| C2-T2-119 | whose + danh từ: nhân viên có số giờ ghi nhận khác lịch | C. whose | employees ----- recorded hours differ from | who/whom không đứng trước danh từ khi mệnh đề đã có chủ ngữ hours; their không nối mệnh đề. | H |
+| C2-T3-112 | Đại từ quan hệ chủ ngữ chỉ vật: which + động từ | C. which | help guide ----- have generated the most questions | A whose cần danh từ theo sau; B what không có tiền ngữ; D who chỉ người. | H |
+| C2-T4-115 | ', which' thay cho cả mệnh đề phía trước | A. which | one at a time, ----- has lowered | B that không dùng sau dấu phẩy; C what không có tiền ngữ; D so cần chủ ngữ riêng. | H |
+| C2-T5-129 | whose + danh từ (sở hữu): representatives whose territories | B. whose | the two representatives ----- territories now include | which không đứng trước danh từ chỉ sở hữu; its là tính từ sở hữu không nối mệnh đề; when chỉ thời gian. | H |
+| C2-T6-128 | whose + danh từ: customers whose vehicles | B. whose | Customers ----- vehicles require overnight repair | who/whom không đứng trước danh từ sở hữu; who's = who is sai cấu trúc. | H |
+| C2-T8-118 | rút gọn MĐQH bị động: Proposals (which are) selected | C. selected | Proposals ----- for the second stage | selection là danh từ; selecting mang nghĩa chủ động sai; selects là động từ chia, thừa động từ chính. | H |
+
+### 2b.15 So sánh (5 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-105 | So sánh hơn của trạng từ: more efficiently ... than | D. more efficiently | handled billing questions ----- ... than | Có 'than' nên cần so sánh hơn; efficient là tính từ; most efficiently là so sánh nhất. | H |
+| C2-T2-103 | So sánh hơn của trạng từ: more frequently ... than | C. more frequently | printed documents ----- ... than colleagues | Có 'than' nên cần so sánh hơn; frequency (danh từ), frequent (tính từ), frequently (dạng nguyên). | H |
+| C2-T7-123 | twice as many + N + as: gấp đôi | B. as | twice ----- many inspection hours... as | cấu trúc gấp n lần dùng as...as; than/more không đi với 'many... as'; too sai. | H |
+| C2-T9-101 | So sánh hơn: closer + than | B. closer | is ----- to the main highway than | Có 'than' nên cần so sánh hơn; close là nguyên mẫu, closest là so sánh nhất, closely là trạng từ. | H |
+| C2-T9-127 | much + so sánh hơn: much less water | C. much | use ----- less water per load than | very, too, so không bổ nghĩa cho so sánh hơn. | H |
+
+### 2b.16 Lượng từ / hạn định từ / mạo từ (4 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T4-105 | Each of + the + N số nhiều + V số ít (với hơn 2 đối tượng) | A. Each | ----- of the four buses ... is inspected | B Every không đi trực tiếp với 'of'; C Either chỉ dùng cho hai; D Which là từ để hỏi. | H |
+| C2-T5-115 | None of + nhóm > 2 (six samples); neither chỉ dùng cho 2 | B. None | ----- of the six fabric samples | Neither chỉ cho 2 đối tượng; Every không đi với 'of'; Nobody không đi với of + vật. | H |
+| C2-T6-122 | none of + nhóm > 2 + động từ số ít; tương phản với although | B. none | tested four printer models ... ----- of the machines | neither chỉ dùng cho 2; many cần động từ số nhiều (prints là số ít) và không tương phản; every không đi với of. | H |
+| C2-T10-107 | each + danh từ số ít + động từ số ít | C. each | ----- delivery vehicle entering the loading yard receives | all cần danh từ số nhiều; although là liên từ; instead là trạng từ. | H |
+
+### 2b.17 Điều kiện / giả định (2 câu)
+
+| Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
+|---|---|---|---|---|---|
+| C2-T1-107 | otherwise + would have V3: nếu không thì đã (điều kiện ngầm) | B. otherwise | dues would ----- have been suspended | besides (ngoài ra), meanwhile (trong lúc đó), rather (đúng hơn) không mang nghĩa giả định trái thực tế. | H |
+| C2-T8-129 | đảo ngữ điều kiện loại 3: Had + S + V3, S + could have V3 | C. could have completed | Had a manager been available... the technician ----- | loại 3 (quá khứ) cần would/could have V3; can, must have (suy đoán), will have đều sai. | H |
+
+<!-- C2-GRAMMAR:END -->
 
 ## 3. Phụ lục: Từ đồng dạng đổi nghĩa theo từ loại ("bẫy" word-form)
 
