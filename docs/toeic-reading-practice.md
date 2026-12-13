@@ -19,7 +19,15 @@ Có 2 bộ đề. Làm đề trước (canh giờ **75 phút / 100 câu**), rồ
 
 ## Option 2 — TOEIC LR Collection 2 (Target 900+, 10 test)
 
-Đề khó hơn, nhiều bẫy mức 900+. Đề thuộc bản quyền của STUDY4 nên **làm bài trực tiếp trên study4** (cần tài khoản), rồi quay lại đây xem phân tích.
+Đề khó hơn, nhiều bẫy mức 900+. Đề có sẵn ngay trên site, không cần tài khoản.
+
+| | Link |
+|---|---|
+| 📝 Làm đề | [Luyện đọc Collection 2 — Test 1–10](toeic-collection2-reading.md) (Part 5–6 có đáp án ẩn/hiện; Part 7 chưa có đáp án) |
+| 📐 Ngữ pháp Part 5–6 | [Ngữ pháp Part 5 & 6 — mục 2b](toeic-part5-6-grammar.md) |
+| 🔗 Cụm từ | [Cụm từ Reading — Phần C](toeic-ets-2026-reading-all-phrases.md) |
+
+Muốn đối chiếu đáp án chính thức (đặc biệt Part 7) thì làm lại trên study4 (cần tài khoản):
 
 | Test | Làm đề trên study4 | Ngữ pháp Part 5–6 (lọc theo mã) |
 |---|---|---|
