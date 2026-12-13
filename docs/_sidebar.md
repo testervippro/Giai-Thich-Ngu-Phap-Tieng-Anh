@@ -20,6 +20,7 @@
   - [🧠 Phân biệt V-ing và tính từ -ing/-ed](phan-biet-v-ing-va-tinh-tu-ing.md)
   - [Giới từ](Gi%E1%BB%9Bi%20T%E1%BB%AB.md)
   - [Liên từ](Li%C3%AAn%20T%E1%BB%AB.md)
+  - [🧭 Giới từ dễ nhầm: cùng chữ, khác nghĩa (at/in the hospital…)](phan-biet-gioi-tu-de-nham.md)
   - [Mạo từ](M%E1%BA%A1o%20T%E1%BB%AB.md)
   - [Lượng từ](L%C6%B0%E1%BB%A3ng%20T%E1%BB%AB.md)
 - [Chương 2: Các thì](TENSES.md)
