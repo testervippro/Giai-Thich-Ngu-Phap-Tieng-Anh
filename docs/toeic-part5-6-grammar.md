@@ -414,6 +414,8 @@ Phần "Quy tắc" ở mỗi nhóm là kiến thức ngữ pháp chung (không p
 
 ### 2.14 Điều kiện / giả định (2 câu)
 
+> 💡 Điều kiện **không có *if*** (otherwise, but for, đảo ngữ *Had/Were/Should*): xem giải thích đầy đủ ở **mục 2b.17** (phía dưới, nhóm "Điều kiện / giả định").
+
 **Quy tắc:** Sau recommend/suggest/insist/require that + S + (should) + V nguyên mẫu; should chỉ nghĩa vụ.
 
 | Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
@@ -1177,6 +1179,32 @@ Phạm vi: 460 câu (Q101–146 × 10 Test của bộ *TOEIC LR Collection 2*). 
 | C2-T10-107 | each + danh từ số ít + động từ số ít | C. each | ----- delivery vehicle entering the loading yard receives | all cần danh từ số nhiều; although là liên từ; instead là trạng từ. | H |
 
 ### 2b.17 Điều kiện / giả định (2 câu)
+
+> **Điều kiện ngầm (không có chữ *if*)**: đề 900+ hay "giấu" mệnh đề *if* vào một từ khác. Thấy **would / could have V3** mà **không có if** thì nghĩ ngay tới các cách dưới đây.
+
+| # | Cách | Nghĩa | Ví dụ |
+|---|---|---|---|
+| 1 | **otherwise** | nếu không thì (đã) | The notice arrived late, but the dues **would otherwise have been** suspended. |
+| 2 | **but for / without + N** | nếu không có | **But for** your help, we **would have failed**. / **Without** the backup, the data **would have been lost**. |
+| 3 | **Đảo ngữ**: *Had* + S + V3 | nếu (đã)… (loại 3) | **Had** a manager been available, the technician **could have completed** the job. (= If a manager had been available…) |
+| 4 | Đảo ngữ: *Were* + S + to V / *Should* + S + V | nếu (giả sử)… (loại 2 / loại 1 trang trọng) | **Were** the plan to fail, we **would** cancel. / **Should** you need help, call us. |
+| 5 | **Mệnh lệnh + or (else) / otherwise** | nếu không thì (sẽ) | Park in the lot, **or** your car will be towed. |
+
+**Công thức câu 1** (loại 3 ngầm):
+
+```
+[sự thật ở quá khứ], but S would (otherwise) have V3   →   "lẽ ra đã… (nhưng thực tế thì không)"
+```
+
+- Câu **C2-T1-107**: *…received the travel notice two days after the billing date, but the dues would **otherwise** have been suspended…* Mệnh đề ngầm là *"if the notice had arrived on time"* (nếu thông báo đến đúng hạn). Ba đáp án kia (*besides, meanwhile, rather*) **không mang nghĩa giả định**.
+- Vị trí của *otherwise* linh hoạt: *would otherwise have been* / *would have otherwise been* / *Otherwise, S would have V3.*
+- Với quá khứ dùng **would/could/might have V3**; với hiện tại, tương lai dùng **would + V**: *Hurry, otherwise you'll be late.*
+
+**Bẫy hay gặp**
+- *otherwise* là **trạng từ**, không nối hai mệnh đề bằng dấu phẩy đơn. Phải có **;**, **but**, hoặc đứng trong cùng một mệnh đề.
+- *otherwise* còn nghĩa **"khác đi / theo cách khác"**: *unless otherwise stated / noted / specified* (trừ khi có quy định khác), *or otherwise* (hay cách khác). Đừng nhầm với nghĩa "nếu không thì".
+- *Had + S + V3* chỉ là **loại 3**; không dùng *Had* với nghĩa hiện tại. Đáp án phải là **would/could have V3** (không phải *can*, *must have*, *will have*).
+
 
 | Test-Q | Điểm ngữ pháp | Đáp án | Manh mối | Vì sao đáp án khác sai | Tin cậy |
 |---|---|---|---|---|---|
