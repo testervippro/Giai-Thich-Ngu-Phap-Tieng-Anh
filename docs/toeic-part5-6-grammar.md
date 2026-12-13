@@ -1211,6 +1211,111 @@ Phạm vi: 460 câu (Q101–146 × 10 Test của bộ *TOEIC LR Collection 2*). 
 | C2-T1-107 | otherwise + would have V3: nếu không thì đã (điều kiện ngầm) | B. otherwise | dues would ----- have been suspended | besides (ngoài ra), meanwhile (trong lúc đó), rather (đúng hơn) không mang nghĩa giả định trái thực tế. | H |
 | C2-T8-129 | đảo ngữ điều kiện loại 3: Had + S + V3, S + could have V3 | C. could have completed | Had a manager been available... the technician ----- | loại 3 (quá khứ) cần would/could have V3; can, must have (suy đoán), will have đều sai. | H |
 
+### 2b.18 Ngữ pháp "ẩn / lạ" hay gặp ở đề 900+ (phụ lục tra nhanh)
+
+> Đây là các cấu trúc **không có dấu hiệu rõ ràng** (không thấy *if*, không thấy *that*…) nên người học hay đoán sai. Mỗi dòng có **dấu hiệu nhận biết** và, nếu đề có, **mã câu** để tra lại.
+
+#### A. Rút gọn / lược bỏ (câu "thiếu" một phần)
+
+| Kiểu | Công thức | Ví dụ | Trong đề |
+|---|---|---|---|
+| **Điều kiện ngầm** | otherwise / but for / without / Had + S + V3 | Dues would **otherwise** have been suspended. | C2-T1-107, C2-T8-129 (xem 2b.17) |
+| **MĐQH rút gọn (bị động)** | N + V3 (= N + which/that + be + V3) | Proposals **selected** by the board… | C2-T8-118 |
+| **MĐQH rút gọn (chủ động)** | N + V-ing | Staff **handling** refunds… | |
+| **Liên từ + V-ing / V3** | when / while / before / after / once + V-ing / V3 | **Once completed**, the form… / **Before signing**, read… | |
+| **Lược "if"** | if necessary / if possible / if any / if so / if not | Contact us **if necessary**. | |
+| **unless otherwise + V3** | trừ khi có quy định khác | **Unless otherwise stated**, fees apply. | |
+
+> 💡 **Thấy danh từ + V3 / V-ing mà không có động từ chính thứ hai** → đó là mệnh đề rút gọn. **V-ing** = chủ động; **V3** = bị động.
+
+#### B. Đảo ngữ (đảo trợ động từ lên trước chủ ngữ)
+
+| Mở đầu bằng | Dạng | Ví dụ |
+|---|---|---|
+| **Had / Were / Should** | điều kiện loại 3 / 2 / 1 | **Had** I known, I **would have** called. |
+| **Not only** … but (also) | Not only **did** she…, but… | **Not only did** sales rise, but costs fell. |
+| **No sooner … than / Hardly … when** | **had** + S + V3 | **No sooner had** we left than it rained. |
+| **Never / Rarely / Seldom / Little** | trợ động từ + S | **Rarely does** the system fail. |
+| **Only after / Only when / Not until** | trợ động từ + S | **Only after** the audit **did** they approve. |
+| **Under no circumstances / At no time** | trợ động từ + S | **Under no circumstances should** you share it. |
+| **So + adj … that / Such … that** | **So** adj **is/was** + S | **So urgent was** the request that… |
+
+> 💡 Đáp án thường là một **trợ động từ** (*did, had, does, should*) đứng ngay sau cụm phủ định đầu câu.
+
+#### C. Giả định (subjunctive): động từ "không chia"
+
+| Dấu hiệu | Cấu trúc | Ví dụ | Trong đề |
+|---|---|---|---|
+| recommend / suggest / insist / require / request / ask / propose **that** | that + S + (**should**) + **V nguyên mẫu** (kể cả ngôi 3 số ít) | It is recommended that employees **contact** senders. | T6-145 (mục 2.14) |
+| It is **essential / vital / important / necessary / crucial that** | that + S + (should) + V | It is vital that he **be** present. | |
+| **wish / if only** | V2 (hiện tại), had V3 (quá khứ) | I wish I **had** more time. | |
+| **as if / as though** | V2 hoặc **were** | He talks as if he **were** the owner. | |
+| **would rather** + S | S + V2 | I'd rather you **came** early. | |
+| **It is (high) time** + S | S + V2 | It is time we **upgraded** the system. | |
+
+#### D. Cặp liên từ & song song
+
+| Cặp | Lưu ý | Trong đề |
+|---|---|---|
+| **neither … nor / either … or** | động từ chia theo danh từ **gần** nhất; hai vế phải **song song** | C2-T4-108 |
+| **not only … but (also)** | hai vế cùng loại từ | |
+| **both … and** | luôn **số nhiều**; không dùng *both … or* | C2-T3-142 |
+| **whether … or (not)** | *whether* mở mệnh đề danh từ; không dùng *if* sau giới từ | C2-T7-115 (*depending on whether*) |
+| **as … as / the same … as / such … as** | không lẫn *as/than* | |
+
+#### E. Giới từ hay bị nhầm với liên từ (và ngược lại)
+
+| Giới từ + N / V-ing | Liên từ + mệnh đề |
+|---|---|
+| **despite / in spite of** | **although / though / even though** |
+| **because of / due to / owing to** | **because / since / as** |
+| **during** | **while / when** |
+| **regardless of** (C2-T3-110) | **whether / no matter what** |
+| **given** (C2-T9-110: xét đến, vì) | **given that** |
+| **instead of + V-ing** (C2-T3-104) | **rather than** (song song) |
+| **along with / together with + N** (C2-T4-131) | *(không nối mệnh đề)* |
+| **subject to + N** (C2-T5-107: chịu sự…) | |
+| **depending on + N / whether** (C2-T7-115) | |
+
+> 💡 Sau chỗ trống là **danh từ / V-ing** → giới từ. Sau chỗ trống là **S + V** → liên từ.
+
+#### F. Hòa hợp chủ ngữ – động từ "ẩn"
+
+| Dấu hiệu | Quy tắc | Ví dụ |
+|---|---|---|
+| **each / every / one of the** + N số nhiều | động từ **số ít** | **Each** vehicle **receives** a pass. (C2-T10-107) |
+| **A number of** + N nhiều / **The number of** + N nhiều | a number of → **số nhiều**; the number of → **số ít** | **The number of** requests **has** risen. |
+| **X as well as / along with / together with Y** | động từ chia theo **X** | **The manager**, along with staff, **is**… |
+| **neither / either of** + N nhiều | số ít (văn viết) | **Neither** of the offers **is** final. |
+| **None of the** + N | số ít hoặc nhiều đều được | |
+
+#### G. Cấu trúc chỉ mục đích / mức độ
+
+| Cấu trúc | Nghĩa | Trong đề |
+|---|---|---|
+| **so that + can / will** | để (có thể) | C2-T1-121 |
+| **in order to / so as to + V** | để | C2-T2-109 |
+| **adj + enough + to V** | đủ… để | C2-T3-121 |
+| **too + adj + to V** | quá… không thể | |
+| **so + adj + that** / **such + N + that** | quá… đến nỗi | |
+
+#### H. Bị động "ngầm" & vị trí trạng từ
+
+| Cấu trúc | Ví dụ | Trong đề |
+|---|---|---|
+| **be + adv + V3** (trạng từ chen giữa) | Orders are **promptly** reviewed. | C2-T2-106 |
+| **need / want / require + V-ing** (= cần được) | The printer **needs repairing.** | |
+| **have / get + O + V3** (nhờ làm) | We **had the report reviewed.** | |
+| **be worth + V-ing** | The plan is **worth considering.** | |
+
+#### I. Một vài "bẫy" khác
+
+- **cannot … unless** (C2-T1-111): *unless* = *if … not*; **không** đi với *not* thêm.
+- **while + mệnh đề tiếp diễn** (C2-T6-124): *while* chỉ hai việc xảy ra song song.
+- **what / that / whether / if** mở mệnh đề danh từ: **what** (= *the thing which*, có chức năng trong mệnh đề) khác **that** (chỉ nối, mệnh đề đã đủ).
+- **-ever**: *whatever / whichever / whoever* = bất kể cái gì / cái nào / ai.
+- **Từ đồng dạng đổi nghĩa theo từ loại**: xem **mục 3 (phụ lục)** phía dưới trang này.
+
 <!-- C2-GRAMMAR:END -->
 
 ## 3. Phụ lục: Từ đồng dạng đổi nghĩa theo từ loại ("bẫy" word-form)
