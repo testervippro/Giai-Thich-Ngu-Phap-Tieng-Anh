@@ -113,6 +113,7 @@
 - **🗺️ Bản đồ ngữ pháp ETS (3.645 câu)**
   - [Tổng quan — map vào 19 chương](ets-ngu-phap-ban-do.md)
   - [Test 1](ets-ngu-phap-test-01.md)
+  - [📝 TOEIC LR Collection 2 — làm đề (Test 1–10, Part 5–7)](toeic-collection2-reading.md)
   - [Test 2](ets-ngu-phap-test-02.md)
   - [Test 3](ets-ngu-phap-test-03.md)
   - [Test 4](ets-ngu-phap-test-04.md)
