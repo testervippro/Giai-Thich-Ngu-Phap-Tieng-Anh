@@ -22,3 +22,7 @@ tools/fonts/
 docs/kanji-viewer/tts/vi_clone/
 docs/kanji-viewer/*.wav
 /kanji-cau-chuyen*
+
+# Đề study4 export về máy (bản quyền STUDY4) — chỉ để học riêng, không push
+/study4/
+/study4.txt

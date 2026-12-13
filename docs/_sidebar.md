@@ -107,7 +107,7 @@
   - [Part 7 — Pattern câu hỏi](toeic-part7-question-patterns.md)
   - [Part 7 — Pattern đáp án đúng](toeic-part7-answer-patterns.md)
   - [Part 7 — Phân tích từng câu (phụ lục)](toeic-part7-per-question-analysis.md)
-  - [Luyện đọc](toeic-ets-2026-reading.md)
+  - [📖 Luyện đọc — chọn bộ đề (ETS 2026 · Collection 2 Target 900+)](toeic-reading-practice.md)
   - [Đáp án & giải thích (10 test)](toeic-ets-2026-reading-solutions.md)
 - **🗺️ Bản đồ ngữ pháp ETS (3.645 câu)**
   - [Tổng quan — map vào 19 chương](ets-ngu-phap-ban-do.md)
