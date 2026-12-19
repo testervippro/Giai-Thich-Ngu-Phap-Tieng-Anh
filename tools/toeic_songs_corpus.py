@@ -77,11 +77,11 @@ def variants(q):
         return out
     if len(q) < 4:
         return out
-    out.add(q + "s")
+    out.add(q + "s")  # không thêm -er/-ers: dễ khớp nhầm sang từ khác (cent -> center)
     if q.endswith("e"):
-        out |= {q + "d", q[:-1] + "ing", q + "r", q + "rs"}
+        out |= {q + "d", q[:-1] + "ing"}
     else:
-        out |= {q + "ed", q + "ing", q + "er", q + "ers"}
+        out |= {q + "ed", q + "ing"}
     if q.endswith("y") and len(q) > 2 and q[-2] not in "aeiou":
         out |= {q[:-1] + "ies", q[:-1] + "ied"}
     if re.search(r"(s|x|z|ch|sh)$", q):

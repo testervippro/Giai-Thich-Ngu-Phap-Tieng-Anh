@@ -1,0 +1,2603 @@
+# Từ vựng JLPT N5–N3 (nguồn: docs/jlpt-vocab/data.js) — cột cách nhau bằng TAB: Bộ, Từ, Cách đọc, Hán Việt, Nghĩa, Từ loại, Ghi chú
+N5	私	わたし	Tư	Tôi	N	
+N5	私達	わたしたち	Tư đạt	Chúng tôi	N	
+N5	貴方	あなた	Quý phương	Bạn	N	
+N5	先生	せんせい	Tiên sinh	Cô, thầy giáo	N	
+N5	教師	きょうし	Giáo sư	Giáo viên	N	
+N5	実習生	じっしゅうせい	Thực tập sinh	Thực tập sinh	N	
+N5	研究者	けんきゅうしゃ	Nghiên cứu giả	Nhà nghiên cứu	N	
+N5	技術者	ぎじゅつしゃ	Kỹ thuật giả	Kỹ thuật viên	N	
+N5	留学生	りゅうがくせい	Lưu học sinh	Du học sinh	N	
+N5	学生	がくせい	Học sinh	Học sinh	N	
+N5	会社員/社員	かいしゃいん	Hội xã viên	Nhân viên công ty	N	
+N5	銀行員	ぎんこういん	Ngân hàng viên	Nhân viên ngân hàng	N	
+N5	医者	いしゃ	Y giả	Bác sĩ	N	
+N5	大学	だいがく	Đại học	Trường đại học	N	
+N5	機械	きかい	Cơ giới	Máy móc, cơ khí	N	
+N5	自動車/車	じどうしゃ	Tự động xa	Ô tô	N	
+N5	専門	せんもん	Chuyên môn	Chuyên môn	N	
+N5	何歳/おいくつ	なんさい	Hà tuế	Bao nhiêu tuổi	N	
+N5	失礼ですが	しつれい	Thất lễ	Xin lỗi (nhờ vả, hỏi thăm)	N	
+N5	お名前は	おなまえは？	Danh tiền	Tên bạn là gì?	N	
+N5	初めまして	はじめまして	Sơ	Xin chào (lần đầu gặp)	N	
+N5	中国	ちゅうごく	Trung quốc	Trung Quốc	N	
+N5	韓国	かんこく	Hàn quốc	Hàn Quốc	N	
+N5	ベトナム			Việt Nam	N	
+N5	日本　/にっぽん	にほん	Nhật bản	Nhật Bản	N	
+N5	誰	だれ	Thùy	Ai	N	
+N5	本	ほん	Bản	Quyển sách	N	
+N5	辞書	じしょ	Từ thư	Từ điển	N	
+N5	雑誌	ざっし	Tạp chí	Tạp chí	N	
+N5	新聞	しんぶん	Tân văn	Báo	N	
+N5	紙	かみ	Chỉ	Giấy	N	
+N5	煙草	たばこ	Yên thảo	Thuốc lá	N	
+N5	灰皿	はいざら	Hôi mãnh	Gạt tàn thuốc lá	N	
+N5	箱	はこ	Tương	Hộp	N	
+N5	手紙	てがみ	Thủ chỉ	Thư	N	
+N5	手帳	てちょう	Thủ trướng	Sổ tay	N	
+N5	名刺	めいし	Danh thích	Danh thiếp	N	
+N5	鉛筆	えんぴつ	Duyên bút	Bút chì	N	
+N5	鍵	かぎ	Kiện	Chìa khóa	N	
+N5	時計thời kế	とけい	Thời kế	Đồng hồ	N	
+N5	傘 tán	かさ	Tán	Cái ô	N	
+N5	鞄	かばん	Bạc	Cặp sách	N	
+N5	電話	でんわ	Điện thoại	Điện thoại	N	
+N5	携帯電話	けいたいでんわ	Huề đới	Điện thoại cầm tay	N	
+N5	机	つくえ	Kỷ	Bàn	N	
+N5	椅子	いす	Kỷ tử	Ghế	N	
+N5	窓	まど	Song	Cửa sổ	N	
+N5	英語	えいご	Anh ngữ	Tiếng Anh	N	
+N5	日本語	にほんご	Nhật bản ngữ	Tiếng Nhật	N	
+N5	違う	ちがう	Vi	Không phải	N	
+N5	お土産	おみやげ	Thổ sản	Quà (chơi xa)	N	
+N5	教室	きょうしつ	Giáo thất	Phòng học	N	
+N5	食堂	しょくどう	Thực đường	Nhà ăn	N	
+N5	事務所/　事務室	じむしょ	Sự vụ sở	Văn phòng	N	
+N5	会議室	かいぎしつ	Hội nghị thất	Phòng họp	N	
+N5	受付	うけつけ	Thụ phó	Phòng lễ tân	N	
+N5	部屋	へや	Bộ ốc	Phòng	N	
+N5	庭	にわ	Đình	Sân vườn	N	
+N5	階段	かいだん	Giai đoạn	Cầu thang	N	
+N5	「お」国	くに	Quốc	Đất nước	N	
+N5	会社	かいしゃ	Hội xã	Công ty	N	
+N5	家	うち	Gia	Nhà	N	
+N5	靴	くつ	Ngoa	Giày	N	
+N5	煙草	たばこ	Yên thảo	Thuốc lá	N	
+N5	売り場	うりば	Mại trường	Nơi bán	N	
+N5	自動販売機	じどうはんばいき	Tự động phiến mại cơ	Máy bán hàng tự động	N	
+N5	地下	ちか	Địa hạ	Tầng hầm	N	
+N5	―階	ーかい/がい	Giai	Tầng -	N	
+N5	何階	なんがい	Hà giai	Tầng mấy	N	
+N5	―円	えん	Viên	- yên	N	
+N5	幾ら	いくら	Kỉ	Bao nhiêu tiền	N	
+N5	百	ひゃく	Bách	Trăm	N	
+N5	千	せん	Thiên	Nghìn	N	
+N5	万	まん	Vạn	Vạn	N	
+N5	起きる	おきる	Khởi	Thức dậy	V	
+N5	寝る	ねる	Tẩm	Ngủ	V	
+N5	働く	はたらく	Động	Làm việc	V	
+N5	休む	やすむ	Hưu	Nghỉ	V	
+N5	勉強する	べんきょうする	Miễn cường	Học	V	
+N5	見学する	けんがくする	Kiến học	Kiến học	V	
+N5	終わる	おわる	Chung	Kết thúc	V	
+N5	銀行	ぎんこう	Ngân hàng	Ngân hàng	N	
+N5	郵便局	ゆうびんきょく	Bưu tiện cục	Bưu điện	N	
+N5	図書館	としょかん	Đồ thư quán	Thư viện	N	
+N5	美術館	びじゅつかん	Mỹ thuật quán	Bảo tàng mỹ thuật	N	
+N5	今	いま	Kim	Bây giờ	N	
+N5	―時	じ	Thời	-giờ	N	
+N5	―分	ふん/ぶん	Phân	-phút	N	
+N5	何時	なんじ	Hà thời	Mấy giờ	N	
+N5	何分	なんぶん	Hà phân	Mấy phút	N	
+N5	午前	ごぜん	Ngọ tiền	Buổi sáng	N	
+N5	午後	ごご	Ngọ hậu	Buổi chiều	N	
+N5	朝	あさ	Triều	Sáng	N	
+N5	昼	ひる	Trú	Trưa	N	
+N5	晩　/　夜	ばん/よる	Vãn / dạ	Tối / đêm	N	
+N5	毎朝	まいあさ	Mỗi triều	Hàng sáng	N	
+N5	毎晩	まいばん	Mỗi vãn	Hàng tối	N	
+N5	毎日	まいにち	Mỗi nhật	Hàng ngày	N	
+N5	一昨日	おととい	Nhất tác minh	Hôm kia	N	
+N5	昨日	きのう		Hôm qua	N	
+N5	今日	きょう		Hôm nay	N	
+N5	明日	あした	Minh	Ngày mai	N	
+N5	明後日	あっさて	Minh hậu nhật	Ngày kia	N	
+N5	今朝	けさ	Kim triều	Sáng nay	N	
+N5	今晩	こんばん	Kim vãn	Tối nay	N	
+N5	昼休み	ひるやすみ	Trú hưu	Nghỉ trưa	N	
+N5	講義	こうぎ	Giảng nghĩa	Bài giảng	N	
+N5	日曜日	にちようび	Nhật diệu	Chủ nhật	N	
+N5	月曜日	けつようび	Nguyệt	Thứ 2	N	
+N5	火曜日	かようび	Hỏa	Thứ 3	N	
+N5	水曜日	すいようび	Thủy	Thứ 4	N	
+N5	木曜日	もくようび	Mộc	Thứ 5	N	
+N5	金曜日	きんようび	Kim	Thứ 6	N	
+N5	土曜日	どようび	Thổ	Thứ 7	N	
+N5	何曜日	なんようび		Thứ mấy	N	
+N5	番号	ばんごう	Phiên hiệu	Số	N	
+N5	何番	なんばん		Số mấy	N	
+N5	大変ですね	たいへんですね	Đại biến	Vất vả quá nhỉ.	N	
+N5	お願いします	おねがいします	Nguyện	Làm ơn...	N	
+N5	行く	いく	Hành	Đi	V	
+N5	来る	くる	Lai	Đến	V	
+N5	帰る	かえる	Quy	Về	V	
+N5	学校	がっこう	Học hiệu	Trường học	N	
+N5	小学校	しょうがっこう	Tiểu học hiệu	Trường cấp 1	N	
+N5	中学校	ちゅうがっこう	Trung học hiệu	Trường cấp 2	N	
+N5	高校	こうこう	Cao hiệu	Trường cấp 3	N	
+N5	市場	いちば	Thị trường	Chợ	N	
+N5	駅	えき	Dịch	Nhà ga	N	
+N5	工場	こうじょう	Công trường	Công trường	N	
+N5	企業	きぎょう	Xí nghiệp	Xí nghiệp	N	
+N5	～屋	～や	ốc	Hiệu, cửa hàng	N	
+N5	故郷	ふるさと/こきょう	Cố hương	Quê hương	N	
+N5	公園	こうえん	Công viên	Công viên	N	
+N5	空港	くうこう	Không cảng	Sân bay	N	
+N5	飛行機	ひこうき	Phi hành cơ	Máy bay	N	
+N5	船	ふね	Thuyền	Thuyền	N	
+N5	電車	でんしゃ	Điện xa	Tàu điện	N	
+N5	新幹線	しんかんせん	Tân cán tuyến	Tàu siêu tốc	N	
+N5	地下鉄	ちかてつ	Địa hạ thiết	Tàu điện ngầm	N	
+N5	普通	ふつう	Phổ thông	Tàu thường	N	
+N5	急行	きゅうこう	Cấp hành	Tàu nhanh	N	
+N5	特急	とっきゅう	Đặc cấp	Tàu tốc hành	N	
+N5	自転車	じてんしゃ	Tự chuyển xa	Xe đạp	N	
+N5	歩いて	あるいて	Bộ	Đi bộ	N	
+N5	人	ひと	Nhân	Người	N	
+N5	友達	ともだち	Hữu đạt	Bạn bè	N	
+N5	恋人	こいびと	Luyến	Người yêu	N	
+N5	彼	かれ	Bỉ	Anh ấy	N	
+N5	彼女	かのじょ	Bỉ nữ	Cô ấy	N	
+N5	家族	かぞく	Gia tộc	Gia đình	N	
+N5	一人で	ひとりで		Một mình	N	
+N5	先週/先月/去年		Chu, nguyệt, niên	Tuần/Tháng/Năm trước	N	
+N5	今週/今月/今年			Tuần/Tháng/Năm nay	N	
+N5	来週/来月/来年			Tuần/Tháng/Năm sau	N	
+N5	週末	しゅうまつ	Chu mạt	Cuối tuần	N	
+N5	誕生日	たんじょうび	Đản sinh nhật	Ngày sinh nhật	N	
+N5	～番線	～ばんせん	Phiên tuyến	Chuyến số -	N	
+N5	次の	つぎの	Thứ	Tiếp theo	N	
+N5	食べる	たべる	Thực	Ăn	V	
+N5	飲む	のむ	Ẩm	Uống	V	
+N5	吸う	すう	Hấp	Hút	V	
+N5	見る	みる	Kiến	Xem, nhìn	V	
+N5	聞く	きく	Văn	Nghe, hỏi	V	
+N5	書く	かく	Thư	Viết, vẽ	V	
+N5	読む	よむ	Độc	Đọc	V	
+N5	買う	かう	Mãi	Mua	V	
+N5	撮る	とる	Toát	Chụp	V	
+N5	会う	あう	Hội	Gặp	V	
+N5	実習する	じっしゅうする	Thực tập	Thực hành	V	
+N5	ご飯	ごはん	Phạm	Cơm, bữa ăn	N	
+N5	朝ご飯	あさごはん	triều phạm	Cơm sáng	N	
+N5	昼ご飯	ひるごはん	trú phạm	Cơm trưa	N	
+N5	晩ご飯	ばんごはん	văn phạm	Cơm tối	N	
+N5	卵	たまご	Noãn	Trứng	N	
+N5	煙草	たばこ	Yên thảo	Thuốc lá	N	
+N5	肉	にく	Nhục	Thịt	N	
+N5	魚	さかな	Ngư	Cá	N	
+N5	果物	くだもの	Quả vật	Hoa quả	N	
+N5	水	みず	Thủy	Nước	N	
+N5	お茶	おちゃ	Trà	Trà	N	
+N5	紅茶	こうちゃ	Hồng trà	Trà đen	N	
+N5	牛乳　/　ミルク	ぎゅうにゅう	Ngưu nhũ	Sữa bò	N	
+N5	「お」酒	おさけ	Tửu	Rượu sake	N	
+N5	映画	えいが	Ánh họa	phim	N	
+N5	写真	しゃしん	Tả chân	Ảnh	N	
+N5	店	みせ	Điếm	Cửa hàng	N	
+N5	宿題	しゅくだい	Túc đề	Bài tập	N	
+N5	一緒に	いっしょに	Tự	Cùng nhau	N	
+N5	時々	ときどき	thời	Thỉnh thoảng	N	
+N5	分かった	わかった	phân	Tôi hiểu rồi, được rồi	N	
+N5	何ですか	なんですか	hà	Gì vậy, cái gì vậy	N	
+N5	じゃ、また明日	じゃ、またあした	minh nhật	Hẹn gặp lại ngày mai	N	
+N5	切る	きる	Thiết	Cắt	V	
+N5	送る	おくる	Tống	Gửi	V	
+N5	上げる	あげる	Thượng	Cho, biếu, tặng	V	
+N5	貰う	もらう	Thế	Nhận	V	
+N5	貸す	かす	Thải	Cho mượn/thuê	V	
+N5	借りる	かりる	Tá	Mượn, thuê	V	
+N5	教える	おしえる	Giáo	Dạy, chỉ bảo	V	
+N5	習う	ならう	Tập	Học (từ ai)	V	
+N5	修理する	しゅうりする	Tu lý	Sửa chữa	V	
+N5	手	て	Thủ	Tay	N	
+N5	箸	はし	Trứ	Đũa	N	
+N5	鋏	はさみ	Kiệp	Cái kéo	N	
+N5	消しゴム	けしゴム	Tiêu	Cục tẩy	N	
+N5	お金	おかね	Kim	Tiền	N	
+N5	花	はな	Hoa	Hoa	N	
+N5	荷物	にもつ	Hạ vật	Hành lý	N	
+N5	切符	きっぷ	Thiết phù	Vé (tàu xe)	N	
+N5	切手	きって	Thiết thủ	Tem	N	
+N5	家族	かぞく	Gia tộc	Gia đình	N	
+N5	父	ちち	Phụ	Bố (m)	N	
+N5	お父さん	おとうさん	phụ	Bố (k)	N	
+N5	母	はは	Mẫu	Mẹ (m)	N	
+N5	お母さん	おかあさん	mẫu	Mẹ (k)	N	
+N5	兄	あに	Huynh	Anh trai (m)	N	
+N5	お兄さん	おにいさん	huynh	Anh trai (k)	N	
+N5	姉	あね	Tỉ	Chị gái (m)	N	
+N5	お姉さん	おねえさん	tỉ	Chị gái (k)	N	
+N5	弟	おとうと	Đệ	Em trai (m)	N	
+N5	弟さん	おとうとさん	đệ	Em trai (k)	N	
+N5	妹	いもうと	Muội	Em gái (m)	N	
+N5	妹さん	いもうとさん	muội	Em gái (k)	N	
+N5	家内　/　妻	かない/つま	Gia nội / Thê	Vợ (m)	N	
+N5	奥さん	おくさん	Áo	Vợ (k)	N	
+N5	主人　/　夫	しゅじん/おっと	Chủ nhân	Chồng (m)	N	
+N5	ご主人	ごしゅじん	Chủ nhân	Chồng (k)	N	
+N5	子供	こども	Tử cung	Con	N	
+N5	素敵ですね	すてきですね	Tố địch	Đẹp/tuyệt nhỉ	N	
+N5	旅行	りょこう	Lữ hành	Du lịch	A	
+N5	奇麗　（な）	きれい	Kì lệ	Xinh đẹp, sạch	A	
+N5	静か　（な）	しずか	Tĩnh	Yên tĩnh	A	
+N5	賑やか（な）	にぎやか	Chẩn	Náo nhiệt	A	
+N5	有名　（な）	ゆうめい	Hữu danh	Nổi tiếng	A	
+N5	親切　（な）	しんせつ	Thân thiết	Thân thiện	A	
+N5	元気　（な）	げんき	Nguyên khí	Khỏe mạnh	A	
+N5	暇　　（な）	ひま	Hạ	Rảnh rỗi	A	
+N5	便利　（な）	べんり	Tiện lợi	Tiện lợi	A	
+N5	素敵　（な）	すてき	Tố địch	Tuyệt vời	A	
+N5	大きい/大きな	おおきい	Đại	To	A	
+N5	小さい/小さな	ちいさい	Tiểu	Nhỏ	A	
+N5	新しい	あたらしい	Tân	Mới	A	
+N5	古い	ふるい	Cổ	Cũ	A	
+N5	良い	いい	Lương	Tốt	A	
+N5	悪い	わるい	Ác	Xấu	A	
+N5	暑い	あつい	Thử	Nóng (thời tiết)	A	
+N5	寒い	さむい	Hàn	Lạnh (thời tiết)	A	
+N5	冷たい	つめたい	Lãnh	Lạnh (người)	A	
+N5	難しい	むずかしい	Nan	Khó	A	
+N5	易しい	やさしい	Dị	Dễ	A	
+N5	高い	たかい	Cao	Cao, đắt	A	
+N5	安い	やすい	An	Rẻ	A	
+N5	低い	ひくい	Đê	Thấp (người)	A	
+N5	面白い	おもしろい	Diện bạch	Thú vị, hay	A	
+N5	美味しい	おいしい	Mĩ vị	Ngon	A	
+N5	忙しい	いそがしい	Mang	Bận rộn	A	
+N5	楽しい	たのしい	Lạc	Vui (bữa tiệc)	A	
+N5	白い	しろい	Bạch	Màu trắng	A	
+N5	黒い	くろい	Hắc	Màu đen	A	
+N5	赤い	あかい	Xích	Màu đỏ	A	
+N5	青い	あおい	Thanh	Màu xanh	A	
+N5	桜	さくら	Anh	Hoa anh đào	N	
+N5	富士山	ふじさん	Phú sĩ sơn	Núi Phú Sĩ	N	
+N5	山	やま	Sơn	Núi	N	
+N5	町	まち	Đinh	Phố, thị trấn	N	
+N5	食べ物	たべもの	Thực vật	Đồ ăn	N	
+N5	飲み物	のみもの	Ẩm vật	Đồ uống	N	
+N5	所	ところ	Sở	Nơi, chỗ	N	
+N5	寮	りょう	Liêu	Ký túc xá	N	
+N5	生活	せいかつ	Sinh hoạt	Cuộc sống	N	
+N5	「お」仕事	おしごと	Sĩ sự	Công việc	N	
+N5	大変	たいへん	Đại biến	Vô cùng, vất vả	N	
+N5	暫くですね	しばらくですね	Tạm	Lâu rồi mới gặp nhỉ	N	
+N5	お久しぶりですね	おひさしぶりですね	Cửu	Lâu lắm rồi mới gặp nhỉ	N	
+N5	いいえ、結構です	いいえ、けっこうです	Kết cấu	Không, tôi dùng đủ rồi	N	
+N5	分かる	わかる	Phân	Hiểu	V	
+N5	好き　（な）	すき	Hảo	Thích	A	
+N5	嫌い　（な）	きらい	Hiềm	Ghét	A	
+N5	上手　（な）	じょうず	Thượng thủ	Giỏi	A	
+N5	下手　（な）	へた	Hạ thủ	Kém	A	
+N5	料理	りょうり	Liệu lý	Món ăn	N	
+N5	豚肉	ぶたにく	Đồn  nhục	Thịt lợn	N	
+N5	鳥肉	とりにく	Điểu nhục	Thịt gà	N	
+N5	牛肉	ぎゅうにく	Ngưu nhục	Thịt bò	N	
+N5	野球	やきゅう	Dã cầu	Bóng chày	N	
+N5	音楽	おんがく	Âm nhạc	Âm nhạc	N	
+N5	歌	うた	Ca	Bài hát	N	
+N5	歌舞伎	かぶき	Ca vũ kĩ	Kịch Kabuki	N	
+N5	絵	え	Hội	Tranh	N	
+N5	字	じ	Tự	Chữ	N	
+N5	平仮名	ひらがな	Bình giả danh	Chữ mềm	N	
+N5	細かいお金	こまかいおかね	Tế	Tiền lẻ	N	
+N5	時間	じかん	Thời gian	Thời gian	N	
+N5	用事	ようじ	Dụng sự	Việc bận	N	
+N5	約束	やくそく	Ước thúc	Có hẹn, lời hứa	N	
+N5	よく			Hay, thường	N	
+N5	大体	だいたい	Đại thể	Đại khái	N	
+N5	沢山	たくさん	Trạch sơn	Nhiều	N	
+N5	少し	すこし	Thiểu	Một chút, một ít	N	
+N5	全然	ぜんぜん	Toàn nhiên	Hoàn toàn..không	N	
+N5	勿論	もちろん	Vật luận	Tất nhiên	N	
+N5	速く　/　早く	はやく	Tốc / Tảo	Nhanh, sớm	N	
+N5	病気	びょうき	Bệnh khí	Bị bệnh	N	
+N5	薬	くすり	Dược	Thuốc	N	
+N5	頭	あたま	Đầu	Đầu	N	
+N5	お腹	おなか	Phúc	Bụng	N	
+N5	痛い	いたい	Thống	Bị đau	N	
+N5	熱がある	ねつがある	Nhiệt	Bị sốt	N	
+N5	風邪を引く	かぜをひく	Phong tà	Bị cảm	N	
+N5	残念ですね	ざんねんですね	Tàn niệm	Tiếc nhỉ	N	
+N5	駄目ですか	だめですか	Đả mục	Không được à	N	
+N5	色々　（な）	いろいろ	Sắc	Nhiều loại	N	
+N5	男の人	おとこのひと	Nam	Người con trai	N	
+N5	女の人	おんなのひと	Nữ	Người con gái	N	
+N5	男の子	おとこのこ		Bé trai	N	
+N5	女の子	おんなのこ		Bé gái	N	
+N5	犬	いぬ	Khuyển	Con chó	N	
+N5	猫	ねこ	Miêu	Con mèo	N	
+N5	象	ぞう	Tượng	Con voi	N	
+N5	木	き	Mộc	Cây	N	
+N5	物	もの	Vật	Đồ vật	N	
+N5	電池	でんち	Điện trì	Pin	N	
+N5	冷蔵庫	れいぞうこ	Lãnh tàng khố	Tủ lạnh	N	
+N5	机	つくえ	Kỷ	Bàn làm việc	N	
+N5	棚	たな	Bằng	Ngăn, kệ	N	
+N5	公園	こうえん	Công viên	Công viên	N	
+N5	喫茶店	きっさてん	Khiết trà điếm	Quán nước giải khát	N	
+N5	乗り場	のりば	Thừa trường	Điểm lên xe	N	
+N5	県	けん	Huyện	Huyện	N	
+N5	上	うえ	Thượng	Trên	N	
+N5	下	した	Hạ	Dưới	N	
+N5	前	まえ	Tiền	Trước	N	
+N5	後ろ	うしろ	Hậu	Sau	N	
+N5	右	みぎ	Hữu	Phải	N	
+N5	左	ひだり	Tả	Trái	N	
+N5	中	なか	Trung	Trong	N	
+N5	外	そと	Ngoại	Ngoài	N	
+N5	隣	となり	Lân	Bên cạnh	N	
+N5	側	そば	Trắc	Bên cạnh	N	
+N5	横	よこ	Hoành	Bên cạnh	N	
+N5	近く	ちかく	Cận	Gần	N	
+N5	間	あいだ	Gian	Giữa	N	
+N5	真ん中	まんなか	Chân trung	Chính giữa	N	
+N5	向こう	むこう	Hướng	Đối diện, bên kia	N	
+N5	周り	まわり	Chu	Xung quanh	N	
+N5	一番	いちばん	Phiên	Nhất	N	
+N5	段目	だんめ	Đoạn mục	Ngăn thứ -	N	
+N5	地図	ちず	Địa đồ	Bản đồ	N	
+N5	大使館	たいしかん	Đại sứ quán	Đại sự quán	N	
+N5	奥	おく	Áo	Phía trong cùng	N	
+N5	葉書	はがき	Diệp thư	Bưu thiếp	N	
+N5	封筒	ふうとう	Phong đồng	Phong bì	N	
+N5	速達	そくたつ	Tốc đạt	Chuyển phát nhanh	N	
+N5	書留	かきとめ	Thư lưu	Gửi bảo đảm	N	
+N5	航空便	こうくうびん	Hàng không tiện	Đường bưu điện hàng không	N	
+N5	船便	ふなびん	Thuyền tiện	Bưu điện đường thủy	N	
+N5	両親	りょうしん	Lưỡng thân	Bố mẹ	N	
+N5	兄弟	きょうだい	Huynh đệ	Anh em	N	
+N5	外国	がいこく	Ngoại quốc	Nước ngoài	N	
+N5	一日	いちにち		1 ngày	N	
+N5	～時間	じかん	Thời gian	~ tiếng	N	
+N5	～週間	しゅうかん	Chu gian	~ tuần	N	
+N5	～ヶ月	かげつ	Nguyệt	~ tháng	N	
+N5	～年	ねん	Niên	~ năm	N	
+N5	全部で	ぜんぶで	Toàn bộ	Tổng cộng	N	
+N5	全部	ぜんぶ	toàn bộ	Toàn bộ, tất cả	N	
+N5	皆	みんな	Giai	Tất cả mọi người	N	
+N5	簡単　（な）	かんたん	Giản đơn	Đơn giản	A	
+N5	近い	ちかい	Cận	Gần	A	
+N5	遠い	とおい	Viễn	Xa	A	
+N5	早い　/　速い	はやい	Tảo / tốc	Sớm, nhanh	A	
+N5	遅い	おそい	Trì	Chậm, muộn	A	
+N5	多い	おおい	Đa	Nhiều, đông	A	
+N5	少ない	すくない	Thiểu	Ít, vắng	A	
+N5	暖かい	あたたかい	Noãn	Ấm áp	A	
+N5	涼しい	すずしい	Lượng	Mát mẻ	A	
+N5	甘い	あまい	Cam	Ngọt	A	
+N5	辛い	からい	Tân	Cay	A	
+N5	重い	おもい	Trọng	Nặng	A	
+N5	軽い	かるい	Khinh	Nhẹ	A	
+N5	若い	わかい	Nhược, nhã	Trẻ	A	
+N5	季節	きせつ	Quý tiết	Mùa	N	
+N5	春	はる	Xuân	Xuân	N	
+N5	夏	なつ	Hạ	Hạ	N	
+N5	秋	あき	Thu	Thu	N	
+N5	冬	ふゆ	Đông	Đông	N	
+N5	天気	てんき	Thiên khí	Thời tiết	N	
+N5	雨	あめ	Vũ	Mưa	N	
+N5	曇り	くもり	Đàm	Mây mù	N	
+N5	空港	くうこう	Không cảng	Sân bay	N	
+N5	海	うみ	Hải	Biển	N	
+N5	世界	せかい	Thế giới	Thế giới	N	
+N5	「お」祭り	おまつり	Tế	Lễ hội	N	
+N5	試験	しけん	Thí nghiệm	Kỳ thi	N	
+N5	遊ぶ	あそぶ	Du	Chơi	V	
+N5	泳ぐ	およぐ	Vịnh	Bơi	V	
+N5	迎える	むかえる	Nghênh	Đón	V	
+N5	変える	かえる	Biến	Đổi	V	
+N5	疲れる	つかれる	Bì	Mệt	V	
+N5	出す	だす	Xuất	Lấy ra, cho ra	V	
+N5	入る	はいる	Nhập	Vào, đi vào	V	
+N5	出る	でる		Ra, đi ra	V	
+N5	見物する	けんぶつする	Kiến vật	Thăm quan	V	
+N5	見学する	けんがくする	Kiến học	Kiến học, dự giờ	V	
+N5	結婚する	けっこんする	Kết hôn	Kết hôn	V	
+N5	買い物する	かいものする	Mãi vật	Mua sắm	V	
+N5	食事する	しょくじする	Thực sự	Dùng bữa	V	
+N5	散歩する	さんぽする	Tản bộ	Đi dạo	V	
+N5	欲しい	ほしい	Dục	Muốn	A	
+N5	寂しい	さびしい	Tịch	Buồn	A	
+N5	広い	ひろい	Quảng	Rộng	A	
+N5	狭い	せまい	Hiệp	Hẹp	A	
+N5	市役所	しやくしょ	Thị dịch sở	Chính quyền thành phố	N	
+N5	川	かわ	Xuyên	Sông	N	
+N5	経済	けいざい	Kinh tế	Kinh tế	N	
+N5	美術	びじゅつ	Mĩ thuật	Mỹ thuật	N	
+N5	釣りをする	つりをする	Điếu	Câu cá	V	
+N5	会議をする	かいぎをする	Hội nghị	Họp	V	
+N5	登録をする	とうろくをする	Đăng lục	Đăng kí	V	
+N5	何か	なにか	hà	Cái gì đó	N	
+N5	お腹が空いた	おなかがすいた	Phúc, không	Tôi đói	N	
+N5	お腹が一杯だ	おなかがいっぱい	Phúc, bôi	Tôi no rồi	N	
+N5	喉が乾いた	のどがかわいた	Hầu, can	Tôi khát nước	N	
+N5	ご注文は	ごちゅうもんは	Chú văn	Quý khách gọi món gì	N	
+N5	定食	ていしょく	Định thực	Cơm suất	N	
+N5	少々お待ち下さい	しょうしょうおまちください	Thiểu, đãi	Xin chờ một chút	N	
+N5	別々に	べつべつに	Biệt	Tính/làm riêng ra	N	
+N5	付ける	つける	Phó	Bật	V	
+N5	消す	けす	Tiêu	Tắt, xóa	V	
+N5	開ける	あける	Khai	Mở	V	
+N5	閉める	しめる	Bế	Đóng, đậy	V	
+N5	急ぐ	いそぐ	Cấp	Vội vàng	V	
+N5	持つ	もつ	Trì	Cầm, mang	V	
+N5	待つ	まつ	Đãi	Chờ, đợi	V	
+N5	止める	とめる	Chỉ	Dừng, đỗ	V	
+N5	曲がる	まがる	Khúc	Rẽ	V	
+N5	信号を右へ曲がる	しんごうをみぎへまがる	Tín hiệu	Rẽ sang phải ở chỗ có đèn giao thông	V	
+N5	覚える	おぼえる	Giác	Nhớ, thuộc lòng	V	
+N5	思い出す	おもいだす	Tư	Nhớ nhung	V	
+N5	取る	とる	Thủ	Lấy	V	
+N5	手伝う	てつだう	Thủ truyền	Giúp đỡ	V	
+N5	呼ぶ	よぶ	Hô	Gọi	V	
+N5	話す	はなす	Thoại	Nói chuyện	V	
+N5	見せる	みせる	Kiến	Cho xem/nhìn	V	
+N5	住所を教える	じゅうしょをおしえる	Trú sở	Cho địa chỉ	V	
+N5	始める	はじめる	Thủy	Bắt đầu	V	
+N5	降る	ふる	Hàng(giáng)	Rơi	V	
+N5	名前	なまえ	Danh tiền	Tên	N	
+N5	住所	じゅうしょ	Trú sở	Địa chỉ	N	
+N5	塩	しお	Diêm	Muối	N	
+N5	砂糖	さとう	Sa đường	Đường	N	
+N5	読み方	よみかた	Độc phương	Cách đọc	N	
+N5	ゆっくり			Chậm, từ từ	N	
+N5	すぐ			Ngay lập tức, ngay	N	
+N5	また			Lại, nữa	N	
+N5	後で	あとで	Hậu	Sau, để sau	N	
+N5	もう少し	もうすこし		Thêm một chút nữa	N	
+N5	お釣	おつり	Điếu	Tiền thừa trả lại	N	
+N5	真っ直ぐ	まっすぐ	Chân trực	(đi) Thẳng	N	
+N5	言葉	ことば	Ngôn diệp	Từ vựng	N	
+N5	立つ	たつ	Lập	Đứng	V	
+N5	座る	すわる	Tọa	Ngồi	V	
+N5	使う	つかう	Sử	Sử dụng	V	
+N5	作る	つくる	Tác	Chế tạo, chế biến	V	
+N5	置く	おく	Trí	Đặt, để	V	
+N5	起きる	おきる	Khởi	Thức dậy	V	
+N5	売る	うる	Mại	Bán	V	
+N5	研究する	けんきゅうする	Nghiên cứu	Nghiên cứu	V	
+N5	知る	しる	Tri(trí)	Biết	V	
+N5	住む	すむ	Trú	Sống	V	
+N5	住んでいる	すんでいる	trú	Đang sống ở	V	
+N5	持っている	しっている	Trì	Có, sở hữu	V	
+N5	禁煙	きんえん	Cấm yên	Cấm hút thuốc	N	
+N5	石鹸	せっけん	thạch kiềm	Xà phòng	N	
+N5	独身	どくしん	Độc thân	Độc thân	N	
+N5	資料	しりょう	Tư liệu	Tài liệu	N	
+N5	時刻表	じこくひょう	Thời khắc biểu	Thời gian tàu chạy	N	
+N5	服	ふく	Phục	Quần áo	N	
+N5	製品	せいひん	Chế phẩm	Sản phẩm	N	
+N5	歯医者	はいしゃ	Xỉ y giả	Bác sĩ nha khoa	N	
+N5	床屋	とこや	Sàng ốc	Hiệu cắt tóc nam	N	
+N5	特に	とくに	Đặc	Đặc biệt là	N	
+N5	思い出す	おもいだす	Tư	Nhớ nhung	N	
+N5	ご家族	ごかぞく	Gia tộc	Gia đình (k)	N	
+N5	高校	こうこう	Cao hiệu	Trường cấp 3	V	
+N5	歩く	あるく	Bộ	Đi bộ	V	
+N5	乗る	のる	Thừa	Lên	V	
+N5	降りる	おりる	Hàng(giáng)	Xuống	V	
+N5	乗り換える	のりかえる	Thừa hoán	Chuyển xe	V	
+N5	浴びる	あびる	Dục	Tắm	V	
+N5	入れる	いれる	Nhập	Cho vào	V	
+N5	出す	だす		Lấy ra	V	
+N5	辞める	やめる	Từ	Bỏ, thôi	V	
+N5	押す	おす	Áp	ấn, đẩy, ép	V	
+N5	払う	はらう	Phất	Trả (tiền)	V	
+N5	お金を下ろす	おかねをおろす		Rút tiền	V	
+N5	長い	ながい	Trường	Dài	A	
+N5	短い	みじかい	Đoản	Ngắn	A	
+N5	明るい	あかるい	Minh	Sáng sủa	A	
+N5	暗い	くらい	Ám	Tối	A	
+N5	背が高い	せがたかい	Bối cao	Người cao	A	
+N5	背が低い	せがひくい	bối Đê	Người thấp	A	
+N5	頭が良い	あたまがいい	Đầu lương	Thông minh	A	
+N5	体	からだ	Thể	Cơ thể	N	
+N5	鼻	はな	Tị	Mũi	N	
+N5	髪	かみ	Phát	Tóc	N	
+N5	顔	かお	Nhan	Khuôn mặt	N	
+N5	目	め	Mục	Mắt	N	
+N5	耳	みみ	Nhĩ	Tai	N	
+N5	口	くち	Khẩu	Miệng	N	
+N5	歯	は	Xỉ	Răng	N	
+N5	お腹	おなか	Phúc	Bụng	N	
+N5	足	あし	Túc	Chân	N	
+N5	緑	みどり	Lục	Màu xanh lá cây, cây cỏ	N	
+N5	「お」寺	おてら	Tự	Chùa	N	
+N5	神社	じんじゃ	Thần xã	Đền	N	
+N5	～番	ばん		Số ~	N	
+N5	お引き出しますか	おひきだしますか	Dẫn xuất	Bạn rút tiền có phải không	N	
+N5	まず			Trước tiên	N	
+N5	暗証番号	あんしょうばんごう	Ám chứng phiên hiệu	Mã số cá nhân	N	
+N5	次に	つぎに	Thứ	Tiếp theo, sau đó	N	
+N5	金額	きんがく	Kim ngạch	Số tiền	N	
+N5	確認	かくにん	Xác nhận	Xác nhận, kiểm tra	N	
+N5	忘れる	わすれる	Vong	Quên	V	
+N5	無くす	なくす	Vô	Làm mất	V	
+N5	返す	かえす	Phản	Trả lại	V	
+N5	出かける	でかける		Đi ra ngoài	V	
+N5	脱ぐ	ぬぐ	Thoát	Cởi ra	V	
+N5	持って行く	もっていく	Trì hành	Mang đi	V	
+N5	持って来る	もってくる	Trì lai	Mang đến	V	
+N5	心配する	しんぱいする	Tâm phối	Lo lắng	V	
+N5	残業する	ざんぎょうする	Tàn nghiệp	Làm thêm giờ	V	
+N5	出張する	しゅっちょうする	Xuất trường	Đi công tác	V	
+N5	飲む	のむ	Ẩm	Uống	V	
+N5	お風呂に入る	おふろにはいる	Phong lữ	Đi tắm	V	
+N5	気を付ける	きをつける	Khí	Chú ý, cẩn thận	V	
+N5	入れる	いれる	Nhập	Cho vào	V	
+N5	出す	だす		Lấy ra	V	
+N5	触る	さわる	Xúc	Sờ, chạm	V	
+N5	食事を作る	しょくじをつくる	Thực sự tác	Nấu ăn	V	
+N5	大切　（な）	たいせつ	Đại thiết	Quan trọng	A	
+N5	大丈夫（な）	だいじょうぶ	Đại trượng phu	Không vấn đề gì	A	
+N5	危ない	あぶない	Nguy	Nguy hiểm	A	
+N5	凄い	すごい	Thê	Xuất sắc, khủng khiếp	A	
+N5	問題	もんだい	Vấn đề	Vấn đề	N	
+N5	答え	こたえ	Đáp	Câu trả lời	N	
+N5	「健康」保険証	けんこう	Kiện khang	Thẻ bảo hiểm (sức khỏe)	N	
+N5	保険証	ほけんしょう	BẢO HIỂM CHỨNG	Thẻ bảo hiểm (y tế)	N	
+N5	薬	くすり	Dược	Thuốc	N	
+N5	お風呂	おふろ	Phong lữ	Nhà tắm	N	
+N5	上着	うわぎ	Thượng trước	Áo khoác	N	
+N5	下着	したぎ	Hạ trước	Quần áo lót	N	
+N5	先生	せんせい	Tiên sinh	Bác sĩ, giáo viên	N	
+N5	許可	きょか	Hứa khả	Sự cho phép	N	
+N5	評価	ひょうか	Bình giá	Đánh giá	N	
+N5	喉が痛いだ	のどがいたいだ	Hầu thống	Tôi bị đau họng	N	
+N5	お大事に	おだいじに	Đại sự	Anh giữ gìn sức khỏe nhé (ốm)	N	
+N5	出来る	できる	Xuất lai	Có thể	V	
+N5	洗う	あらう	Tẩy	Rửa, giặt	V	
+N5	引く	ひく	Dẫn	Chơi (nhạc cụ)	V	
+N5	歌う	うたう	Ca	Hát	V	
+N5	集める	あつめる	Tập	Tập trung lại	V	
+N5	捨てる	すてる	Xả	Vứt đi	V	
+N5	運転する	うんてんする	Vận chuyển	Lái xe	V	
+N5	予約する	よやくする	Dự ước	Đặt trước	V	
+N5	直す	なおす	Trực	Sửa	V	
+N5	練習する	れんしゅうする	Luyện tập	Luyện tập	V	
+N5	始める	はじめる	Thủy	Bắt đầu	V	
+N5	故障	こしょう	Cố chướng	Hỏng	N	
+N5	趣味	しゅみ	Thú vị	Sở thích	N	
+N5	もっと 練習しないと	もっとれんしゅうしないと		Tôi còn phải luyện tập nhiều hơn nữa	N	
+N5	国際	こくさい	Quốc tế	Quốc tế	N	
+N5	現金	げんきん	Hiện kim	Tiền mặt	N	
+N5	日記	にっき	Nhật kí	Nhật kí	N	
+N5	「お」祈り	おいのり	Kì	Lời cầu nguyện	N	
+N5	課長	かちょう	Khóa trường	Trưởng nhóm	N	
+N5	部長	ぶちょう	Bộ trường	Trưởng phòng	N	
+N5	社長	しゃちょう	Xã trường	Giám đốc	N	
+N5	動物	どうぶつ	Động vật	Động vật	N	
+N5	馬	うま	Mã	Con ngựa	N	
+N5	なかなか			Mãi mà…không	N	
+N5	牧場	ぼくじょ	Mục trường	Đồng cỏ, trại chăn nuôi	N	
+N5	本当ですか	ほんとうですか	Bản đương	Thật thế à	N	
+N5	是非	ぜひ	Thị phi	Nhất định	N	
+N5	自分で	じぶんで	Tự phân	Tự mình	N	
+N5	登る	のぼる	Đăng	Leo	V	
+N5	泊まる	とまる	Bạc	Trọ, nghỉ lại	V	
+N5	掃除する	そうじする	Tảo trừ	Dọn dẹp, lau chùi	V	
+N5	洗濯する	せんたくする	Tẩy trạc	Giặt giũ	V	
+N5	なる			Trở nên, trở thành	V	
+N5	眠い	ねむい	Miên	Buồn ngủ	A	
+N5	強い	つよい	Cường	Mạnh mẽ	A	
+N5	弱い	よわい	Nhược	Yếu	A	
+N5	調子が良い	ちょうしがいい	Điều tử	Tình trạng tốt	A	
+N5	調子が悪い	ちょうしがわるい	điều tử ác	Tình trạng xấu	A	
+N5	相撲	すもう	Tướng bạc	Môn võ Sumo	N	
+N5	一度	いちど	Độ	Một lần	N	
+N5	一度も	いちども	độ	Một lần cũng chưa	N	
+N5	段々	だんだん	Đoạn	Dần dần	N	
+N5	もう直ぐ	もうすぐ	trực	Chuẩn bị	N	
+N5	お陰様で	おかげさまで	Âm dạng	Nhờ trời, cảm ơn	N	
+N5	乾杯	かんぱい	Can bôi	Cạn chén, cạn ly	N	
+N5	実は	じつは	Thực	Thực ra thì	N	
+N5	何回も	なんかいも	hà Hồi	Nhiều lần	N	
+N5	しかし			Nhưng mà	N	
+N5	無理　（な）	むり	Vô lý	Vô lý	A	
+N5	体に良い	からだにいい	Thể lương	Tốt cho cơ thể	A	
+N5	要る	いる	Yếu	Cần thiết	V	
+N5	調べる	しらべる	Điều	Điều tra, kiểm tra	V	
+N5	電話する	でんわする	Điện thoại	Gọi điện thoại	V	
+N5	僕	ぼく	Phó	Tôi, tớ (khiêm tốn)	N	
+N5	君	きみ	Quân	Bạn (thân mật)	N	
+N5	物価　/　値段	ぶっか/ねだん	Vật giá / Trị đoạn	Giá cả	N	
+N5	着物	きもの	Trước vật	Áo Kimono	N	
+N5	始め	はじめ	Thủy	Sự bắt đầu	N	
+N5	終わり	おわり	Chung	Sự kết thúc	N	
+N5	この間	このあいだ	Gian	Hôm nọ	N	
+N5	皆で	みなで	Giai	Tất cả mọi người	N	
+N5	～けど			Nhưng ~	N	
+N5	場所	ばしょ	Trường sở	Địa điểm	N	
+N5	よかったら			Nếu mà được thì	N	
+N5	思う	おもう	Tư	Nghĩ rằng	V	
+N5	言う	いう	Ngôn	Nói	V	
+N5	足りる	たりる	Túc	Đủ	V	
+N5	勝つ	かつ	Thắng	Thắng	V	
+N5	負ける	まける	Phụ	Thua	V	
+N5	役に立つ	やくにたつ	Dịch lập	Có ích	V	
+N5	動く	うごく	Động	Chuyển động	V	
+N5	無駄　（な）	むだ	Vô đả	Lãng phí, vô ích	N	
+N5	不便	ふべん	Bất tiện	Bất tiện	N	
+N5	同じ	おなじ	Đồng	Giống nhau	N	
+N5	首相	しゅしょう	Thủ tướng	Thủ tướng	N	
+N5	大統領	だいとうりょう	Đại thống lãnh	Tổng thống	N	
+N5	政治	せいじ	Chính trị	Chính trị	N	
+N5	試合	しあい	Thí hợp	Trận đấu	N	
+N5	意見	いけん	Ý kiến	Ý kiến	N	
+N5	お話	おはなし	Thoại	Câu chuyện	N	
+N5	交通	こうつう	Giao thông	Giao thong	N	
+N5	最近	さいきん	Tối cận	Gần đây	N	
+N5	多分	たぶん	Đa phân	Có lẽ	N	
+N5	屹度	きっと	ngật độ	Chắc là	N	
+N5	本当に	ほんとうに	Bản đương	Quả đúng là	N	
+N5	そんなに～			Không…đến như thế	N	
+N5	～に　ついて			Về ~	N	
+N5	仕方がない	しかたがない	Sĩ phương	Không có cách nào khác, đành vậy	N	
+N5	研修旅行	けんしゅうりょこう	Nghiên tu lữ hành	Du lịch tu nghiệp	N	
+N5	質問	しつもん	Chất vấn	Câu hỏi	N	
+N5	技術	ぎじゅつ	Kĩ thuật	Kỹ thuật	N	
+N5	他の	ほかの	Tha	Ngoài ra	N	
+N5	けれども			Nhưng mà ~	N	Lịch sự của が
+N5	見ないと	みないと		Nếu mà không xem thì ~	N	
+N5	かぐや姫	かぐやひめ	Cơ	Công chúa Kaguya	N	
+N5	夢	ゆめ	Mộng	Giấc mơ	N	
+N5	地球	ちきゅう	Địa cầu	Trái đất	N	
+N5	天才	てんさい	Thiên tài	Thiên tài	N	
+N5	放送	ほうそう	Phỏng tống	Phát sóng	N	
+N5	天神祭	てんじんまつり	Thiên thần tế	Lễ hội Tenjin	N	
+N5	着る	きる	Trước	Mặc	V	
+N5	履く	はく	Lí	Đi, mặc (dưới)	V	
+N5	被る	かぶる	Bị	Đội	V	
+N5	帽子を被る	ぼうしをかぶる	Mạo tử bị	Đội mũ	V	
+N5	掛ける	かける	Quải	Đeo	V	
+N5	眼鏡を掛ける	めがねをかける	Nhãn kính	Đeo kính	V	
+N5	生まれる	うまれる		Được sinh ra	V	
+N5	部品	ぶひん	Bộ phẩm	Linh kiện	N	
+N5	家賃	やちん	Gia nhẫm	Tiền thuê nhà	N	
+N5	和室	わしつ	Hòa thất	Phòng kiểu Nhật	N	
+N5	押入れ	おしいれ	Áp nhập	Nơi để chăn gối	N	
+N5	布団	ふとん	Bố đoàn	Chăn, đệm	N	
+N5	聞く	きく	Văn	Hỏi	V	
+N5	回す	まわす	Hồi	Xoay, vặn	V	
+N5	引く	ひく	Dẫn	Kéo	V	
+N5	お釣が出る	おつりがでる	Điều	Tiền thừa chạy ra	V	
+N5	動く	うごく	Động	Chuyển động,chạy	V	
+N5	道を歩く	みちをあるく	Đạo bộ	Đi bộ trên đường	V	
+N5	渡る	わたる	Độ	Đi qua	V	
+N5	橋を渡る	はしをわたる	Kiều độ	Đi qua cầu	V	
+N5	引っ越しする	ひっこしする	Dẫn việt	Chuyển nhà	V	
+N5	調節する	ちょうせつする	Điều tiết	Điều chỉnh	V	
+N5	困る	こまる	Khốn	Khó khan	V	
+N5	頑張る	がんばる	Ngoan trương	Cố gắng	V	
+N5	悲しい	かなしい	Bi	Đau buồn	A	
+N5	寂しい	さびしい	Tịch	Buồn	A	
+N5	嬉しい	うれしい	Hi	Vui mừng	A	
+N5	意味	いみ	Ý vị	Ý nghĩa	N	
+N5	困ったな	こまったな		Khó khăn rồi đây	b	
+N5	音	おと	Âm	Tiếng, âm thanh	N	
+N5	抓み	つまみ	Trảo	Núm xoay	N	
+N5	角	かど	Giác	Góc phố	N	
+N5	交差点	こうさてん	Giao soa điểm	Ngã tư	N	
+N5	駐車場	ちゅうしゃじょう	Trú xa trường	Bãi đỗ xe	N	
+N5	～目	め	Mục	Thứ ~ (số thứ tự)	N	
+N5	お正月	おしょうがつ	Chính nguyệt	Tết	N	
+N5	建物	たてもの	Kiến vật	Tòa nhà cao tầng	N	
+N5	呉れる	くれる	Ngô	Cho	V	
+N5	連れて行く	つれていく	Liên hành	Dẫn đi	V	
+N5	連れて来る	つれてくる	liên lai	Dẫn đến	V	
+N5	送る	おくる	Tống	Tiến, đưa, gửi	V	
+N5	人を送る	ひとをおくる	nhân tống	Tiễn ai, đưa ai	V	
+N5	紹介する	しょうかいする	Thiệu giới	Giới thiệu	V	
+N5	案内する	あんないする	Án nội	Hướng dẫn	V	
+N5	説明する	せつめいする	Thuyết minh	Giải thích	V	
+N5	入れる	いれる	Nhập	Cho vào, pha	V	
+N5	お祖父さん	おじいさん	Tổ phụ	Ông	N	
+N5	お祖母さん	おばあさん	Tổ mẫu	Bà	N	
+N5	準備	じゅんび	Chuẩn bị	Chuẩn bị	N	
+N5	お菓子	おかし	Quả tử	Kẹo, bánh kẹo	N	
+N5	人形	にんぎょう	Nhân hình	Búp bê	N	
+N5	大阪城	おおさかじょう	Đại phản thành	Thành Osaka	N	
+N5	他に	ほかに	Tha	Ngoài ra, khác	N	
+N5	お弁当	おべんとう	Biện đương	Cơm hộp	N	
+N5	考える	かんがえる	Khảo	Nghĩ	V	
+N5	着く	つく	Trước	Đến nơi, tơi nơi	V	
+N5	駅に着く	えきにつく	Dịch	Đến nhà ga	V	
+N5	留学する	りゅうがくする	Lưu học	Du học	V	
+N5	年を取る	としをとる	Niên thủ	Già, có tuổi	V	
+N5	続ける	つづける	Tục	Tiếp tục	V	
+N5	片付ける	かたづける	Phiến phó	Dọn dẹp	V	
+N5	間違い	まちがい	Gian vi	Nhầm, sai	A	
+N5	道具	どうぐ	Đạo cụ	Dụng cụ	N	
+N5	一般研修	いっぱんけんしゅう	Nhất ban nghiên tu	Tu nghiệp phổ thông	N	
+N5	世界	せかい	Thế giới	Thế giới	N	
+N5	困ったこと	こまったこと	Khốn	Việc khó khăn	N	
+N5	田舎	いなか	Điền xá	Quê hương, nông thôn	N	
+N5	億	おく	Ức	Một trăm triệu	N	
+N5	転勤する	てんきんする	Chuyển cần	Chuyển chỗ làm	N	
+N5	～のこと			Những chuyện  về	N	
+N5	色々お世話になりました	いろいろおせわになりました	Sắc thế thoại	Cảm ơn..đã giúp trong thời gian qua	N	
+N5	どうぞお元気で	どうぞおげんきで	Nguyên khí	Xin bảo trọng, giữ gìn sức khỏe nhé	N	
+N4	診る	みる	Chẩn	Xem, khám bệnh	V	
+N4	探す、捜す	さがす	Thám, sưu	Tìm, tìm kiếm	V	
+N4	遅れる	おくれる	Trì	Chậm, muộn	V	
+N4	間に合う	まにあう	Gian hợp	Kịp	V	
+N4	やる			Làm	V	
+N4	参加する	さんかする	Tham gia	Tham gia, dự	V	
+N4	申し込む	もうしこむ	Thân nhập	Đăng kí	A	
+N4	都合が良い	つごうがいい	Đô hợp lương	Có time	A	
+N4	都合が悪い	つごうがわるい	Đô hợp ác	Không có time	A	
+N4	気分が良い	きぶんがいい	Khí phân lương	Cảm thấy  tốt	A	
+N4	気分が悪い	きぶんがわるい	Khí phân ác	Cảm thấy không tốt	A	
+N4	新聞社	しんぶんしゃ	Tân văn xã	Tòa soạn báo	N	
+N4	柔道	じゅうどう	Nhu đạo	Môn nhu đạo	N	
+N4	運動会	うんどうかい	vận động  hội	Hội thi thể thao	N	
+N4	場所	ばしょ	Trường sở	Địa điểm	N	
+N4	～弁	べん	Biện, biền	Giọng, tiếng ~	N	
+N4	今度	こんど	Kim độ	Lần tới	N	
+N4	随分	ずいぶん	tùy phân	Khá, tương đối cực độ vô cùng	N	
+N4	直接	ちょくせつ	Trực tiếp	Trực tiếp	N	
+N4	片付く	かたづく	Phiến phó	Được dọn dẹp gọn gàng	V	
+N4	塵	ごみ	trần	Rác	N	
+N4	出す	だす	Xuất	Đổ, để (rác)	V	
+N4	燃える	もえる	Nhiên	Cháy được đốt đun nấu	V	
+N4	月・水・金	げつ。すい。きん	Nguyệt thủy kim	HAI TƯ SÁU(NGAY ĐỔ RÁC)	N	
+N4	置き場	おきば	Trí trường	Nơi để kho vựa tủ	N	
+N4	横	よこ	Hoành	Bên cạnh	N	
+N4	瓶	びん	Bình	Cái chai	N	
+N4	缶	かん	Hẫu/phữu	Cái lon	N	
+N4	「お」湯	おゆ	Thang	Nước nóng	N	
+N4	連絡する	れんらくする	Liên lạc	Liên lạc	V	
+N4	困ったなあ	こまったなあ	Khốn	Làm thế nào đây!	N	
+N4	電子メール	でんしメール	Điện	Thư điện tử	N	
+N4	宇宙	うちゅう	Vũ trụ	Vũ trụ	N	
+N4	怖い	こわい	Bố	Đáng sợ	N	
+N4	宇宙船	うちゅうせん	Vũ trụ thuyền	Tàu vũ trụ	N	
+N4	別の	べつの	Biệt	Khác riêng biệt	N	
+N4	宇宙飛行士	うちゅうひこうし	Vũ trụ cơ hành sĩ	Nhà du hành vũ trụ	N	
+N4	飼う	かう	Tự	Nuôi (động vật)	V	
+N4	建てる	たてる	Kiến	Xây dựng, xây	V	
+N4	走る	はしる	Tẩu	Chạy (trên đường)	V	
+N4	取る	とる	Thủ	Xin (nghỉ)	V	
+N4	見える	みえる	Kiến	Nhìn thấy(khắc nhìn)	V	
+N4	聞こえる	きこえる	Văn	Nghe thấy	V	
+N4	できます			Được xây dựng	V	
+N4	開く	ひらく	Khai	Mở (lớp học)	V	
+N4	鳥	とり	Điểu	Chim	N	
+N4	声	こえ	Thanh	Tiếng, giọng (人)		
+N4	波	なみ	Ba	Sóng biển		
+N4	花火	はなび	Hoa hỏa	Pháo hoa		
+N4	景色	けしき	Cảnh sắc	Phong cảnh(風景phong cảnh )		
+N4	昼間	ひるま	Trú gian	Time ban ngày		
+N4	昔	むかし	Tích	Ngày xưa		
+N4	道具	どうぐ	Đạo cụ	Dụng cụ, công cụ		
+N4	自動販売機	じどうはんばいき	Tự động phiến mại cơ	Máy bán hàng tự động		
+N4	通信販売	つうしんはんばい	Thông tín phiến mại	Thương mại viễn thông		
+N4	台所	だいどころ	Đài sở	Bếp		
+N4	～教室	きょうしつ	Giáo thất	Lớp học		
+N4	～後	ご	Hậu	Sau ~		
+N4	～しか			Chỉ ~ (phủ định)		đi với phủ định có; chỉ 1
+N4	他の	ほかの	Tha	Khác ngoài ra		
+N4	はっきり			Rõ, rõ ràng		
+N4	殆ど	ほとんど	Đãi	Hầu như, hầu hết		
+N4	日曜大工	にちようだいく	Nhật diệu đại công	Thợ mộc chủ nhật		
+N4	本棚	ほんだな	Bản bằng	Giá sách		
+N4	夢	ゆめ	Mộng	Giấc mơ		
+N4	家	うち／いえ	Gia	Nhà		
+N4	素晴らしい	すばらしい	Tố tình	Tuyệt vời		
+N4	子供達	こどもたち	Tử cung đạt	bọn Trẻ con		
+N4	大好き（な）	だいすき	Đại hảo	Rất thích		
+N4	漫画	まんが	Man/mạn họa/hoạch	Truyện tranh		
+N4	主人公	しゅじんこう	Chủ nhân công	Nhân vật chính		
+N4	形	かたち	Hình	Hình dạng		
+N4	不思議（な）	ふしぎ	Bất tư nghị	Bí ẩn, kì thú		
+N4	例えば	たとえば	Liệt	Ví dụ như		
+N4	付ける	つける	Phó	Lắp, ghép thêm		
+N4	自由に	じゆうに	Tự do	Tự do		
+N4	空	そら	Không/khống	Bầu trời		
+N4	飛ぶ	とぶ	phi	Bay được		
+N4	自分	じぶん	Tự phân	Tự mình		
+N4	将来	しょうらい	Tương lai	Tương lai		
+N4	売れる	うれる	Mại	Được bán		
+N4	踊る	おどる	Dũng	Khiêu vũ, nhảy		
+N4	噛む	かむ	Giảo	Nhai, cắn		
+N4	選ぶ	えらぶ	Tuyển	Chọn		
+N4	違う	ちがう	Vi	Khác		
+N4	通う	かよう	Thông	Đi đi lại lại		
+N4	メモします			Ghi chép		
+N4	真面目	まじめ	Chân diện mục	Nghiêm túc		
+N4	熱心	ねっしん	Nhiệt tâm	Nhiệt tình		
+N4	優しい	やさしい	Ưu	Hiền lành		
+N4	偉い	えらい	Vĩ	Vĩ đại		
+N4	丁度いい	ちょうどいい	Đinh độ	Vừa đủ, vừa đúng		
+N4	習慣	しゅうかん	Tập quán	Tập quán		
+N4	経験	けいけん	Kinh nghiệm	Kinh nghiệm		
+N4	力	ちから	Lực	Sức lực công suất máy		
+N4	人気	にんき	Nhân khí	Được hâm mộ		
+N4	形	かたち	Hình	Hình dáng		
+N4	色	いろ	Sắc	Màu sắc		
+N4	味	あじ	Vị	Vị		
+N4	品物	しなもの	Phẩm vật	Hàng hóa		
+N4	値段	ねだん	Trị đoạn	Giá cả		
+N4	給料	きゅうりょう	Cấp liệu	Lương　ｂổng lộc		
+N4	番組	ばんぐみ	Phiên tổ	Chương trình		
+N4	小説	しょうせつ	Tiểu thuyết	Tiểu thuyết		
+N4	小説家	しょうせつか	Tiểu thuyết gia	Tiểu thuyết gia		
+N4	歌手	かしゅ	Ca thủ	Ca sĩ		
+N4	管理人	かんりにん	Quản lý nhân	Người quản lý		
+N4	息子	むすこ	Tức tử	Con trai (mình)		
+N4	息子さん	むすこさん	Tức tử	Con trai (khác)		
+N4	娘	むすめ	Nương	Con gái (mình)		
+N4	娘さん	むすめさん	lương	Con gái (khác)		
+N4	自分	じぶん	Tự phân	Tự mình		
+N4	将来	しょうらい	Tương lai	Tương lai		
+N4	暫く	しばらく	Tạm	Một lúc, một lát		
+N4	大抵	たいてい	Đại để	Thông thường nói chung		
+N4	それに			Thêm nữa		
+N4	それで			Thế nên		
+N4	会話	かいわ	Hội thoại	Hội thoại		
+N4	おしゃべりする			Nói chuyện		
+N4	お知らせ	おしらせ	Tri	Bản thông báo		
+N4	日にち	ひにち	Nhật	Ngày		
+N4	土	ど	Thổ	Thứ bảy		
+N4	体育館	たいいくかん	Thể dục quán	Nhà tập thể dục		
+N4	無料	むりょう	Vô liệu	Miễn phí		
+N4	開く	あく	Khai	Mở		
+N4	閉まる	しまる	Bế	Đóng		
+N4	電気がつく	でんきがつく	điện khí	Sáng		
+N4	消える	きえる	Tiêu	Tắt		
+N4	が込む	こむ	Nhập	Đông, tắc		
+N4	がすく			Vắng, thoáng		
+N4	壊れる	こわれる	Hoại	Hỏng		
+N4	割れる	われる	Cát	Vỡ		
+N4	折れる	おれる	Triết	Gãy, gập		
+N4	破れる	やぶれる	Phá	Rách		
+N4	汚れる	よごれる	Ô	Bẩn		
+N4	付く	つく	Phó	Có gắn dính		
+N4	外れる	はずれる	Ngoại	Tuột, bung tháo ra		
+N4	止まる	とまる	Chỉ	Dừng		
+N4	間違える	まちがえる	Gian vi	Nhầm, sai		
+N4	落とす	おとす	Lạc	Đánh rơi v+: làm gì đó sai sót		
+N4	掛かる	かかる	Quải	Khóa		
+N4	皿	さら	Mãnh	Đĩa		
+N4	茶碗	ちゃわん	Trà oán	Bát		
+N4	袋	ふくろ	Đại	Túi		
+N4	財布	さいふ	Tài bố	Ví		
+N4	枝	えだ	Chi	Cành cây		
+N4	駅員	えきいん	Dịch viên	Nhân viên nhà ga		
+N4	この辺	このへん	Biên	Xung quanh đây		
+N4	～辺	へん	biên	~ xung quanh		
+N4	このくらい			Khoảng ngần này		
+N4	お先に　どうぞ	おさきにどうぞ	Tiên	Xin mời đi trước		
+N4	今の電車	いまのでんしゃ	kim  điện xa	Đoàn tàu vừa rồi		
+N4	忘れ物	わすれもの	Vong vật	Đồ để quên		
+N4	～側	がわ	Trắc	Phía~, bên~		
+N4	覚えていない	おぼえていない	Giác	Tôi không nhớ		
+N4	網棚	あみだな	Võng bằng	Giá lưới/hành lý		
+N4	確か	たしか	Xác	Nếu không nhầm thì chắc chắn là		
+N4	地震	じしん	Địa chấn	Động đất		
+N4	壁	かべ	Bích	Bức tường		
+N4	針	はり	Châm	Kim đồng hồ đinh gim		
+N4	指す	さす	Chỉ	Chỉ		
+N4	倒れる	たおれる	Đảo	Đổ (cây) chết lăn ra bất tỉnh		
+N4	西	にし	Tây	Phía tây		
+N4	方	ほう	Phương	vị các ngày phương thức		
+N4	貼る	はる	Thiếp	Dán, dán lên		
+N4	掛ける	かける	Quải	Treo		
+N4	飾る	かざる	Sức	Trang trí tô điểm trang hoàng		
+N4	並べる	ならべる	Tịnh	Xếp hàng		
+N4	植える	うえる	Thực/trĩ	Trồng (cây)		
+N4	戻す	もどす	Lệ	Đưa về, trả về		
+N4	纏め	まとめ	Triền	Tóm lại, nhóm lại		
+N4	片付ける	かたづける	Phiến phó	Dọn dẹp		
+N4	しまう			Cất vào, để vào		
+N4	決める	きめる	Quyết	Quyết định		
+N4	知らせる	しらせる	Tri	Thông báo		
+N4	相談する	そうだんする	Tương/tướng đàm	Trao đổi, bàn bạc		
+N4	予習する	よしゅうする	Dự tập	Chuẩn bị bài mới		
+N4	復習する	ふくしゅうする	Phục tập	Ôn tập		
+N4	そのままにする			Giữ nguyên vị trí		
+N4	授業	じゅぎょう	Thụ nghiệp	Giờ học		
+N4	講義	こうぎ	Giảng nghĩa	Bài giảng		
+N4	予定	よてい	Dự định	Kế hoạch, dự định		
+N4	お知らせ	おしらせ	tri	Tờ thông báo		
+N4	案内書	あんないしょ	Án nội thư	Sách hướng dẫn		
+N4	ゴミ箱	ゴミばこ	Tương/sương	Thùng rác		
+N4	人形	にんぎょう	Nhân hình	Búp bê		
+N4	花瓶	かびん	Hoa bình	Lọ hoa		
+N4	鏡	かがみ	Kính	Cái gương		
+N4	引き出し	ひきだし	Dẫn xuất	Ngăn kéo		
+N4	玄関	げんかん	Huyền quan	Cửa vào		
+N4	廊下	ろうか	Lang hạ	Hành lang		
+N4	壁	かべ	Bích	Bức tường		
+N4	池	いけ	Trì	Cái ao		
+N4	交番	こうばん	Giao phiên	Trạm/bốt cảnh sát		
+N4	元の所	もとのところ	Nguyên sở	Vị trí ban đầu		
+N4	周り	まわり	Chu	Xung quanh		
+N4	真ん中	まんなか	Chân trung	Ở giữa		
+N4	隅	すみ	ngung	Góc		
+N4	～ほど			Khoảng ~		
+N4	予定表	よていひょう	Dự định biểu	Lịch, TKB		
+N4	ご苦労様	ごくろうさま	ngựKhổlao/lạo dạng	A/c đã làm việc vất vả		
+N4	希望	きぼう	Hi vọng	Hi vọng		
+N4	丸い	まるい	Hoàn	Tròn		
+N4	月	つき	Nguyệt	Mặt trăng		
+N4	～ある			Có ~, một ~		
+N4	地球	ちきゅう	Địa cầu	Trái đất		
+N4	嬉しい	うれしい	Hi	Vui mừng hạnh phúc		
+N4	嫌（な）	いや	Hiềm	Không chấp nhận được, chán, ghét		
+N4	すると			Sau đó, tiếp đó		trạng từ
+N4	目が覚める	めがさめる	Mục giác	Tỉnh giấc		
+N4	始まる	はじまる	Thủy	Được bắt đầu		
+N4	続ける	つづける	Tục	Tiếp tục		
+N4	見つける	みつける	kiến	Tìm thấy		
+N4	受ける	うける	Thụ/thọ	Thi, tham gia		
+N4	入学する	にゅうがくする	Nhập học	Nhập học		
+N4	卒業する	そつぎょうする	Tốt nghiệp	Tốt nghiệp		
+N4	出席する	しゅっせきする	Xuất tịch	Tham dự		
+N4	休憩する	きゅうけいする	Hưu khế	Nghỉ giải lao		
+N4	連休	れんきゅう	Liên hưu	Ngày nghỉ dài		
+N4	作文	さくぶん	Tác văn	Bài văn		
+N4	展覧会	てんらんかい	Triển lãm hội	Triển lãm hội cuộc trưng bày		
+N4	結婚式	けっこんしき	Kết hôn thức	Lễ cưới		
+N4	お葬式	おそうしき	Táng thức	Lễ tang		
+N4	本社	ほんしゃ	Bản xã	Trụ sở chính		
+N4	支店/　支社	してん/ししゃ	Chi điếm, chi xã	Chi nhánh		
+N4	教会	きょうかい	Giáo hội	Nhà thờ		
+N4	大学院	だいがくいん	Đại học viện	Cao học đào tạo sau đại học		
+N4	動物園	どうぶつえん	Động vật viên	Vườn bách thú		
+N4	温泉	おんせん	Ôn tuyền	Suối nước nóng		
+N4	お客様	おきゃくさま	Kháchdạng	Khách hàng		
+N4	誰か	だれか	Thùy	Ai đó (hỏi)		
+N4	～の方	のほう	Phương	Phía ~, hướng ~		
+N4	ずっと			Suốt, liền		trợ từ
+N4	残る	のこる	Tàn	ở lại, còn thiếu		
+N4	月に	つきに		Một tháng		
+N4	普通の	ふつうの	Phổ thông	Thông thường		
+N4	村	むら	Thôn	Làng		
+N4	映画館	えいがかん	Ánh họa quán	Rạp chiếu phim		
+N4	嫌（な）	いや	Hiềm	Chán, ghét		
+N4	空	そら	Không	Bầu trời		
+N4	閉じる	とじる	Bế	Nhắm mắt		
+N4	都会	とかい	Đô hội	Thành phố		
+N4	自由に	じゆうに	Tự do	Tự do		
+N4	世界中	せかいじゅう	Thế giới trung	Khắp thế giới		
+N4	集まる	あつまる	Tập	Tập trung		
+N4	美しい	うつくしい	Mĩ	Đẹp		
+N4	自然	しぜん	Tự nhiên	Tự nhiên		
+N4	素晴らしい	すばらしい	Tố tình	Tuyệt vời		
+N4	気が付く	きがつく	Khí phó	Để ý, nhận ra		
+N4	運動する	うんどうする	Vận động	Vận động		
+N4	成功する	せいこうする	Thành công	Thành công		
+N4	失敗する	しっぱいする	Thất bại	Thất bại		
+N4	合格する	ごうかくする	Hợp cách	Đỗ		
+N4	戻る	もどる	Lệ	Quay lại		
+N4	雨が止む	あめがやむ	vũ chỉ	Tạnh (mưa)		
+N4	晴れる	はれる	Tình	Nắng		
+N4	曇る	くもる	Đàm	Mây mù, có mây		
+N4	が吹く	ふく	Xuy/xúy	Thổi (gió)		
+N4	直る.   治る	なおる	Trực, trị	Sửa, khỏi		
+N4	が　続く	つづく	Tục	Tiếp tục (sốt)		
+N4	引く	ひく	Dẫn	Bị (cảm)		
+N4	冷やす	ひやす	Lãnh	Làm lạnh		
+N4	心配（な）	しんぱい	Tâm phối	Lo lắng		
+N4	十分な	じゅうぶん	Thập phân	Đầy đủ, đủ		
+N4	可笑しい	おかしい	Khả tiếu	Buồn cười		
+N4	煩い	うるさい	Phiền	Ồn ào		
+N4	火傷	やけど	hỏa thương	Bỏng		
+N4	怪我	けが	quái ngã	Thương		
+N4	咳	せき	khái	あけど		
+N4	空	そら	Không	Bầu trời		
+N4	太陽	たいよう	Thái dương	Mặt trời		
+N4	星	ほし	Tinh	Ngôi sao		
+N4	月	つき	Nguyệt	Mặt trăng		
+N4	風	かぜ	Phong	Gió		
+N4	北	きた	Bắc	Bắc		
+N4	南	みなみ	Nam	Nam		
+N4	西	にし	Tây	Tây		
+N4	東	ひがし	Đông	Đông		
+N4	水道	すいどう	Thủy đạo	Nước máy		
+N4	今夜	こんや	Kim dạ	Đêm nay		
+N4	夕方	ゆうがた	Tịch phương	Chiều tối		
+N4	前	まえ	Trước	Trước		
+N4	遅く	おそく	Trì	Muộn, khuya		
+N4	もしかしたら			Có khả năng		
+N4	それは　いけない			Thế thì thật không tốt		
+N4	元気	げんき	Nguyên khí	Khỏe mạnh		
+N4	胃	い	Vị	Dạ dày		
+N4	働き過ぎ	はたらきすぎ	Động quá	Làm việc quá sức		
+N4	無理をする	むりをする	Vô lý	Làm việc quá sức		
+N4	ゆっくりする			từ từ Nghỉ ngơi		
+N4	星占い	ほしうらない	Tinh chiêm	Bói sao		
+N4	牡牛座	おうしざ	Mẫu ngưu tọa	sao Kim Ngưu		
+N4	困る	こまる	Khốn	Khó xử, rắc rối		
+N4	宝くじ	たからくじ	Bảo	Xổ số		
+N4	当たる	あたる	Đương	Trúng ( xổ số)		
+N4	健康	けんこう	Kiện khang	Sức khỏe		
+N4	恋愛	れんあい	Luyến ái	Tình yêu		
+N4	恋人	こいびと	Luyếnnhân	Người yêu		
+N4	お金持ち	おかねもち	Kim trì	Người giàu có		
+N4	逃げる	にげる	Đào	Bỏ chạy tẩu thoát		
+N4	騒ぐ	さわぐ	Tao	Làm ồn		
+N4	諦める	あきらめる	Đế	Đầu hàng, từ bỏ		
+N4	投げる	なげる	Đầu	Ném bắn		
+N4	守る	まもる	Thủ	Tuân thủ		
+N4	上げる	あげる	Thượng	Nâng lên, tăng lên		
+N4	下げる	さげる	Hạ	Giảm xuống		
+N4	伝える	つたえる	Truyền	Truyền đạt		
+N4	注意する	ちゅういする	Chú ý	Chú ý		
+N4	外す	はずす	Ngoại	Rời, không có ở sai lệnh không đúng		
+N4	駄目な	だめ	Đả mục	Không được		
+N4	席	せき	Tịch	Cái ghế		
+N4	洗濯機	せんたくき	Tẩy trạc cơ	Máy giặt		
+N4	規則	きそく	Quy tắc	Quy tắc, kỉ luật		
+N4	使用禁止	しようきんし	Sử dụng cấm chỉ	Cấm sử dụng		
+N4	立入禁止	たちいりきんし	Lập nhập cấm chỉ	Cấm vào		
+N4	入り口	いりぐち	Nhập khẩu	Cửa vào		
+N4	出口	でぐち	Xuất khẩu	Cửa ra		
+N4	非常口	ひじょうぐち	Phithường khẩu	Cửa thoát hiểm		
+N4	無料	むりょう	Vô liệu	Miễn phí		
+N4	本日休業	ほんじつきゅうぎょう	Bản nhật hưu nghiệp	Hôm nay cửa hàng đóng cửa		
+N4	営業中	えいぎょうちゅう	Doanh nghiệp	Đang mở cửa		
+N4	使用中	しようちゅう	Sử dụng trung	Đang sử dụng		
+N4	駐車違反	ちゅうしゃいはん	Trú xa vi phản	Đỗ xe trái phép		
+N4	～以内	いない	Dĩ nội	Trong khoảng ~		
+N4	警察	けいさつ	Cảnh sát	Cảnh sát		
+N4	罰金	ばっきん	Phạt kim	Tiền phạt		
+N4	電報	でんぽう	Điện báo	Điện báo		
+N4	人々	ひとびと		Những người		
+N4	急用	きゅうよう	Cấp dụng	Việc gấp		
+N4	打つ	うつ	Đả	Đánh, gửi		
+N4	電報代	でんぽうだい	Điện báo đại	Tiền điện báo		
+N4	できるだけ			Cố gắng		
+N4	短く	みじかく	Đoản	Ngắn gọn		
+N4	例えば	たとえば	Lệ	Ví dụ như		
+N4	危篤	きとく	Nguy đốc	Nguy kịch (bệnh)		
+N4	重い病気	おもいびょうき	Trọng bệnh khí	Bệnh nặng		
+N4	明日	あす	Minh nhật	Ngày mai		
+N4	留守	るす	Lưu thủ	Vắng nhà		
+N4	留守番	るすばん	Lưu thủ phiên	Trông nhà, giữ nhà		
+N4	お祝い	おいわい	Chúc	Việc/vật mừng		
+N4	亡くなる	なくなる	Vong	Chết		
+N4	悲しみ	かなしみ	Bi	Đau buồn		
+N4	利用する	りようする	Tiện dụng	Sử dụng, tận dụng		
+N4	磨く	みがく	Ma	Mài, đánh (răng)		
+N4	組み立てる	くみたてる	Tổ lập	Lắp đặt cấu tạo		
+N4	折る	おる	chiết	Gấp, gập, bẻ gãy		
+N4	つける			Chấm (xì dầu)		
+N4	見つかる	みつかる		Được tìm thấy		
+N4	質問する	しつもんする	Chất vấn	Hỏi		
+N4	細い	ほそい	Tế	Gầy		
+N4	太い	ふとい	Thái	Béo		
+N4	盆踊り	ぼんおどり	Bồn dũng	Múa trong hội Bon		
+N4	家具	かぐ	Gia cụ	Đồ dùng nội thất		
+N4	説明書	せつめいしょ	Thuyết minh thư	Sách giải thích		
+N4	図	ず	Đồ	Sơ đồ, hình vẽ		
+N4	線	せん	Tuyến	Đường (kẻ)		
+N4	矢印	やじるし	Thỉ ấn	Dấu mũi tên		
+N4	黒	くろ	Hắc	Đen		
+N4	白	しろ	Bạch	Trắng		
+N4	赤	あか	Xích	Đỏ		
+N4	青	あお	Thanh	Xanh da trời		
+N4	紺	こん	Cám	Xanh lam		
+N4	黄色	きいろ	Hoàng sắc	Vàng		
+N4	茶色	ちゃいろ	Trà sắc	Nâu		
+N4	昨夜	ゆうべ	Tác dạ	Đêm qua		
+N4	さっき			Vừa rồi		
+N4	茶道	さどう	Trà đạo	Trà đạo		
+N4	お茶を点てる	おちゃをたてる	Trà điểm	Pha/khuấy trà		
+N4	先に	おさきに		Trước		
+N4	載せる	のせる	Tải/tái	Để lên, đặt lên		
+N4	苦い	にがい	Khổ	Đắng		
+N4	おやこどんぶり			Món oyako-don		
+N4	材料	ざいりょう	Tài liệu	Nguyên liệu		
+N4	―分	ぶん		-suất, -người		
+N4	鳥肉	とりにく	Điểu nhục	Thịt gà		
+N4	―個	こ	Cá	-cái, -quả (nhỏ)		
+N4	たまねぎ			Hành củ		
+N4	調味料	ちょうみりょう	Điều vị liệu	Gia vị		
+N4	鍋	なべ	Oa	Cái chảo, nồi		
+N4	火にかける	ひにかける		Đun		
+N4	煮る	にる	Chử	Nấu		
+N4	煮える	にえる	chử	Đươc nấu chín nhừ		
+N4	丼	どんぶり	tỉnh	Cái bát tô		
+N4	花が咲く	さく	Tiếu	Nở (hoa)		
+N4	変わる	かわる	Biến	Đổi (màu)		
+N4	困る	こまる	Khốn	Rắc rối, khó xử		
+N4	付ける	つける	phó	Vẽ, đánh dấu châm lửa dính thêm vào kèm vào		
+N4	拾う	ひろう	Thập	Nhặt nhặt vậy taxi		
+N4	電話がかかる	でんわがかかる	điện thoại	Có (điện thoại)		
+N4	楽（な）	らくな	Lạc	Thoải mái dễ chịu		
+N4	正しい	ただしい	Chính	Chính xác		
+N4	珍しい	めずらしい	Trân	Hiếm ly kì		
+N4	向こう	むこう	Hướng	Bên kia		
+N4	島	しま	Đảo	Đảo		
+N4	村	むら	Thôn	Làng		
+N4	港	みなと	Cảng	Cảng, bến cảng		
+N4	近所	きんじょ	Cận sở	Hàng xóm		
+N4	屋上	おくじょう	Ốc thượng	Mái nhà, nóc nhà		
+N4	海外	かいがい	Hải ngoại	Nước ngoài		
+N4	山登り	やまのぼり	Sơn đăng	Leo núi		
+N4	機会	きかい	Cơ hội	Cơ hội		
+N4	許可	きょか	Hứa khả	Giấy phép sự cho phép		
+N4	丸	まる	Hoàn	Tròn, vòng tròn		
+N4	操作	そうさ	Thao tác	Thao tác		
+N4	方法	ほうほう	Phương pháp	Phương pháp		
+N4	設備	せつび	Thiết bị	Thiết bị		
+N4	紐	ひも	Nữu	Sợi dây		
+N4	蓋	ふた	Cái	Cái nắp		
+N4	葉	は	Diệp	Lá		
+N4	曲	きょく	Khúc	Bản nhạc		
+N4	楽しみ	たのしみ		Niềm vui		
+N4	もっと			Hơn, nữa		trợ từ chú ý trong bài
+N4	初めに	はじめに	Sơ	Đầu tiên, trước hết		
+N4	それなら			Vậy thì ~		trợ từ chú ý khi dịch
+N4	夜行バス	やこうバス	Dạ hành(dạ hành không là đi đêm)	Xe bus chạy đêm		
+N4	旅行社	りょこうしゃ	Lữ hành xã	Công ty du lịch		
+N4	詳しい	くわしい	Tường	Cụ thể, chi tiết hiểu rõ		
+N4	スキー場	スキーじょう	tràng địa điểm nơi chốn	Bãi trượt tuyết		
+N4	朱	しゅ	Chu/châu	Đỏ, màu đỏ		
+N4	交わる	まじわる	Giao	Giao lưu với, quan hệ với		
+N4	諺	ことわざ	Ngạn	Tục ngữ, ngạn ngữ		
+N4	仲良くする	なかよくする	Trọng lương	Quan hệ tốt với, chơi thân với		
+N4	必要	ひつよう	Tất yếu	Cần thiết		
+N4	が届く	とどく	Giới	Được gửi đến		
+N4	に出る	でる	xuất	Tham gia, tham dự		
+N4	打つ	うつ	Đả	Đánh (máy chữ)		
+N4	貯金する	ちょきんする	Trữ kim	Tiền tiết kiệm		
+N4	太る	ふとる	Thái	Béo lên		
+N4	痩せる	やせる	Sấu	Gầy đi		
+N4	過ぎる	すぎる	Quá	Quá, qua		
+N4	に慣れる	なれる	Quán	Quen		
+N4	硬い	かたい	Ngạnh	Cứng		
+N4	軟らかい	やわらかい	Nhuyễn	Mềm		
+N4	電子～	でんし		~ điện tử		
+N4	携帯～	けいたい	Huề đới/đái	~ cầm tay		
+N4	工場	こうじょう	Công trường	Nhà máy		
+N4	健康	けんこう	Kiện khang	Sức khỏe		
+N4	剣道	けんどう	Kiếm đạo	Kiếm đạo		
+N4	毎週	まいしゅう	Mỗi chu	Hàng tuần		
+N4	毎月	まい月額	Mỗi nguyệt	Hàng tháng		
+N4	毎年	まいとし	Mỗi niên	Hàng năm		
+N4	やっと			Cuối cùng thì ~		trợ từ
+N4	可也	かなり	khả dã	Khá, tương đối		
+N4	必ず	かならず	Tất	Nhất định nhất quyết		
+N4	絶対に	ぜったいに	Tuyệt đối	Tuyệt đối		
+N4	上手に	じょうずに	Thượng thủ	Giỏi, khéo		
+N4	できるだけ			Cố gắng hết khả năng		
+N4	この頃	このごろ	Khoảnh	Gần dây		
+N4	～ずつ			Từng ~, một ~		
+N4	そのほうが～			Như thế ~ hơn		
+N4	お客様	おきゃくさま	Khách dạng	Quý khách		
+N4	特別な	とくべつ	Đặc biệt	Đặc biệt		
+N4	していらっしゃいます			Đang làm ( kính ngữ)		
+N4	水泳	すいえい	Thủy vịnh	Bơi, môn bơi		
+N4	～とか、～とか			~, ~, v.v.		
+N4	気持ち	きもち	Khí trì	Cảm giác		
+N4	乗り物	のりもの	Thừa vật	Phương tiện đi lại		
+N4	歴史	れきし	Lịch sử	Lịch sử		
+N4	―世紀	せいき	Thế kỷ	Thế kỷ -		
+N4	遠く	はやく	Viễn	Xa, ở xa　mau lẹ		
+N4	汽車	きしゃ	Khí xa	Tàu hỏa chạy bằng hơi nước		
+N4	汽船	きせん	Khí thuyền	Thuyền chạy bằng hơi nước		
+N4	大勢の	おおぜいの	Đại thế	Nhiều (người)		
+N4	運ぶ	はこぶ	Vận	Vận chuyển		
+N4	飛ぶ	とぶ	Cơ	Bay		
+N4	安全	あんぜん	An toàn	An toàn		
+N4	宇宙	うちゅう	Vũ trụ	Vũ trụ		
+N4	地球	ちきゅう	Địa cầu	Trái đất		
+N4	褒める	ほめる	Bao	Khen		
+N4	しかる			Mắng		
+N4	誘う	さそう	Dụ	Mời, rủ		
+N4	起こす	おこす	Khởi	Đánh thức		
+N4	招待する	しょうたいする	Chiêu đãi	Chiêu đãi, mời		
+N4	頼む	たのむ	Lại	Nhờ vả yêu cầu đề nghị		
+N4	に注意する	ちゅういする	Chú ý	Chú ý (trợ từ ni là bị chú ý 注意される		
+N4	盗る	とる	Đạo	Ăn trộm		
+N4	踏む	ふむ	Đạp	Giẫm lên/vào		
+N4	壊す	こわす	Hoại	Làm hỏng phá hủy làm hỏng		
+N4	汚す	よごす	Ô	Làm bẩn		
+N4	行う	おこなう	Hành	Tiến hành, tổ chức		
+N4	輸出する	ゆしゅつする	Thâu xuất	Xuất khẩu		
+N4	輸入する	ゆにゅうする	Thâu nhập	Nhập khẩu		
+N4	翻訳する	ほんやくする	Phiên dịch	Biên dịch		
+N4	発明する	はつめいする	Phát minh	Phát minh		
+N4	発見する	はっけんする	Phát kiến	Phát kiến phát hiện		
+N4	設計する	せっけいする	Thiết kế	Thiết kế		
+N4	米	こめ	Mễ	Gạo		
+N4	麦	むぎ	Mạch	Lúa mạch		
+N4	石油	せきゆ	Thạch du	Dầu mỏ		
+N4	原料	げんりょう	Nguyên liệu	Nguyên liệu		
+N4	泥棒	どろぼう	Nê bổng	Kẻ trộm		
+N4	警官	けいかん	Cảnh quan	Cảnh sát		
+N4	建築家	けんちくか	Kiến trúc gia	Kiến trúc sư		
+N4	科学者	かがくしゃ	Khoa học giả	Nhà khoa học		
+N4	漫画	まんが	Man họa	Truyện tranh		
+N4	世界中	せかいじゅう	Thế giới trung	Khắp thế giới		
+N4	～によって			Do ~		do bởi vì tùy vào; dùng để biểu thị nguyên nhân lý do
+N4	埋め立てる	うめたてる	Mai lập	Lấp (biển) sự san lấp		
+N4	技術	ぎじゅつ	Kỹ thuật	Kỹ thuật		
+N4	土地	とち	Thổ địa	Đất, diện tích đất		
+N4	騒音	そうおん	Tao âm	Tiếng ồn		
+N4	利用する	りようする	Tiện dụng	Sử dụng, tận dụng		
+N4	―世紀	せいき	Thế kỉ	Thế kỉ -		
+N4	豪華な	ごうか	Hào hoa	Hào hoa, sang trọng		
+N4	彫刻	ちょうこく	Điêu khắc	Điêu khắc		
+N4	眠る	ねむる	Miên	Ngủ		
+N4	彫る	ほる	Điêu	Khắcchạm tạc đục khoét		
+N4	仲間	なかま	Trọng gian	Bạn bè, đồng nghiệp		
+N4	そのあと～			Sau đó ~		
+N4	一生懸命	いっしょうけんめい	nhấtSinhhuyền mệnh	Chăm chỉ, miệt mài		
+N4	鼠	ねずみ	thử	Con chuột		
+N4	一匹も　いない	いっぴきもいない	nhấtThất	Không có con nào cả		
+N4	育てる	そだてる	Dục	Nuôi, trồng		
+N4	運ぶ	はこぶ	Vận	Vận chuyển		
+N4	亡くなる	なくなる	Vong	Chết		
+N4	入院する	にゅういんする	Nhập viện	Nhập viện		
+N4	退院する	たいいんする	Thoái viện	Xuất viện		
+N4	入れる	いれる	nhập	cho vào		
+N4	切る	きる	Thiết	cắt		
+N4	掛ける	かける	Quải	Khóa		
+N4	気持ちが　良い	きもちがいい	Khí trì lương	Dễ chịu		
+N4	気持ちが　悪い	きもちがわるい	Khí trì ác	Khó chịu		
+N4	大きな～	おおきな	đại	~ to, ~ lớn		
+N4	小さな～	ちいさな	Tiểu	~ nhỏ, ~ bé		
+N4	赤ちゃん	あかちゃん	Xích	Em bé		
+N4	小学校	しょうがっこう		Trường cấp 1		
+N4	中学校	ちゅうがっこう		Trường cấp 2		
+N4	駅前	えきまえ	Dịch tiền	Khu vực trước ga		
+N4	海岸	かいがん	Hải ngạn	Bờ biển		
+N4	嘘	うそ	Hư	Nói dối		
+N4	書類	しょるい	Thư loại	Giấy tờ, tài liệu		
+N4	電源	でんげん	Điện nguyên	Công tắc điện		
+N4	～製	せい	Chế	Sản xuất tại ~		
+N4	回覧	かいらん	Hồi lãm	Tập thông báo		
+N4	研究室	けんきゅうしつ	Nghiêncứu thất	Phòng nghiên cứu		
+N4	厳正な	げんせいな	nghiêm chính	Nghiêm chỉnh		
+N4	整理する	せいりする	Chỉnh lý	Sắp xếp băng かたづく		
+N4	―冊	さつ	Sách	Đơn vị đếm sách		
+N4	判子	はんこ	Phán tử/tý	Con dấu		
+N4	押す	おす	Áp	Đóng (dấu)		
+N4	双子	ふたご	Song tử	Cặp sinh đôi		
+N4	姉妹	しまい	Tỷ muội	Chị em gái		
+N4	似ている	にている	Tự	Giống		
+N4	性格	せいかく	Tính cách	Tính cách		
+N4	大人しい	おとなしい	Đại nhân	Hiền lành, trầm		
+N4	世話を　する	せわをする	Thế thoại	Giúp đỡ		
+N4	時間が　経つ	じかんがたつ	Thời gian kinh	Thời gian trôi qua		
+N4	大好き（な）	だいすき	Đại hảo	Rất thích		
+N4	―点	てん	Điểm	-điểm		
+N4	喧嘩する	けんかする	Huyên hoa	Cãi nhau tranh chấp cà khịa		
+N4	不思議（な）	ふしぎ	Bất tư nghị	Bí ẩn, kì thú		
+N4	答える	こたえる	Đáp	Trả lời (câu hỏi)		
+N4	倒れる	たおれる	Đảo	Đổ (cây)ngã bất tỉnh		
+N4	焼ける	やける	Thiêu	Cháy, nướng		
+N4	通る	とおる	Thông	Đi qua, thông qua		
+N4	死ぬ	しぬ	Tử	Chết		
+N4	びっくりする			Ngạc nhiên		
+N4	がっかりする			Thất vọng		
+N4	安心する	あんしんする	An tâm	Yên tâm		
+N4	遅刻する	ちこくする	Trì khắc	Đến muộn		
+N4	早退する	そうたいする	Tảo thoái	Về sớm		
+N4	喧嘩する	けんかする	Huyên hoa	Cãi nhau		
+N4	離婚する	りこんする	Ly hôn	Ly hôn		
+N4	複雑な	ふくざつ	Phức tạp	Phức tạp		
+N4	邪魔	じゃま	Tà ma	quấy rầy phiền hà can thiệp		
+N4	汚い	きたない	Ô	Bẩn thấp hèn hạ lưu		
+N4	嬉しい	うれしい	Hi	Vui sướng		
+N4	悲しい	かなしい	Bi	Đau buồn		
+N4	恥ずかしい	はずかしい	Sỉ	Xấu hổ ngượng ngùng		
+N4	地震	じしん	Địa chấn	Động đất		
+N4	台風	たいふう	Đài phong	Bão		
+N4	火事	かじ	Hỏa sự	Hỏa hoạn		
+N4	事故	じこ	Sự cố	Sự cố, tai nạn		
+N4	お見合い	おみあい	Kiến hợp	Làm mối		
+N4	電話代	でんわだい	Điện thoại đại	Tiền điện thoại		
+N4	―号室	ごうしつ	hào thất	Phòng số -		
+N4	汗	あせ	Hãn	Mồ hôi		
+N4	石鹸	せっけん	thạch kiềm	Xà phòng		
+N4	大勢	おおぜい	Đại thế	Nhiều người		
+N4	お疲れ様でした	おつかれさまでした	Bì dạng	Chắc a/c đã mệt vì làm việc		
+N4	伺います	うかがいます	Tỷ/tứ	Đến thăm ( khiêm nhường いきます)		
+N4	途中で	とちゅうで	Đồ trung	Giữa đường		
+N4	ぶつかる			Đâm, va chạm		
+N4	並ぶ	ならぶ	Tịnh	Xếp hàng		
+N4	大人	おとな		Người lớn		
+N4	洋服	ようふく	Dương phục	Quần áo kiểu Tây Âu		
+N4	西洋化する	せいようかする	Tây dương hóa	Tây Âu hóa		
+N4	が  合う	あう	Hợp	Vừa, hợp		
+N4	今では	いまでは	Kim	Bây giờ thì		
+N4	成人式	せいじんしき	Thành nhân thức	Lễ trưởng thành		
+N4	数える	かぞえる	Số	Đếm		
+N4	測る、量る	はかる	trặc lượng	Đo, cân		
+N4	確かめる	たしかめる	nhận	Xác nhận, kiểm tra		
+N4	が　合う	あう	Hợp	Vừa, hợp		
+N4	出発する	しゅっぱつする	Xuất phát	Xuất phát		
+N4	到着する	とうちゃくする	Đáo trước	Đến nơi		
+N4	酔う	よう	Túy	Say		
+N4	危険	きけん	Nguy hiểm	Nguy hiểm		
+N4	必要	ひつよう	Tất yếu	Cần thiết		
+N4	宇宙	うちゅう	Vũ trụ	Vũ trụ		
+N4	地球	ちきゅう	Địa cầu	Trái đất		
+N4	忘年会	ぼうねんかい	Vong niên hội	Tiệc tất niên		
+N4	新年会	しんねんかい	Tân niên hội	Tiệc tân niên		
+N4	二次会	にじかい	Nhị thứ hội	Tăng hai		
+N4	大会	たいかい	Đại hội	Đại hội, cuộc thi		
+N4	表	おもて	Biểu	Mặt trước bề phải biểu hiện bên ngoài		
+N4	裏	うら	Lý	Mặt sau bề trái		
+N4	返事	へんじ	Phản sự	Hồi âm, trả lời		
+N4	本当	ほんとう	Bản đương	Thật		
+N4	間違い	まちがい	Gian vi	Sai, lỗi		
+N4	傷	きず	Thương	Vết thương		
+N4	長さ	ながさ	Trường	Chiều dài		
+N4	重さ	おもさ	Trọng	Cân nặng		
+N4	高さ	たかさ	Cao	Chiều cao		
+N4	大きさ	おおきさ	Đại	Kích thước		
+N4	―便	びん	Tiện	Chuyến bay -		
+N4	―号	ごう	Hiệu	Số - (tàu, cơn bão)		
+N4	―個	こ	Cá	-cái (vật nhỏ)		
+N4	―本	ほん	Bản	-cái (thon dài)		
+N4	―杯	はい	Bôi	-chén, cốc		
+N4	―キロ			Kilo		
+N4	―グラム			Gam		
+N4	―センチ			Cm		
+N4	―ミリ			Mm		
+N4	～以上	いじょう	Dĩ thượng	~ trở lên		
+N4	～以下	いか	Dĩ hạ	~ trở xuống		
+N4	どうでしょうか			Thế nào (lịch sự)		
+N4	成績	せいせき	Thành tích	Thành tích		
+N4	所で	ところで	Sở	Nhân tiện đây		
+N4	いらっしゃいます			Đến (tôn kính ngữ)		
+N4	様子	ようす	Dạng tử	Vẻ, tình hình thái độ trạng thái		
+N4	事件	じけん	Sự kiện	Vụ án, sự kiện		
+N4	爆弾	ばくだん	Bộc đạn/đàn	Bom nấu rượi lậu nổ ngô		
+N4	積む	つむ	Tích	Chất lên xếp đống  chồng chất		
+N4	運転者	うんてんしゃ	Vận động giả	Lái xe		
+N4	離れた	はなれた	Ly	Xa cách, xa		
+N4	急に	きゅうに	Cấp	Gấp, đột nhiên		
+N4	動かす	うごかす	Động	Khởi động, chạy		
+N4	一生懸命	いっしょうけんめい	Sinh huyền mệnh	Hết sức, chăm chỉ		
+N4	犯人	はんにん	Phạm nhân	Phạm nhân		
+N4	手に入れる	てにいれる	thủ nhập	Có được, lấy được		
+N4	今でも	いまでも		Ngay cả bây giờ		
+N4	噂	うわさ	Đồn	Đồn đại		
+N4	頂きます	いただきます	Đỉnh/đinh	Nhận (khiêm)		
+N4	くださいます			Cho, tặng (khiêm)		
+N4	やります			làm		
+N4	呼ぶ	よぶ	Hô	Mời		
+N4	取り替える	とりかえる	Thủ thế	Đổi, thay trao đỏi		
+N4	親切に　する	しんせつにする	Thân thiết	Đối xử thân thiện		
+N4	可愛い	かわいい	Khả ái	Xinh, đáng yêu		
+N4	「お」祝い	おいわい	Chúc	Mừng, quà mừng		
+N4	お年玉	おとしだま	Niên ngọc	Tiền mừng tuổi		
+N4	「お」見舞い	おみまい	Kiến vũ	Thăm người ốm		
+N4	に興味がある	にきょうみがある	Hưng vị	Quan tâm về		
+N4	情報	じょうほう	Tình báo	Thông tin		
+N4	文法	ぶんぽう	Văn pháp	Ngữ pháp		
+N4	発音	はつおん	Phát âm	Phát âm		
+N4	猿	さる	Viên	Con khỉ		
+N4	絵本	えほん	Hội bản	Quyển tr/tranh		
+N4	絵はがき	えはがき	ｈội	Bưu ảnh		
+N4	靴下	くつした	Ngoa hạ	Cái tất		
+N4	手袋	てぶくろ	Thủ đại	Găng tay		
+N4	指輪	ゆびわ	Chỉ luân	Nhẫn		
+N4	祖父	そふ	Tổ phụ	Ông (mình)		
+N4	祖母	そぼ	Tổ mẫu	Bà (mình)		
+N4	孫	まご	Tôn	Cháu		
+N4	叔父	おじ	Thúc phụ	Chú, cậu, bác(m)		
+N4	叔父さん	おじさん	thúc phụ	Chú, cậu, bác(k)		
+N4	叔母	おば	Thúc mẫu	Cô, dì, bác (mình)		
+N4	叔母さん	おばさん	thúc mẫu	Cô, dì, bác (khác)		
+N4	一昨年	おととし	nhất tạc niên	Năm kia		
+N4	申し訳ない	もうしわけない	Thân dịch	thành thật xin lỗi thật áy náy		
+N4	預かる	あずかる	Dự	Chăm sóc, trông nom		
+N4	先日	せんじつ		Mấy ngày trước		
+N4	助かる	たすかる	Trợ	được cứu sống được giúp đỡ		
+N4	昔話	むかしばなし	Tích thoại	Truyện cổ tích truyện dân gian cổ tích		
+N4	ある～			Có ~, một ~		
+N4	男	おとこ	Nam	Người đàn ông		
+N4	虐め	いじめ	Ngược	ngược đãi bắt nạt		
+N4	亀	かめ	Quy	Con rùa		
+N4	助ける	たすける	Trợ	Giúp đỡ		
+N4	「お」城	おしろ	Thành	Lâu đài		
+N4	お姫様	おひめさま	Cơ dạng	Công chúa		
+N4	楽しく	たのしく		Vui		
+N4	暮らす	くらす	Mộ	Sống, sinh hoạt		
+N4	陸	りく	Lục	Lục địa, đất liền		
+N4	すると			Sau đó, thế rồi		
+N4	煙	けむり	Yên	Khói		
+N4	真っ白（な）	まっしろ	Chân bạch	Trắng toát/ngần		
+N4	中身		Trung thân	Nội dung, đồ ở bên trong		
+N4	包む	つつむ	Bao	Bọc, gói		
+N4	沸かす	わかす	Phí/phất	Đun sôi		
+N4	混ぜる	まぜる	Hỗn	Trộn, khuấy		
+N4	計算する	けいさんする	Kế toán	Tính toán		
+N4	厚い	あつい	Hậu	Dày		
+N4	薄い	うすい	Bạc	Mỏng, nhạt		
+N4	弁護士	べんごし	Biện hộ sĩ	Luật sư		
+N4	音楽家	おんがくか	Âm nhạc gia	Nhạc sĩ		
+N4	教育	きょういく	Giáo dục	Giáo dục		
+N4	歴史	れきし	Lịch sử	Lịch sử		
+N4	文化	ぶんか	Văn hóa	Văn hóa		
+N4	社会	しゃかい	Xã hội	Xã hội		
+N4	法律	ほうりつ	Pháp luật	Pháp luật		
+N4	戦争	せんそう	Chiến tranh	Chiến tranh		
+N4	平和	へいわ	Bình hòa	Hòa bình		
+N4	目的	もくてき	Mục đích	Mục đích		
+N4	安全	あんぜん	An toàn	An toàn		
+N4	関係	かんけい	Quan hệ	Quan hệ		
+N4	薬缶	やかん	Dược hẫu/phữu	Ấm nước		
+N4	栓抜き	せんぬき	Xuyênbạt	Cái mở nắp chai		
+N4	缶切り	かんきり	Hẫu/phữu thiết	Cái mở đồ hộp		
+N4	缶詰	かんづめ	Hẫu/phữu cật	Đồ hộp		
+N4	算盤	そろばん	Toán bàn	Bàn tính		
+N4	体温計	たいおんけい	Thể ôn kế	Máy đo nhiệt độ		
+N4	材料	ざいりょう	Tài liệu	Nguyên liệu		
+N4	石	いし	Thạch	Hòn đá		
+N4	なぜ			Tại sao		
+N4	鍋	なべ	Oa	Cái chảo, nồi		
+N4	丼	どんぶり		Cái bát tô		
+N4	食品	しょくひん	Thực phẩm	Thực phẩm		
+N4	調査	ちょうさ	Điều tra	Điều tra		
+N4	～の代わりに	のかわりに	Đại	Thay ~, thay thế ~		
+N4	どこででも			Ở đâu cũng		
+N4	今では	いまでは		Bây giờ thì		
+N4	が　増える	ふえる	Tang	Tăng, tăng lên		
+N4	が　減る	へる	Giảm	Giảm, giảm xuống		
+N4	が上がる	あがる		Bị tăng lên		
+N4	が下がる	さがる		Bị giảm xuống		
+N4	が切れる	きれる	Thiết	Bị đứt		
+N4	がとれる			Bị tuột		
+N4	が落つ	おつ	Lạc	Bị rơi		
+N4	が無くなる	なくなる	Vô	Bị mất		
+N4	丈夫（な）	じょうぶ	Trượng phu	Chắc, bền		
+N4	変　（な）	へん	Biến	Lạ, kỳ quặc		
+N4	幸せ（な）	しあわせ	Hạnh	Hạnh phúc		
+N4	うまい			Ngon		
+N4	不味い	まずい	Bất vị	Dở		
+N4	詰まらない	つまらない	Cật	Buồn tẻ		
+N4	暖房	だんぼう	Noãn phòng	Thiết bị làm ấm		
+N4	冷房	れいぼう	Lãnh phòng	Thiết bị làm mát		
+N4	服のセンスがある		Phục	Có khiếu, có gu (ăn mặc)		
+N4	今にも	いまにも		(sắp)~ đến nơi		
+N4	会員	かいいん	Hội viên	Thành viên		
+N4	適当	てきとう	Thích đương	Thích hợp, vừa phải		
+N4	年齢	ねんれい	Niên linh	Tuổi		
+N4	収入	しゅうにゅう	Thu nhập	Thu nhập		
+N4	ぴったり			Vừa vặn, đúng		
+N4	そのうえ			Thêm vào đó		
+N4	～と　いう			Là ~, gọi là ~		
+N4	ばら			Hoa hồng		
+N4	泣く	なく	Khấp	Khóc		
+N4	笑う	わらい	Tiếu	Cười		
+N4	乾く	かわく	Can	Khô		
+N4	濡れる	ぬれる	Nhu	Ướt		
+N4	滑る	すべる	Hoạt	Trượt		
+N4	が　起きる	おきる		Xảy ra (tai nạn)		
+N4	調節する	ちょうせつする	Điều tiết	Điều chỉnh		
+N4	安全（な）	あんぜん	An toàn	An toàn		
+N4	丁寧（な）	ていねい	Đinh ninh	Lịch sự		
+N4	細かい	こまかい	Tế	Tỉ mỉ		
+N4	濃い	こい	Nồng	Đậm, nồng		
+N4	薄い	うすい	Bạc	Nhạt		
+N4	空気	くうき	Không khí	Không khí		
+N4	涙	なみだ	Lệ	Nước mắt		
+N4	和食	わしょく	Hòa thực	Món ăn Nhật		
+N4	洋食	ようしょく	Dương thực	Món ăn Âu Mỹ		
+N4	おかず			Thức ăn		
+N4	量	りょう	Lượng	Lượng		
+N4	―倍	ばい	Bội	-lần, gấp đôi		
+N4	半分	はんぶん	Bán phân	Một nửa		
+N4	たんす	箪笥		Tủ đựng quần áo		
+N4	洗濯物	せんたくもの	Tẩy trạc vật	Quần áo giặt		
+N4	理由	りゆう	Lý do	Lý do		
+N4	嫌がる	いやがる	Hiềm	Tỏ thái độ không thích		
+N4	順序	じゅんじょ	Thuận tự	Thứ tự		
+N4	表現	ひょうげん	Biểu hiện	Cách diễn đạt		
+N4	例えば	たとえば	Liệt	Ví dụ		
+N4	別れる	わかれる	Biệt	Chia tay, từ biệt		
+N4	これら			Những cái này		
+N4	縁起が　悪い	えんぎがわるい	Duyên khởi ác	Không may, không lành		
+N4	謝る	あやまる	Tạ	Xin lỗi, tạ tội		
+N4	に　合う	あう	Hợp	Gặp (tai nạn)		
+N4	信じる	しんじる	Tín	Tin, tin tưởng		
+N4	用意する	よういする	Dụng ý	Chuẩn bị		
+N4	保証書	ほしょうしょ	Bảo chứng thư	Giấy bảo hành		
+N4	領収書	りょうしょうしょ	Lãnh thu thư	Hóa đơn		
+N4	贈り物	おくりもの	Tặng vật	Quà tặng		
+N4	係	かかり	Hệ	Người phụ trách		
+N4	中止	ちゅうし	Trung chỉ	Dừng, đình chỉ		
+N4	点	てん	Điểm	Điểm		
+N4	札	さつ	Trát	Tờ tiền giấy		
+N4	ちゃんと			Đúng, hẳn hoi		
+N4	急に	きゅうに	Cấp	Gấp		
+N4	以上です	いじょうです	Dĩ	Xin hết		
+N4	係員	かかりいん	Hệ viên	Nhân viên		
+N4	―位	い	Vị	Vị trị thứ-, giải-		
+N4	優勝する	ゆうしょうする	Ưu thắng	Vô địch		
+N4	悩み	なやみ	Não	Lo nghĩ		
+N4	目覚まし	めざまし	Mục giác	Báo thức		
+N4	眠る	ねむる	Miên	Ngủ		
+N4	目が　覚める	めがさめる		Tỉnh giấc		
+N4	大学生	だいがくせい		Sinh viên đại học		
+N4	回答	かいとう	Hồi đáp	Câu trả lời		
+N4	鳴る	なる	Minh	Reo, kêu		
+N4	それでも			Tuy thế, mặc dù thế		
+N4	焼く	やく	Thiêu	Nướng, rán		
+N4	渡す	わたす	Độ	Đưa cho, giao cho		
+N4	帰って　来る	かえってくる	Quy	Về, trở lại		
+N4	が　出る	でる		Xuất phát, chạy		
+N4	留守	るす	Lưu thủ	Đi vắng		
+N4	宅配便	たくはいびん	Trạch phối tiện	Dịch vụ chuyển đồ		
+N4	原因	げんいん	Nguyên nhân	Nguyên nhân		
+N4	注射	ちゅうしゃ	Chú xạ	Tiêm		
+N4	食欲	しょくよく	Thực dục	Cảm giác thèm ăn		
+N4	～の所	のところ		Xung quanh ~		
+N4	丁度	ちょうど	Đinh độ	Vừa đúng		
+N4	たった今	たったいま		Vừa mới rồi		
+N4	今いいでしょうか	いまいいでしょか		Bây giờ tôi làm phiền anh được không		
+N4	具合	ぐあい	Cụ hợp	Trạng thái		
+N4	向かう	むかう	Hướng	Trên đường đến		
+N4	お待たせしました	おまたせしました	Đãi	Xin lỗi vì để a/c phải đợi		
+N4	知識	ちしき	Tri thức	Tri thức		
+N4	宝庫	ほうこ	Bảo khố	Kho báu		
+N4	が　手に入る	てにはいる		Thu nhập được		
+N4	一部分	いちぶぶん	Nhất bộ phân	Một bộ phận		
+N4	入力する	にゅうりょくする	Nhập lực	Nhập (hàng)		
+N4	秒	びょう	Miểu	Giây		
+N4	が　出る	でる		Được xuất bản		
+N4	が　集まる	あつまる	Tập	Tập trung (人)		
+N4	が　別れる	わかれる	Biệt	Chia ra (人)		
+N4	長生きします	ながいきします	Trường sinh	Sống lâu		
+N4	差す	さす	Soa	Che (ô)		
+N4	酷い	ひどい	Khốc	Tồi tệ, xấu		
+N4	怖い	こわい	Bố	Sợ, khiếp		
+N4	天気予報	てんきよほう	Thiên khí dự báo	Dự báo thời tiết		
+N4	発表	はっぴょう	Phát biểu	Phát biểu, báo cáo		
+N4	実験	じっけん	Thực nghiệm	Thực/thí nghiệm		
+N4	人口	じんこう	Nhân khẩu	Dân số		
+N4	におい			Mùi		
+N4	科学	かがく	Khoa học	Khoa học		
+N4	医学	いがく	Y học	Y học		
+N4	文学	ぶんがく	Văn học	Văn học		
+N4	救急車	きゅうきゅうしゃ	Cứu cấp xa	Xe cấp cứu		
+N4	賛成	さんせい	Tán thành	Tán thành		
+N4	反対	はんたい	Phản đối	Phản đối		
+N4	男性	だんせい	Nam tính	Nam giới		
+N4	女性	じょせい	Nữ tính	Nữ giới		
+N4	～に　よると			Theo ~ thì		
+N4	恋人	こいびと	Luyến nhân	Người yêu		
+N4	婚約する	こんやくする	Hôn ước	Đính hôn		
+N4	相手	あいて	Tương thủ	Đối tác		
+N4	知り合う	しりあう	Tri hợp	Gặp gỡ làm quen		
+N4	平均寿命	へいきんじゅみょう	Bình quân thọ mệnh	Tuổi thọ trung bình		
+N4	と　比べる	くらべる	Tỉ	So sánh		
+N4	博士	はかせ	Bác sĩ	Tiến sĩ		
+N4	脳	のう	Não	Não		
+N4	化粧品	けしょうひん	Hóa trang phẩm	Mỹ phẩm		
+N4	調べ	しらべる	Điều	Điều tra, tìm hiểu		
+N4	化粧	けしょう		Trang điểm		
+N4	下ろす、降ろす	おろす	Giáng/hàng	Cho/hạ xuống		
+N4	届ける	とどける	Giới	Gửi/chuyển đến		
+N4	世話を　する	せわをする		Chăm sóc		
+N4	嫌（な）	いや	Hiềm	Ngán, không thích		
+N4	厳しい	きびしい	Nghiêm	Nghiêm khắc		
+N4	塾	じゅく	Thục	Cơ sở học them		
+N4	生徒	せいと	Sinh đồ	Học sinh/trò		
+N4	者	もの	Giả	Người thân, cấp dưới		
+N4	入管	にゅうかん	Nhập quản	Cục quản lý nhập cảnh		
+N4	再入国ビザ	さいにゅうこく	Tái nhập quốc	Thị thực tái nhập cảnh		
+N4	自由に	じゆうに	Tự do	Tự do		
+N4	～間	かん		Trong ~ (time)		
+N4	お忙しいですか	おいそがしいですか	Mang	A/c có bận không (kính ngữ)		
+N4	久しぶり	ひさしぶり	Cửu	Lâu		
+N4	営業	えいぎょう	Doanh nghiệp	Kinh doanh		
+N4	それまでに			Trước thời điểm đó		
+N4	構いません	かまいません	Cấu	Không vấn đề/sao		
+N4	楽しむ	たのしむ		Vui, vui thích		
+N4	元々	もともと		Vốn dĩ là ~		
+N4	―世紀	せいき	Thế kỉ	Thế kỷ -		
+N4	代わりを　する	かわりをする		Thay thế		
+N4	競走する	きょうそうする	Cạnh tẩu	Chạy đua, thi chạy		
+N4	芸	げい	Nghệ	Trò diễn, tiết mục		
+N4	美しい	うつくしい	Mỹ	Đẹp		
+N4	姿	すがた	Tư	Dáng điệu, tư thế		
+N4	心	こころ	Tâm	Trái tim, tấm lòng, cảm tình		
+N4	～に　とって			Đối với ~		
+N4	に　勤める	つとめる	Cần	Làm việc ở ~		
+N4	休む	やすむ	Hưu	Ngủ		
+N4	に　掛ける	かける	Quải	Ngồi (ghế)		
+N4	過ごす	すごす	Quá	Trải qua, tiêu time		
+N4	に　寄る	よる	Kỳ	Ghé qua		
+N4	いらっしゃいます			ở, có, đi, đến (tkn)		
+N4	召し上がります	めしあがります	Triệu thượng	Ăn, uống (tkn)		
+N4	おっしゃいます			Nói (tôn kính ngữ của nói)		
+N4	なさいます			Làm (tôn kính ngữ làm)		
+N4	ご覧になります	ごらんいなります	Lãm	Xem, nhìn (tôn kính ngữ)		
+N4	ご存じます	おぞんじます	Tồn	Biết (tôn kính ngữ )		
+N4	挨拶	あいさつ	ai tạt	Chào hỏi		
+N4	灰皿	はいざら	Hôi mãnh	Gạt tàn		
+N4	旅館	りょかん	Lữ quán	Khách sạn kiểu Nhật		
+N4	会場	かいじょう	Hội trường	Hội trường		
+N4	バス停	バスてい	Đình	Bến xe bus		
+N4	貿易	ぼうえき	Mậu dịch	Thương mại		
+N4	～様	さま	dạng	Ngài/Ông/Bà ~		
+N4	帰りに	かえりに	Quy	Trên đường về		
+N4	偶に	たまに	Ngẫu	Thỉnh thoảng		
+N4	ちっとも			Chẳng ~ tí nào, chẳng hề		
+N4	遠慮なく	えんりょなく	Viễn lự	Không giữ ý, không làm khách		
+N4	―年―組み	ーねんーくみ	Niên tổ	Lớp - năm thứ -		
+N4	では			Thế thì (lịch sự của じゃ)		
+N4	熱が出す	ねつがだす	nhiệt xuất	Bị (sốt)		
+N4	よろしく　お伝えください	よろしくおつたえください	Truyền	Cho tôi gửi lời hỏi thăm		
+N4	失礼します	しつれいします	thất lễ	Xin phép a/c (khiêm nhường ngữ)		
+N4	講師	こうし	Giảng sư	Giảng/giáo viên đại học		
+N4	多くの～	おおくの	Đa	Nhiều ~		
+N4	作品	さくひん	Tác phẩm	Tác phẩm		
+N4	受賞する	じゅしょうする	Thụ thưởng	Nhận hoặc được giải thưởng		
+N4	世界的に	せかいてきに		Tầm cỡ thế giới		
+N4	作家	さっか	tác gia	Nhà văn tác giả		
+N4	～で　いらっしゃいます			Là (tôn kính ngữ của です)		
+N4	長男	ちょうなん		Trưởng nam		
+N4	障害	しょうがい	Chướng hại	Khuyết/tàn tật		
+N4	お持ちです	おまちです	Trì	Có (tôn kính ngũ もっています)		
+N4	作曲	さっきょく	Tác khúc	Sáng tác nhạc		
+N4	活動	かつどう	Hoạt động	Hoạt động		
+N4	それでは			Bây giờ thì ~		trợ từ
+N4	参ります	まいります	Tham	Đi, đến (khiêm nhường ngữ )		
+N4	おります			Ở, có (khiêm nhường ngữ)		
+N4	頂きます	いただきます	Đỉnh/đinh	Ăn, uống, nhận (khiêm nhường ngữ ) cảm ơn khi nhận đồ ăn		
+N4	申します	もうします	thân	Nói (khiêm nhường ngữ )		
+N4	いたします			Làm  xin được làm(khiêm nhường ngữ )		
+N4	拝見します	はいけんする	Bái kiến	Xem, nhìn (khiêm nhường ngữ)		
+N4	存じます	ぞんじます	Tồn	Biết (khiêm nhường ngữ )		
+N4	伺います	うかがいます	Tỷ/tứ	Hỏi, nghe, đến thăm (knn)		
+N4	お目にかかります	おめにかかります	mục	Gặp (khiêm nhường ngữ)		
+N4	ございます			Có (lịch sự あり)		
+N4	～で　ございます			Là (lịch sự です)		
+N4	私	わたくし		Tôi (knn)		
+N4	ガイド			Hướng dẫn viên		
+N4	お宅	おたく	Trạch	Nhà (khác)		
+N4	郊外	こうがい	Giao ngoại	Ngoại ô		
+N4	アルバム			Album		
+N4	再来週	さらいしゅう	Tái lai chu	Tuần sau nữa		
+N4	再来月	さらいげつ	Tái lai nguyệt	Tháng sau nữa		
+N4	再来年	さらいねん	Tái lai niên	Năm sau nữa		
+N4	半年	はんとし	Bán niên	Nửa năm		
+N4	最初に	さいしょに	Tối sơ	Đầu tiên, trước hết		
+N4	最後に	さいごに	Tối hậu	Cuối cùng		
+N4	ただ今	ただいま		Bây giờ (lịch sự)		
+N4	緊張する	きんちょうする	Khẩn trương	Căng thẳng		
+N4	放送する	ほうそうする	Phóng tống	Phát thanh		
+N4	に　撮る	とる	Toát	Thu, quay (video)		
+N4	賞金	しょうきん	Thưởng kim	Tiền thưởng		
+N4	自然	しぜん	Tự nhiên	Tự/thiên nhiên		
+N4	象	ぞう	Tượng	Voi		
+N4	頃	ころ	Khoảnh	Hồi, thời		
+N4	が　かなう			~ thành hiện thực		
+N4	一言よろしいでしょうか	ひとことよろしいでしょうか	nhất ngôn	Tôi xin phép nói vài lời được không		
+N4	協力する	きょうりょくする	Hiệp lực	Hợp tác chung sức		
+N4	心から	こころから	tâm	Từ trái tim/đáy lòng		
+N4	感謝する	かんしゃする	Cảm tạ	Cảm ơn, cảm tạ lòng biết ơn		
+N4	お礼	おれい	Lễ	Lời/sự cảm ơn		
+N4	拝啓	はいけい	Bái khải	Kính gửi ~		
+N4	美しい	うつくしい		Đẹp		
+N4	お元気で　いらっしゃいますか	おげんきでいらっしゃいます	nguyên khí	A/c có khỏe không (tkn)		
+N4	迷惑を　かける	めいわくをかける	Mê hoặc	Làm phiền		
+N4	生かす	いかす	sinh	Tận dụng, phát huy làm cho tỉnh lại làm cho sống lại		
+N4	お城	おしろ	thành	Lâu đài		
+N4	敬具	けいぐ	Kính cụ	Kính thư		
+N3	男性	だんせい	Nam tính	Nam giới		
+N3	女性	じょせい	Nữ tính	Nữ giới		
+N3	理想	りそう	Lý tưởng	Lý tưởng		
+N3	高齢	こうれい	Cao linh	Cao tuổi		
+N3	年上	としうえ	Niên thượng	Hơn tuổi		
+N3	目上	めうえ	Mục thượng	Người trên		
+N3	敬語	けいご	Kính ngữ	Kính ngữ		
+N3	先輩	せんぱい	Tiền bối	Tiền bối		
+N3	後輩	こうはい	Hậu bối	Hậu bối		
+N3	職場	しょくば	Chức trường	Nơi làm việc		
+N3	上司	じょうし	Thượng ty	Cấp trên		
+N3	決定	けってい	Quyết định	Quyết định		
+N3	相手	あいて	Tương thủ	Đối tác		
+N3	就職	しゅうしょく	Tựu chức	Có việc làm		
+N3	友人	ゆうじん	Hữu nhân	Bạn thân		
+N3	時代	じだい	Thời đại	Thời đại		
+N3	仲	なか	Trọng	Quan hệ		
+N3	生年月日	せいねんがっぴ	Sinh Niên Nguyệt Nhật	Ngày tháng năm sinh		
+N3	誕生	たんじょう	Đản sinh	Ra đời		
+N3	出身	しゅっしん	Xuất thân	Xuất thân		
+N3	命	いのち	Mệnh	Số mệnh, cuộc sống		
+N3	計画	けいかく	Kế hoạch	Kế hoạch		
+N3	故郷	こきょう	Cố hương	Quê hương		
+N3	事業	じぎょう	Sự nghiệp	Sự nghiệp		
+N3	喜ぶ	よろこぶ	Hỉ	Hạnh phúc		
+N3	記入する	きにゅうする	Kí nhập	Nhập vào		
+N3	立てる	たてる	Lập	Lập ( kế hoạch)		
+N3	頼む	たのむ	Lại	Nhờ vả		
+N3	成長する	せいちょうする	Thành trường	Trưởng thành		
+N3	成人する	せいじんする	Thành nhân	Người lớn		
+N3	合格する	ごうかくする	Hợp cách	Đỗ (kỳ thi)		
+N3	進学する	しんがくする	Tiến học	Đi học		
+N3	退学する	たいがくする	Thoái học	Bỏ học		
+N3	就職する	しゅうしょくする	Tựu chức	Có việc làm		
+N3	介護	かいご	Giới hộ	Chăm sóc		
+N3	決める	きめる	Quyết	Quyết định		
+N3	退職する	たいしょくする	Thoái chức	Nghỉ việc		
+N3	倒産する	とうさんする	Đảo sản	Phá sản		
+N3	失業する	しつぎょうする	Thất nghiệp	Thất nghiệp		
+N3	残業する	ざんぎょうする	Tàn nghiệp	Làm thêm giờ		
+N3	疲れる	つかれる	Bì	Mệt		
+N3	生活する	せいかつする	Sinh hoạt	Cuộc sống		
+N3	通勤する	つうきんする	Thông cần	Đi làm		
+N3	学歴	がくれき	Học lịch	Bằng cấp		
+N3	実力	じつりょく	Thực lực	Thực lực		
+N3	給料	きゅうりょう	Cấp liệu	Lương		
+N3	面接する	めんせつする	Diện tiếp	Phỏng vấn		
+N3	休憩する	きゅうけいする	Hưu khế	Nghỉ giải lao		
+N3	観光する	かんこうする	Quan quang	Thăm quan		
+N3	帰国する	きこくする	Quy quốc	Về nước		
+N3	帰省する	きせいする	Quy tỉnh	Về quê		
+N3	帰宅する	きたくする	Quy trạch	Về nhà		
+N3	参加する	さんかする	Tham gia	Tham gia		
+N3	活動	かつどう	Hoạt động	Hoạt động		
+N3	出席する	しゅっせきする	Xuất tịch	Tham gia		
+N3	欠席する	けっせきする	Khuyết tịch	Không tham gia		
+N3	寝坊	ねぼう	Tẩm phường	Ngủ quên		
+N3	遅刻する	ちこくする	Trì khắc	Đến muộn		
+N3	化粧する	けしょうする	Hóa trang	Trang điểm		
+N3	苦手	にがて	Khổ thủ	Kém		
+N3	計算する	けいさんする	Kế toán	Tính toán		
+N3	計画する	けいかくする	Kế hoạch	Kế hoạch		
+N3	成功する	せいこうする	Thành công	Thành công		
+N3	失敗する	しっぱいする	Thất bại	Thất bại		
+N3	実験	じっけん	Thực nghiệm	Thực nghiệm		
+N3	準備する	じゅんびする	Chuẩn bị	Chuẩn bị		
+N3	整理する	せいりする	Chỉnh lý	Sắp xếp		
+N3	書類	しょるい	Thư loại	Giấy tờ		
+N3	品	しな	Phẩm	Hàng hóa		
+N3	届く	とどく	Giới	Đến nơi		
+N3	注文する	ちゅうもんする	Chú văn	Đặt hàng gọi món		
+N3	貯金する	ちょきんする	Trữ kim	Tiết kiệm		
+N3	増える	ふえる	Tăng	Tăng		
+N3	徹夜する	てつやする	Triệt dạ	Thức xuyên đêm		
+N3	身長	しんちょう	Thân trường	Chiều cao		
+N3	体重	たいじゅう	Thể trọng	Cân nặng		
+N3	怪我	けが	Quái ngã	Bị thương		
+N3	趣味	しゅみ	Thú vị	Sở thích		
+N3	読書	どくしょ	Độc thư	Đọc sách		
+N3	興味	きょうみ	Hưng vị	Hứng thú		
+N3	歴史	れきし	Lịch sử	Lịch sử		
+N3	思い出	おもいで	Tư xuất	Hồi ức		
+N3	冗談	じょうだん	Nhũng đàm	Đùa cợt		
+N3	本気	ほんき	Bản khí	Sự thật		
+N3	目的	もくてき	Mục đích	Mục đích		
+N3	約束する	やくそくする	Ước thúc	Lời hứa		
+N3	おしゃべりする			Nói chuyện		
+N3	怒る	おこる	Nộ	Tức giận		
+N3	遠慮する	えんりょ	Viễn lự	Ngại ngần		
+N3	我慢する	がまんする	Ngã mạn	Chịu đựng		
+N3	迷惑する	めいわくする	Mê hoặc	Làm phiền		
+N3	捨てる	すてる	Vứt	Vứt		
+N3	希望	きぼう	Hi vọng	Hi vọng		
+N3	夢	ゆめ	Mộng	Giấc mơ, ước mơ		
+N3	怖い	こわい	Bố trong khủng bố	Đáng sợ		
+N3	賛成する	さんせいする	Tán thành	Tán thành		
+N3	挙げる	あげる	Cử	Giơ tay		
+N3	反対する	はんたいする	Phản đối	Phản đối		
+N3	想像する	そうぞう	Tưởng tượng	Tưởng tượng		
+N3	現実	げんじつ	Hiện thực	Hiện thực, sự thật		
+N3	努力する	どりょくする	Nỗ lực	Nỗ lực		
+N3	太陽	たいよう	Thái dương	Mặt trời		
+N3	昇る	のぼる	Thăng	Lên cao, tăng lên		
+N3	地球	ちきゅう	Địa cầu	Trái đất		
+N3	環境	かんきょう	Hoàn cảnh	Môi trường		
+N3	温度	おんど	Ôn độ	Nhiệt độ		
+N3	湿度	しつど	Thấp độ	Độ ẩm		
+N3	湿気	しっけ	Thấp khí	Hơi ẩm không khí ẩm thấp		
+N3	梅雨	つゆ	Mai vũ	Mùa mưa		
+N3	黴	かび	mi	Nấm mốc		
+N3	時期	じき	Thời kì	Thời kì		
+N3	暖房	だんぼう	Noãn phòng	Thiết bị làm ấm		
+N3	皮	かわ	Bì	Vỏ, da		
+N3	画面	がめん	Họa diện	Màn hình		
+N3	番組	ばんぐみ	Phiên tổ	Chương trình		
+N3	記事	きじ	Kí sự	Kí sự phóng sự		
+N3	近所	きんじょ	Cận sở	Hàng xóm, xung quanh		
+N3	盗む	ぬすむ	Đạo	Ăn trộm		
+N3	警官	けいかん	Cảnh quan	Cảnh sát		
+N3	犯人	はんにん	Phạm nhân	Tội phạm		
+N3	小銭	こぜに	Tiểu tiền	Tiền lẻ		
+N3	お祝う	おいわう	Chúc	Chúc mừng		
+N3	ご馳走	ごちそう	trì tẩu	Chiêu đãi		
+N3	作者	さくしゃ	Tác giả	Tác giả		
+N3	作品	さくひん	Tác phẩm	Tác phẩm		
+N3	展示	てんじ	Triển kì	Trưng bày		
+N3	制服	せいふく	Chế phục	Đồng phục		
+N3	食器	しょっき	Thực khí	Bát đĩa		
+N3	洗剤	せんざい	Tẩy tễ	Chất tẩy rửa xà bông bột bột làm bánh		
+N3	底	そこ	Để	Đáy		
+N3	進む	すすむ	Tiến	Tiến lên/triển/bộ		
+N3	開発	かいはつ	Khai phát	Phát triển		
+N3	都市	とし	Đô thị	Thành phố		
+N3	寺	てら	Tự	Chùa		
+N3	道路	どうろ	Đạo lộ	Con đường		
+N3	坂	さか	Phản	Dốc		
+N3	煙	けむり	Yên	Khói		
+N3	逃げる	にげる	Đào	Bỏ chạy, tẩu thoát		
+N3	火事	かじ	Hỏa sự	Hỏa hoạn		
+N3	灰	はい	Hôi	Tro tàn		
+N3	判	はん	Phán	Con dấu		
+N3	名刺	めいし	Danh thích	Danh thiếp		
+N3	交換	こうかん	Giao hoán	Trao đổi		
+N3	免許	めんきょ	Miễn hứa	Giấy phép		
+N3	必要（な）	ひつよう	Tất yếu	Cần thiết		
+N3	調理師	ちょうりし	Điều lý sư	Đầu bếp		
+N3	多く	おおく	Đa	Nhiều		
+N3	前半	ぜんはん	Tiền bán	Phần đầu		
+N3	後半	こうはん	Hậu bán	Phần sau		
+N3	退屈	たいくつ	Thoái khuất	Buồn tẻ, chán ngắt		
+N3	最高	さいこう	Tối cao	Cao nhất		
+N3	最低	さいてい	Tối đê	Thấp nhất		
+N3	最初	さいしょ	Tối sơ	Đầu tiên		
+N3	最後	さいご	Tối hậu	Cuối cùng		
+N3	花束	はなたば	Hoa thúc	Bó hoa		
+N3	自動	じどう	Tự động	Tự động		
+N3	種類	しゅるい	Chủng loại	Chủng loại		
+N3	性格	せいかく	Tính cách	Tính cách tâm trạng trạng thái tính tình		
+N3	性質	せいしつ	Tính chất	Tính chất		
+N3	布	ぬの	Bố	Vải vải bố vải vóc		
+N3	順番	じゅんばん	Thuận phiên	Thứ tự		
+N3	発表	はっぴょう	Phát biểu	Phát biểu		
+N3	商品	しょうひん	Thương phẩm	Phần thưởng hàng sản phẩm		
+N3	番	ばん	Phiên	Lượt		
+N3	方法	ほうほう	Phương pháp	Phương pháp		
+N3	検査	ちょうさ	Kiểm tra	Kiểm tra		
+N3	完成	かんせい	Hoàn thành	Hoàn thành		
+N3	製品	せいひん	Chế phẩm	Sản phẩm, thành phẩm		
+N3	値上がり	ねあがり	Trị thượng	sự Tăng giá giá tăng		
+N3	生	なま	Sinh	Tươi, mới (chưa chế biến)		
+N3	渇く	かわく	Khát	Khát		
+N3	嗅ぐ	かぐ	Khứu	Ngửi		
+N3	叩く	たたく	Khấu	Vỗ, đánh, gõ		
+N3	お尻	おしり	Khào	Mông		
+N3	殴る	なぐる	Ẩu	Đánh		
+N3	蹴る	ける	Xúc	Đá		
+N3	抱く	だく	Bão	Ôm		
+N3	両手	りょうて	Lưỡng thủ	Hai tay		
+N3	台風	たいふう	Đài phong	Bão		
+N3	倒れる	たおれる	Đảo	Bị gãy/đổ/rơi		
+N3	倒す	たおす	Đảo	Chặt đổ, quật ngã		
+N3	起きる	おきる	Khởi	Thức dậy		
+N3	起こす	おこす	Khởi	Đánh thức		
+N3	尋ねる	たずねる	Tầm	Hỏi, thăm hỏi thăm viếng		
+N3	呼ぶ	よぶ	Hô	Gọi		
+N3	叫ぶ	さけぶ	Khiếu	Gào, hét, rú lên		
+N3	黙る	だまる	Mặc	Im lặng		
+N3	飼う	かう	Tự	Nuôi		
+N3	数える	かぞえる	Số	Đếm		
+N3	数	かず	Số	Số		
+N3	乾く	かわく	Can	Khô		
+N3	乾かす	かわかす	Can	Làm khô		
+N3	濡れる	ぬれる	Nhu	Ướt		
+N3	畳む	たたむ	Điệp	Gấp, gập, xếp		
+N3	畳	じょう	Điệp	Cái chiếu		
+N3	誘う	さそう	Dụ	Mời , rủ		
+N3	奢る	おごる	Xa	Chiêu đãi, khao		
+N3	預かる	あずかる	Dự	Chăm sóc, trông nom		
+N3	預ける	あずける	Dự	Giao cho, gửi		
+N3	決まる	きまる	Quyết	Bị quyết định		
+N3	決める	きめる	Quyết	Quyết định		
+N3	が　写る	うつる	Tả	Được chụp		
+N3	写す	うつす	Tả	Chụp lại		
+N3	思い出す	おもいだす	Tư xuất	Nhớ nhung		
+N3	教わる	おそわる	Giáo	Được dạy		
+N3	申し込む	もうしこむ	Thân nhập	Đăng kí		
+N3	断る	ことわる	Đoạn	Từ chối		
+N3	指輪	ゆびわ	Chỉ luân	Nhẫn		
+N3	見つかる	みつかる	Kiến	Được tìm thấy		
+N3	見つける	みつける	Kiến	Tìm thấy		
+N3	捕まる	つかまる	Bộ	Bị bắt, bị tóm		
+N3	捕まえる	つかまえる	Bộ	Đi bắt		
+N3	乗る	のる	Thừa	Lên		
+N3	乗せる	のせる	Thừa	Cho lên, xếp lên		
+N3	下りる/降りる	おりる	Hạ/ Giáng	Xuống		
+N3	下ろす、降ろす	おろす	Hạ/ Giáng	Cho xuống		
+N3	直る	なおる	Trực	Được sửa, sửa chữa		
+N3	直す	なおす	Trực	Sửa xong		
+N3	治る	なおる	Trị	Khôi phục		
+N3	治す	なおす	Trị	Chữa trị		
+N3	亡くなる	なくなる	Vong	Chết		
+N3	亡くす	なくす	Vong	Mất		
+N3	父親	ちちおや	Phụ thân	Cha mẹ		
+N3	生まれる	うまれる	Sinh	Được sinh ra		
+N3	産む	うむ	Sản	Sinh, đẻ		
+N3	先日	せんじつ	Tiên nhật	Mấy ngày trước		
+N3	出会う	であう	Xuất hội	Gặp gỡ ngẫu nhiên		
+N3	訪ねる	たずねる	Phỏng	Thăm, ghé thăm		
+N3	付き合う	つきあう	Phó hợp	Hẹn hò		
+N3	効く	きく	Hiệu	Hiệu quả		
+N3	頭痛	ずつう	Đầu thống	Đau đầu cơn đau đầu		
+N3	流行する	りゅうこうする	Lưu hành	Lưu hành sự thịnh hành		
+N3	経つ	たつ	Kinh	Trải qua đã qua trải qua		
+N3	間に合う	まにあう	Gian hợp	Kịp giờ		
+N3	間に合わせる	まにあわせる	Gian hợp	Đúng giờ		
+N3	通う	かよう	Thông	Đi đi về về  qua lại		
+N3	込む	こむ	Nhập	Đông, tắc		
+N3	すれ違う	すれちがう	Vi	Vượt qua, lướt qua không hiểu ý  không đồng ý		
+N3	動く	うごく	Động	Bị chuyển động		
+N3	動かす	うごかす	Động	Di chuyển lăn vận hành chỉ huy binh lính nhân viên		
+N3	離れる	はなれる	Ly	Tách rời chia li từ giã		
+N3	離す	はなす	Ly	Để xa ra, làm tránh ra		
+N3	ぶつかる			Bị đâm		
+N3	ぶつける			Đâm vào		
+N3	涙	なみだ	Lệ	Nước mắt châu lệ nước mắt		
+N3	溢れる	こぼれる	Dật	Tràn ra ngập tràn đầy		
+N3	溢す	こぼす	Dật	Làm tràn ra		
+N3	拭く	ふく	Thức	Lau, chùi, gạt		
+N3	片付く	かたづく	Phiến phó	Ngăn nắp		
+N3	片付ける	かたづける	Phiến phó	Dọn dẹp		
+N3	包む	つつむ	Bao	Bọc		
+N3	貼る	はる	Thiếp	Dán		
+N3	無くなる	なくなる	Vô	Bị mất		
+N3	無くす	なくす	Vô	Làm mất		
+N3	足りる	たりる	Túc	Đủ		
+N3	収入	しゅうにゅう	Thu nhập	Thu nhập		
+N3	残る	のこる	Tàn	Còn lại, sót lại		
+N3	残す	のこす	Tàn	Thừa lại, sót lại		
+N3	腐る	くさる	Hủ	Ôi, thiu		
+N3	剥ける	むける	Bác	Bóc, gọt		
+N3	剥く	むく	Bác	Bóc, gọt		
+N3	滑る	すべる	Hoạt	Trượt		
+N3	雪	ゆき	Tuyết	Tuyết		
+N3	積もる	つもる	Tích	Chất đống		
+N3	積む	つむ	Tích	Để lên, chất lên		
+N3	空く	あく	Không	Trống rỗng, vắng vẻ rỗi rãi		
+N3	空ける	あける	Không	Giữ chỗ		
+N3	下がる	さがる	Hạ	Giảm giá xuống		
+N3	下げる	さげる	Hạ	Hạ xuống		
+N3	冷える	ひえる	Lãnh	Lạnh, cóng		
+N3	冷やす	ひやす	Lãnh	Làm lạnh		
+N3	冷める	さめる	Lãnh	Nguội		
+N3	冷ます	さます	Lãnh	Làm nguội		
+N3	燃える	もえる	Nhiên	Cháy		
+N3	燃やす	もやす	Nhiên	Đốt cháy		
+N3	沸く	わく	Phí	Nước sôi		
+N3	沸かす	わかす	phí	Đun sôi		
+N3	お湯	おゆ	Thang	Nước nóng/sôi		
+N3	鳴る	なる	Minh	Kêu		
+N3	鳴らす	ならす	Minh	Làm cho kêu		
+N3	役に立つ	やくにたつ	Dịch lập	Có tác dụng		
+N3	役に立てる	やくにたてる	Dịch lập	Có tác dụng, có ích		
+N3	飾る	かざる	Sức	Trang trí tô điểm		
+N3	遊ぶ	あそぶ	Du	Chơi		
+N3	集まる	あつまる	Tập	Sưu tập		
+N3	踊る	おどる	Dũng	Nhảy		
+N3	思う	おもう	Tư	Suy nghĩ		
+N3	考える	かんがえる	Khảo	Nghĩ		
+N3	手伝う	てつだう	Thủ truyền	Giúp đỡ		
+N3	働く	はたらく	Động	Hoạt động lao động làm lụng		
+N3	決まる	きまる	Quyết	Luật lệ, quy định		
+N3	騒ぐ	さわぐ	Tao	Làm ồn/rùng beng		
+N3	知らせる	しらせる	Tri	Thông báo		
+N3	頼む	たのむ	Lại	Nhờ vả		
+N3	疲れる	つかれる	Bì	Mệt		
+N3	違う	ちがう	Vi	Khác		
+N3	始める	はじめる	Thủy	Bắt đầu		
+N3	続く	つづく	Tục	Tiếp tục		
+N3	暮れる	くれる	Mộ	Lặn(mặt trời), hết(ngày)		
+N3	別れる	わかれる	Biệt	Chia tay, ly biệt lìa từ hôn xa cách		
+N3	喜ぶ	よろこぶ	Hỉ	Hạnh phúc		
+N3	優勝する	ゆうしょうする	Ưu thắng	Vô địch		
+N3	笑う	わらう	Tiếu	Cười		
+N3	驚く	おどろく	Kinh	Kinh ngạc giật mình (dân tộc kinh)		
+N3	怒る	いかる	Nộ	Nổi giận bực tức  nóng giận		
+N3	殺人	さつじん	Sát nhân	Sát nhân		
+N3	幸せ（な）	しあわせ	Hạnh	Hạnh phúc may mắn		
+N3	得意（な）	とくい	Đắc ý	Giỏi khoái trí tâm đắc		
+N3	苦手（な）	にがて	Khổ thủ	Kém yếu không thích hợp		
+N3	熱心（な）	ねっしん	Nhiệt tâm	Nhiệt tình		
+N3	認め	みとめ	Nhận	Thừa nhận coi trọng xác nhận		
+N3	昇進	しょうしん	Thăng tiến	Thăng tiến		
+N3	夢中（な）	むちゅう	Mộng trung	Say mê		
+N3	観客	かんきゃく	Quan khách	Khánh hàng		
+N3	退屈（な）	たいくつ	Thoái khuất	Chán, tẻ nhạt chán trường buồn tẻ		
+N3	健康（な）	けんこう	Kiện khang	Khỏe khoắn khí huyết		
+N3	育てる	そだてる	Dục	Nuôi dạy		
+N3	苦しい	くるしい	Khổ	Cực khổ đau đớn  lam lũ		
+N3	悪口	わるぐち	Ác khẩu	Nói xấu		
+N3	平気（な）	へいき	Bình khí	Bình thản		
+N3	悔しい	くやしい	Hối	Đáng tiếc, đáng ân hận		
+N3	羨ましい	うらやましい	Tiện	Ghen tị		
+N3	才能	さいのう	Tài năng	Tài năng		
+N3	豊か	ゆたか	Phong	Phong phú		
+N3	蚊	か	Văn	Muỗi		
+N3	首	くび	Thủ	Cái cổ		
+N3	痒い	かゆい	Dưỡng	Ngứa		
+N3	大人しい	おとなしい	Đại nhân	Hiền lành		
+N3	我慢強い	がまんづよい	Ngã mạn cường	Chịu đựng giỏi		
+N3	正直（な）	しょうじき	Chính trực	Trung thực		
+N3	けち（な）			Kiệt xỉ		
+N3	我儘（な）	わがまま	Ngã tận	Ích kỉ		
+N3	積極的（な）	せっきょくてき	Tích cực tính	Tính tích cực		
+N3	消極的（な）	しょうきょくてき	Tiêu cực tính	Tính tiêu cực		
+N3	満足（な）	まんぞく	Mãn túc	Mãn nguyện		
+N3	不満（な）	ふまん	Bất mãn	Bất mãn		
+N3	不安（な）	ふあん	Bất an	Bất an		
+N3	大変（な）	たいへん	Đại biến	Vất vả		
+N3	無理（な）	むり	Vô lý	Vô lý quá sức quá khả năng		
+N3	不注意（な）	ふちゅうい	Bất chú ý	Không chú ý		
+N3	楽（な）	らく	Lạc	Thoải mái, nhàn hạ		
+N3	面倒（な）	めんどう	Diện đảo	Phiền hà, quấy rầy		
+N3	手続き	てつづき	Thủ tục	Thủ tục		
+N3	失礼（な）	しつれい	Thất lễ	Mất lịch sự		
+N3	当然（な）	とうぜん	Đương nhiên	Đương nhiên		
+N3	意外（な）	いがい	Ý ngoại	Ngoài ý muốn		
+N3	調査	ちょうさ	Điều tra	Điều tra		
+N3	事故	じこ	Sự cố	Tai nạn, sự cố		
+N3	結構（な）	けっこう	Kết cấu	Tốt, cũng được		
+N3	派手（な）	はで	Phái thủ	Lòe loẹt, màu mè		
+N3	地味（な）	じみ	Địa vị để ý âm hán khác nghĩa	Giản dị, đơn giản		
+N3	お洒落（な）	おしゃれ	Sái lạc	Thời trang thịnh hành		
+N3	変（な）	へん	Biến	Lạ, kỳ quặc		
+N3	不思議（な）	ふしぎ	Bất tư nghĩa	Bí hiểm, kỳ quái		
+N3	増し（な）	まし	Tăng	Tốt lên hơn thêm gia tăng		
+N3	無駄（な）	むだ	Vô đả	Lãng phí		
+N3	自由（な）	じゆう	Tự do	Tự do		
+N3	不自由（な）	ふじゆう	Bất tự do	Không tự do, tàn phế		
+N3	暖まる	あたたまる	Noãn	Ấm lên		
+N3	暖める	あたためる	Noãn	Làm ấm		
+N3	高まる	たかまる	Cao	Bốc lên, nâng lên		
+N3	高める	たかめる	Cao	Làm cho lên, dựng lên		
+N3	強まる	つよまる	Cường	Khỏe,mạnh lên		
+N3	強める	つよめる	Cường	Làm khỏe lên		
+N3	弱まる	よわまる	Nhược	Yếu đi		
+N3	弱める	よわめる	Nhược	Làm yếu đi		
+N3	広まる	ひろまる	Quảng	Được lan truyền		
+N3	広める	ひろめる	Quảng	Loan tin, tuyên truyền		
+N3	深まる	ふかまる	Thâm	Sâu sắc thêm		
+N3	深める	ふかめる	Thâm	Làm sâu sắc thêm		
+N3	世話	せわ	Thế thoại	Giúp đỡ		
+N3	家庭	かてい	Gia đình	Gia đình		
+N3	厳しい	きびしい	Nghiêm	Nghiêm khắc		
+N3	易しい	やさしい	Dị	Dễ		
+N3	協力する	きょうりょくする	Hiệp lực	Hiệp lực		
+N3	介護	かいご	Giới hộ	Chăm sóc		
+N3	感謝する	かんしゃする	Cảm tạ	Cảm ơn, biết ơn		
+N3	お詫び	おわび	Sá	Xin lỗi		
+N3	迷惑をかける	めいわくをかける	Mê hoặc	Làm phiền		
+N3	お辞儀	おじぎ	Từ nghi	Cúi chào		
+N3	丁寧（な）	ていねい	Đinh ninh	Lịch sự  cẩn thận		
+N3	握手	あくしゅ	Ác thủ	Bắt tay		
+N3	意地悪する	いじわるする	Ý địa ác	Tâm địa xấu, xấu bụng		
+N3	悪戯する	いたずらする	Ác hí	Nghịch ngợm		
+N3	節約する	せつやくする	Tiết ước	Tiết kiệm, dành dụm		
+N3	生活費	せいかつひ	Sinh hoạt phí	Phí sinh hoạt		
+N3	経営する	けいえいする	Kinh doanh	Quản lý kinh doanh		
+N3	反省する	はんせいする	Phản tỉnh	Kiểm điểm		
+N3	実行する	じっこうする	Thực hành	Thực hành		
+N3	進歩する	しんぽする	Tiến bộ	Tiến bộ		
+N3	変化する	へんかする	Biến hóa	Thay đổi		
+N3	発達する	はったつする	Phát đạt	Phát triển, phát đạt		
+N3	体力	たいりょく	Thể lực	Thể lực		
+N3	低下	ていか	Đê hạ	Suy giảm		
+N3	若者	わかもの	Nhã giả	Giới trẻ		
+N3	出場する	しゅつじょうする	Xuất trường	Ra mặt, ra mắt(trình diễn)		
+N3	活躍する	かつやくする	Hoạt dược	Hoạt động		
+N3	競争する	きょうそうする	Cạnh tranh	Cạnh tranh		
+N3	成績	せいせき	Thành tích	Thành tích		
+N3	応援する	おうえんする	Ứng viên	Cổ vũ, hỗ trợ		
+N3	拍手する	はくしゅする	Phách thủ	Vỗ tay		
+N3	噂する	うわさする	Đồn	Lời đồn, bàn tán		
+N3	情報	じょうほう	Tình báo	Thông tin		
+N3	流行する	りゅうこうする	Lưu hành	Lưu hành		
+N3	交換する	こうかんする	Giao hoán	Trao đổi		
+N3	宣伝する	せんでんする	Tuyên truyền	Tuyền truyền		
+N3	広告	こうこく	Quảng cáo	Quảng cáo		
+N3	注目する	ちゅうもくする	Chú mục	Tập trung sự chú ý		
+N3	通訳する	つうやくする	Thông dịch	Thông dịch		
+N3	翻訳する	ほんやくする	Phiên dịch	Phiên dịch		
+N3	伝言する	でんごんする	Truyền ngôn	Nhắn tin		
+N3	報告する	ほうこくする	Báo cáo	Báo cáo		
+N3	録画	ろくが	Lục họa	Ghi hình		
+N3	混雑する	こんざつする	Hỗn tạp	Hỗn tạp, đông đúc		
+N3	渋滞する	じゅうたいする	Sáp trệ	Tắc đường, tắc nghẽn		
+N3	衝突する	しょうとつする	Xung đột	Xung đột, va chạm		
+N3	場面	ばめん	Trường diện	Hiện trường		
+N3	被害	ひがい	Bị hại	Thiệt hại		
+N3	事故	じこ	Sự cố	Tại nạn, sự cố		
+N3	事件	じけん	Sự kiện	Sự kiện		
+N3	故障する	こしょうする	Cố chướng	Hỏng hóc, trục trặc		
+N3	修理する	しゅうりする	Tu lý	Sửa chữa		
+N3	停電	ていでん	Đình điện	Mất điện		
+N3	雷	かみなり	Lôi	Sấm sét		
+N3	調子	ちょうし	Điều tử	Tình trạng		
+N3	自信	じしん	Tự tín	Tự tin		
+N3	自慢	じまん	Tự mãn	Tự mãn		
+N3	関心	かんしん	Quan tâm	Quan tâm		
+N3	感動する	かんどうする	Cảm động	Cảm động		
+N3	興奮する	こうふんする	Hưng phấn	Hưng phấn		
+N3	感想	かんそう	Cảm tưởng	Cảm tưởng		
+N3	予想する	よそうする	Dự tưởng	Đoán trước, trù liệu		
+N3	専門	せんもん	Chuyên môn	Chuyên môn		
+N3	研究する	けんきゅうする	Nghiên cứu	Nghiên cứu		
+N3	調査する	ちょうさする	Điều tra	Điều tra		
+N3	原因	げんいん	Nguyên nhân	Nguyên nhân		
+N3	結果	けっか	Kết quả	Kết quả		
+N3	解決	かいけつ	Giải quyết	Quải quyết		
+N3	確かめる	たしかめる	Xác	Xác nhận, kiểm tra		
+N3	間違う	まちがう	Gian vi	Sai		
+N3	利用する	りようする	Lợi dụng	Sử dụng		
+N3	減る	へる	Giảm	Giảm		
+N3	理解する	りかいする	Lý giải	Lý giải		
+N3	発見する	はっけんする	Phát kiến	Phát hiện		
+N3	発明する	はつめいする	Phát minh	Phát minh		
+N3	関係する	かんけいする	Quan hệ	Quan hệ		
+N3	団体	だんたい	Đoàn thể	Đoàn thể, nhóm		
+N3	博物館	はくぶつかん	Bác học quán	Viện bảo tàng		
+N3	選挙	せんきょ	Tuyển cử	Bầu cử		
+N3	行う	おこなう	Hành	Tổ chức		
+N3	税金	ぜいきん	Thuế kim	Tiền thuế		
+N3	責任	せきにん	Trách nhiệm	Trách nhiệm		
+N3	書類	しょるい	Thư loại	Giấy tờ		
+N3	題名	だいめい	Đề danh	Nhan đề		
+N3	条件	じょうけん	Điều kiện	Điều kiện		
+N3	採用	さいよう	Thải dụng	Tuyển dụng		
+N3	締め切り	しめきり	Đế thiết	Hạn cuối		
+N3	期間	きかん	Kì gian	kì thời kì		
+N3	倍	ばい	Bối	Gấp đôi		
+N3	近道	ちかみち	Cận đạo	Đường tắt		
+N3	中心	ちゅうしん	Trung tâm	Trung tâm		
+N3	辺り	あたり	Biên	Xung quanh		
+N3	周り	まわり	Chu	Xung quanh vùng xung quanh		
+N3	穴	あな	Huyệt	Lỗ		
+N3	地面	じめん	Địa diện	Mặt đất		
+N3	掘る	ほる	Quật	Đào		
+N3	列	れつ	Liệt	Hàng ( xếp hàng)		
+N3	幅	はば	Phúc	Chiều rộng		
+N3	範囲	はんい	Phạm vi	Phạm vi		
+N3	内容	ないよう	Nội dung	Nội dung		
+N3	中身	なかみ	Trung thân	Nội dung bên trong		
+N3	特徴	とくちょう	Đặc trưng	Đặc trưng dáng đặc tính		
+N3	普通	ふつう	Phổ thông	Phổ thông, thông thường		
+N3	当たり前	あたりまえ	Đương tiền	Dĩ nhiên		
+N3	偽	にせ	Ngụy	Giả (giả dối)		
+N3	別れる	わかれる	Biệt	Chia tay, ly biệt		
+N3	国籍	こくせき	Quốc tịch	Quốc tịch		
+N3	東洋	とうよう	Đông dương	Phương Đông		
+N3	西洋	せいよう	Tây dương	Phương Tây		
+N3	比べる	くらべる	Tỷ	So sánh		
+N3	文化	ぶんか	Văn hóa	Văn hóa		
+N3	国際	こくさい	Quốc tế	Quốc tế		
+N3	支社	ししゃ	Chi xã	Chi nhánh		
+N3	企業	きぎょう	Xí nghiệp	Công ty, xí nghiệp		
+N3	発展	はってん	Phát triển	Phát triển		
+N3	自然	しぜん	Tự nhiên	Tự nhiên		
+N3	景色	けしき	Cảnh sắc	Phong cảnh		
+N3	宗教	しゅうきょう	Tôn giáo	Tôn giáo		
+N3	愛	あい	Ái	Yêu		
+N3	が　届く	とどく	Giới	Được gửi đến		
+N3	届ける	とどける	Giới	Chuyển đến		
+N3	掻く	かく	Tao	Gãi, cào, bới		
+N3	掴む	つかむ	Quặc	Tóm, chộp		
+N3	吃驚する	びっくりする	cật kinh	Ngạc nhiên, giật mình		
+N3	握る	にぎる	Ác	Bắt, bíu, nắm		
+N3	押さえる	おさえる	Áp	Giữ, ôm(bụng)		
+N3	が　近づく	ちかづく	Cận	Đến gần, tới gần		
+N3	近づける	ちかづける	Cận	Kết thân, mang lại gần		
+N3	が　合う	あう	Hợp	Chạm mặt		
+N3	不図	ふと	Bất đồ	Đột nhiên		
+N3	合わせる	あわせる	Hợp	Hiệp sức		
+N3	が　当たる	あたる	Đương	Bị đánh		
+N3	当てる	あてる	Đương	Đánh trúng		
+N3	比べる	くらべる	Tỷ	So sánh		
+N3	似合う	にあう	Tự hợp	Hợp		
+N3	似る	にる	Tự	Giống		
+N3	似せる	にせる	Tự	Bắt chước		
+N3	分かれる	わかれる	Phân	Phân chia		
+N3	分ける	わける	Phân	Chia		
+N3	財産	ざいさん	Tài sản	Tài sản		
+N3	足す	たす	Túc	Cộng vào, thêm vào		
+N3	薄い	うすい	Bạc	Nhạt, mỏng		
+N3	塩	しお	Diêm	Muối		
+N3	引く	ひく	Dẫn	Trừ		
+N3	が　増える	ふえる	Tăng	Tăng lên		
+N3	増やす	ふやす	Tăng	Làm tăng lên		
+N3	が減る	へる	Giảm	Giảm		
+N3	減らす	へらす	Giảm	Làm giảm		
+N3	店長	てんちょう	Điếm trường	Chủ tiệm		
+N3	が返る	かえる	Phản	Được trả lại		
+N3	返す	かえす	Phản	Trả lại		
+N3	譲る	ゆずる	Nhượng	Nhường nhịn, nhượng bộ		
+N3	が助かる	たすかる	Trợ	Được giúp		
+N3	助ける	たすける	Trợ	Giúp đỡ		
+N3	虐める	いじめる	Ngược	Bị bắt nạt		
+N3	騙す	だます	Phiến	Lừa đảo, lạm dụng		
+N3	独身	どくしん	Độc thân	Độc thân		
+N3	女性	じょせい	Nữ giới	Nữ giới		
+N3	付き合う	つきあう	Phó hợp	Hẹn hò		
+N3	盗む	ぬすむ	Đạo	Ăn trộm		
+N3	留守中	るすちゅう	Lưu thủ trung	Trong khi vắng nhà		
+N3	が刺さる	ささる	Thích	Mắc, hóc		
+N3	刺す	さす	Thích	Đâm, chọc		
+N3	殺す	ころす	Sát	Giết		
+N3	が隠れる	かくれる	Ẩn	Ẩn nấp, núp		
+N3	隠す	かくす	Ẩn	Che giấu		
+N3	が埋まる	うまる	Mai	Bị lấp/chôn		
+N3	埋める	うめる	Mai	Chôn lấp		
+N3	囲む	かこむ	Vi	Bao quanh, vây hãm		
+N3	が詰まる	つまる	Cật	Chặt, đầy		
+N3	詰める	つめる	Cật	Nhét vào, tống vào		
+N3	開く	ひらく	Khai	Mở		
+N3	閉じる	とじる	Bế	Đóng		
+N3	が飛ぶ	とぶ	Phi	Bay		
+N3	飛ばす	とばす	Phi	Làm cho bay		
+N3	振る	ふる	Chấn	Vẫy (tay)		
+N3	捲る	めくる	Quyển	Xắn, quấn		
+N3	見かける	みかける	Kiến	Tình cờ gặp		
+N3	確かめる	たしかめる	Xác	Xác nhận, kiểm tra		
+N3	試す	ためす	Thí	Mặc thử		
+N3	洋服	ようふく	Dương phục	Quần áo kiểu Tây Âu		
+N3	繰り返す	くりかえす	Sào phản	Lặp lại		
+N3	体操する	たいそうする	Thể thao	Tập thể dục		
+N3	訳す	やくす	Dịch	Dịch		
+N3	行う	おこなう	Hành	Tổ chức		
+N3	が間違う	まちがう	Gian vi	Bị sai		
+N3	間違える	まちがえる	Gian vi	Làm sai		
+N3	許す	ゆるす	Hứa	Tha thứ, tha lỗi		
+N3	謝る	あやまる	Tạ	Xin lỗi		
+N3	が慣れる	なれる	Quán	Quen		
+N3	慣らす	ならす	Quán	Làm quen, khởi động		
+N3	が立つ	たつ	Lập	Bị đứng		
+N3	立てる	たてる	Lập	Đứng lên		
+N3	が建つ	たつ	Kiến	Được xây		
+N3	建てる	たてる	Kiến	Xây lên		
+N3	が育つ	そだつ	Dục	Lớn lên, khôn lớn		
+N3	育てる	そだてる	Dục	Nuôi, dạy		
+N3	が生える	はえる	Sinh	Mọc, phát triển		
+N3	生やす	はやす	Sinh	Để dài (râu)		
+N3	が汚れる	よごれる	Ô	Bị bẩn		
+N3	汚す	よごす	Ô	Làm bẩn		
+N3	が壊れる	こわれる	Hoại	Bị hỏng		
+N3	壊す	こわす	Hoại	Làm hỏng		
+N3	が割れる	われる	Cát	Bị vỡ		
+N3	割る	わる	Cát	Làm vỡ		
+N3	が折れる	おれる	Triết	Gãy		
+N3	折る	おる	Triết	Làm gãy		
+N3	が破れる	やぶれる	Phá	Rách		
+N3	破る	やぶる	Phá	Xé rách		
+N3	が曲がる	まがる	Khúc	Bị gập, cong		
+N3	曲げる	まげる	Khúc	Gập, bẻ cong		
+N3	が外れる	はずれる	Ngoại	Rời ra, tách ra		
+N3	外す	はずす	Ngoại	Làm rời ra, tách ra		
+N3	が揺れる	ゆれる	Dao	Bi rung		
+N3	揺らす	ゆらす	Dao	Rung, đung đưa		
+N3	が流れる	ながれる	Lưu	Chảy, trôi đi		
+N3	流す	ながす	Lưu	Cho chảy		
+N3	都心	としん	Đô tâm	Trung tâm		
+N3	が濡れる	ぬれる	Nhu	Bị ướt		
+N3	濡らす	ぬらす	Nhu	Làm ướt		
+N3	が迷う	まよう	Mê	Lạc đường		
+N3	悩む	なやむ	Não	Phiền muội, lo lắng		
+N3	が慌てる	あわてる	Hoảng	Luống cuống, vội vàng		
+N3	が覚める	さめる	Giác	Tỉnh giấc, tỉnh dậy		
+N3	覚ます	さます	Giác	Làm cho tỉnh lại		
+N3	夜中	よなか	Dạ trung	Giữa đêm		
+N3	が眠る	ねむる	Miên	Ngủ		
+N3	緊張する	きんちょうする	Khẩn trương	Căng thẳng, lo lắng		
+N3	祈る	いのる	Kì	Cầu nguyện		
+N3	祝う	いわう	Chúc	Chúc mừng		
+N3	感じる	かんじる	Cảm	Cảm thấy		
+N3	濃い	こい	Nùng	Nồng, đậm		
+N3	薄い	うすい	Bạc	Nhạt mỏng mảnh dẻ		
+N3	酸っぱい	すっぱい	Toan	Chua		
+N3	臭い	くさい	Xú	Thối, tanh		
+N3	可笑しい	かわいい	Khả tiếu	Buồn cười		
+N3	格好いい	かっこいい	Cách hảo	Đẹp trai, bảnh bao		
+N3	旨い	うまい	chỉ	Ngon		
+N3	親しい	したしい	Thân	Thân thiện, gần gũi		
+N3	詳しい	くわしい	Tường	Tường tận, tỉ mỉ		
+N3	細かい	こまかい	Tế	Chi tiết, chi li		
+N3	浅い	あさい	Thiển	Nông, cạn		
+N3	硬い/固い	かたい	Ngạch/Cố	Cứng, dai		
+N3	温い	ぬるい	Ôn	Nguội		
+N3	眩しい	まぶしい	Huyễn	Chói mắt, sáng chói		
+N3	蒸し暑い	むしあつい	Chưng thử	Nóng ẩm		
+N3	清潔（な）	せいけつ	Thanh khiết	Thanh khiết, sạch sẽ		
+N3	新鮮（な）	しんせん	Tân tiến	Tươi, mới		
+N3	豊か（な）	ゆたか	Phong	Giàu có		
+N3	立派（な）	りっぱい	Lập phái	Siêu		
+N3	正確（な）	せいかく	Chính xác	Chính xác		
+N3	確か（な）	たしか	Xác	Xác thực		
+N3	重要（な）	じゅうよう	Trọng yếu	Trọng yếu		
+N3	必要（な）	ひつよう	Tất yếu	Cần thiết		
+N3	勿体無い（な）	もったいない	Vật thể vô	Lãng phí, hoang phí		
+N3	凄い	すごい	Thê	Giỏi, xuất sắc kinh khủng		
+N3	酷い	ひどい	Khốc	Kinh khủng, khủng khiếp		
+N3	激しい	はげしい	Kích	Mãnh liệt		
+N3	そっくり（な）			Giống		
+N3	急（な）	きゅう	cấp	Gấp		
+N3	適当（な）	てきとう	Thích đương	Thích hợp, vừa phải		
+N3	特別（な）	とくべつ	Đặc biệt	Đặc biệt		
+N3	完全（な）	かんぜん	Hoàn toàn	Hoàn toàn		
+N3	盛ん（な）	さかん	Thịnh	Thịnh vượng		
+N3	様々（な）	さまざま	Dạng	Nhiều loại		
+N3	可能（な）	かのう	Khả năng	Khả năng		
+N3	不可能（な）	ふかのう	Bất khả năng	Không khả thi		
+N3	基本的（な）	きほんてき	Cơ bản đích	Tính cơ bản		
+N3	国際的（な）	こくさいてき	Quốc tế đích	Tính quốc tế		
+N3	ばらばら（な）			Bừa bộn, lung tung		
+N3	ぼろぼろ（な）			Rách nát		
+N3	読書する	どくしょ	Độc thư	Đọc sách		
+N3	演奏	えんそう	Diễn tẫu	Trình diễn, biểu diễn		
+N3	芸術	げいじゅつ	Nghệ thuật	Nghệ thuật		
+N3	検査する	ちょうさする	Kiểm tra	Kiểm tra		
+N3	胃	い	Vị	Dạ dày		
+N3	血液	けつえき	Huyết dịch	Máu		
+N3	流れる	ながれる	Lưu	Chảy, trôi đi		
+N3	治療する	ちりょうする	Trị liệu	Trị liệu		
+N3	症状	しょうじょう	Chứng trạng	Triệu chứng		
+N3	鼻水	はなみず	Tị thủy	Nước mũi		
+N3	予防する	よぼうする	Dự phòng	Dự phòng		
+N3	栄養	えいよう	Vinh dưỡng	Dinh dưỡng		
+N3	手術	しゅじゅつ	Thủ thuật	Phẫu thuật		
+N3	死亡する	しぼうする	Tử vong	Tử vong		
+N3	命	いのち	Mệnh	Cuộc sống		
+N3	一生	いっしょう	Sinh	Cuộc đời, suốt đời		
+N3	誤解する	ごかいする	Ngộ giải	Hiểu nhầm		
+N3	後悔	こうかい	Hậu hối	Hối hận		
+N3	訳	わけ	Dịch	Lý do		
+N3	態度	たいど	Thái độ	Thái độ		
+N3	癖	くせ	Phích	Thói quen		
+N3	礼儀	れいぎ	Lễ nghi	Lễ nghi		
+N3	文句	もんく	Văn cú	Kêu ca, phàn nàn		
+N3	表情	ひょうじょう	Biểu tình	Biểu tình		
+N3	表面	ひょうめん	Biểu diện	Bề ngoài, bề mặt		
+N3	禁煙する	きんえんする	Cấm yên	Cấm hút thuốc		
+N3	禁止する	きんしする	Cấm chỉ	Cấm		
+N3	完成する	かんせいする	Hoàn thành	Hoàn thành		
+N3	課題	かだい	Khóa đề	Chủ đề		
+N3	例外	れいがい	Lệ ngoại	Ngoại lệ		
+N3	基本	きほん	Cơ bản	Cơ bản		
+N3	記録する	きろくする	Kí lục	Ghi chép, ghi lại. kỉ lục		
+N3	状態	じょうたい	Trạng thái	Trạng thái		
+N3	出来事	できごと	Xuất lai sự	Việc đã xảy ra		
+N3	場面	ばめん	Trường diện	Hiện trường, bối cảnh		
+N3	機会	きかい	Cơ hội	Cơ hội		
+N3	距離	きょり	Cự ly	Cư ly		
+N3	提案する	ていあんする	Đề án	Đề xuất		
+N3	やり取りする	やりとりする	Thủ	Trao đổi		
+N3	知識	ちしき	Tri thức	Tri thức		
+N3	実力	じつりょく	Thực lực	Thực lực		
+N3	手段	しゅだん	Thủ đoạn	Phương pháp, thủ đoạn		
+N3	代表する	だいひょうする	Đại biểu	Đại biểu		
+N3	影響する	えいきょうする	Ảnh hưởng	Ảnh hưởng		
+N3	効果	こうか	Hiệu quả	Hiệu quả		
+N3	印象	いんしょう	Ấn tượng	Ấn tượng		
+N3	印	しるし	Ấn	Dấu hiệu		
+N3	合図	あいず	Hợp đồ	Dấu hiệu		
+N3	共通する	きょうつうする	Cộng thông	Điểm chung		
+N3	強調する	きょうちょうする	Cường điều	Nhấn mạnh		
+N3	大事	だいじ	Đại sự	Quan trọng		
+N3	説明する	せつめいする	Thuyết minh	Thuyết minh		
+N3	省略する	しょうりゃくする	Tỉnh lược	Lược bỏ		
+N3	詳しい	くわしい	Tường	Tường tận, cụ thể		
+N3	挑戦する	ちょうせんする	Thiêu chiến	Khiêu chiến, thách thức		
+N3	やる気	やるき	Khí	Có hứng thú làm		
+N3	勇気	ゆうき	Dũng khí	Dũng khí		
+N3	資格	しかく	Tư cách	Tư cách		
+N3	弁護士	べんごし	Biện hộ sĩ	Luật sư		
+N3	申請する	しんせいする	Thân thỉnh	Yêu cầu, thỉnh cầu		
+N3	通帳	つうちょう	Thông trướng	Sổ tiết kiệm sổ tài khoản ngân hàng		
+N3	貯金する	ちょきんする	Trữ kim	Tiết kiệm, dành dụm		
+N3	本人	ほんにん	Bản nhân	Người chính		
+N3	契約する	けいやくする	Khế ước	Hợp đồng		
+N3	証明する	しょうめいする	Chứng minh	Chứng minh		
+N3	変更する	へんこうする	Biến canh	Sửa đổi		
+N3	保存する	ほぞんする	Bảo tồn	Bảo tồn		
+N3	保護する	ほごする	Bảo hộ	Bảo hộ		
+N3	郊外	こうがい	Giao ngoại	Ngoại ô		
+N3	都心	としん	Đô tâm	Trung tâm		
+N3	資源	しげん	Tư nguyên	Tài nguyên		
+N3	有効	ゆうこう	Hữu hiệu	Hữu hiệu		
+N3	不足する	ふそくする	Bất túc	Không đủ		
+N3	平均する	へいきんする	Bình quân	Trung bình		
+N3	割合	わりあい	Cát hợp	Tỉ lệ		
+N3	商売する	しょうばいする	Thương mại	Thương mại		
+N3	商品	しょうひん	Thương phẩm	Sản phẩm		
+N3	質	しつ	Chất	Chất		
+N3	型	かた	Hình	Mẫu, khuôn		
+N3	生産する	せいさんする	Sinh sản	Sản xuất		
+N3	農業	のうぎょう	Nông nghiệp	Nông nghiệp		
+N3	消費する	しょうひする	Tiêu phí	Tiêu phí		
+N3	物価	ぶっか	Vật giá	Giá cả		
+N3	倒産する	とうさんする	Đảo sản	Phá sản		
+N3	携帯	けいたい	Huề đới	Cầm tay		
+N3	現代	げんだい	Hiện đại	Hiện đại		
+N3	情報	じょうほう	Tình báo	Thông tin		
+N3	世紀	せいき	Thế kỉ	Thế kỉ		
+N3	文化	ぶんか	Văn hóa	Văn hóa		
+N3	都市	とし	Đô thị	Thành phố		
+N3	地方	ちほう	Địa phương	Địa phương		
+N3	戦争する	せんそうする	Chiến tranh	Chiến tranh		
+N3	平和	へいわ	Bình hòa	Hòa bình		
+N3	が上る	のぼる	Thượng	Leo lên		
+N3	階段	かいだん	Giai đoạn	Cầu thang		
+N3	坂	さか	Phản	Dốc		
+N3	下る	くだる	Hạ	Đi xuống		
+N3	が進む	すすむ	Tiến	Tiến lên		
+N3	進める	すすめる	tiến	Đi tiến lên		
+N3	が通る	とおる	Thông	Đi qua		
+N3	通す	とおす	thông	Xuyên qua		
+N3	光	ひかり	Quang	Ánh sáng		
+N3	布	ぬの	Bố	Vải		
+N3	空気	くうき	Không khí	Không khí		
+N3	が越える/超える	こえる	Việt/Triệu	Vượt qua		
+N3	が過ぎる	すぎる	Quá	Quá		
+N3	過ごす	すごす	Quá	Trải qua		
+N3	が移る	うつる	Di	Di chuyển		
+N3	移す	うつす	Di	Chuyển		
+N3	本社	ほんしゃ	Bản xã	Trụ sở chính		
+N3	連れる	つれる	Liên	Dẫn, dắt		
+N3	が寄る	よる	Kỳ	Ghé thăm		
+N3	寄せる	よせる	Kỳ	Ghé vào		
+N3	奨学金	しょうがくきん	Tưởng học kim	Học bổng		
+N3	成績	せいせき	Thành tích	Thành tích		
+N3	与える	あたえる	Dữ	Cung cấp, đưa		
+N3	得る	える	Đắc	Đạt được		
+N3	が向く	むく	Hướng	Đối diện		
+N3	向ける	むける	Hướng	Quay, hướng đến		
+N3	勧める	すすめる	Khuyến	Mời, rủ, gợi ý		
+N3	薦める	すすめる	Tiến	Gợi ý, giới thiệu		
+N3	任せる	まかせる	Nhiệm	Để cho ai làm gì		
+N3	守る	まもる	Thủ	Giữ, tuân thủ		
+N3	争う	あらそう	Tranh	Gây gổ, tranh nhau		
+N3	望む	のぞむ	Vọng	Ước		
+N3	信じる	しんじる	Tín	Tin tưởng		
+N3	が　通じる	つうじる	Thông	Thông qua		
+N3	飽く	あく	Bão	Chán		
+N3	思いつく	おもいつく	Tư	Nghĩ		
+N3	思いやる	おもいやる	Tư	Quan tâm, thông cảm		
+N3	熱中する	ねっちゅうする	Nhiệt trung	Nghiện (karaoke)		
+N3	暮らす	くらす	Mộ	Sinh sống		
+N3	巻く	まく	Quyển	Quấn		
+N3	結ぶ	むすぶ	Kết	Buộc		
+N3	紐	ひも	Nữu	Dây		
+N3	が済む	すむ	Tế	Kết thúc		
+N3	済ます	すます	Tế	Kết thúc		
+N3	出来る	できる	Xuất lai	Hoàn thành, có thể		
+N3	切れる	きれる	Thiết	Cắt, hết		
+N3	切らす	きらす	Thiết	Hết mất tiêu		
+N3	が伝わる	つたわる	Truyền	Truyền đi		
+N3	伝える	つたえる	Truyền	Truyền đi nhắn dạy dỗ		
+N3	が続く	つづく	Tục	Tiếp tục		
+N3	続ける	つづける	Tục	Tiếp tục còn lằng nhằng		
+N3	が繋がる	つながる	Hệ	Kết nối buộc vào liên hệ		
+N3	繋ぐ	つなぐ	Hệ	Kết nối		
+N3	繋げる	つなげる	Hệ	Làm chặt thêm		
+N3	伸びる	のびる	Thân	Cao lên, phát triển lên		
+N3	伸ばす	のばす	Thân	Làm cao/phát triển lên		
+N3	延びる	のびる	Duyên	Trì hoãn		
+N3	延ばす	のばす	Duyên	Hoãn		
+N3	が重なる	かさなる	Trọng	Chồng lên chồng chất		
+N3	重ねる	かさねる	Trọng	Chồng		
+N3	が広がる	ひろがる	Quảng	Rộng		
+N3	広げる	ひろげる	Quảng	Mở rộng		
+N3	が載る	のる	Tải	Lên, vừa		
+N3	載せる	のせる	Tải	Cho lên, cho vào		
+N3	が　揃う	そろう	Tiễn	Thu thập		
+N3	揃える	そろえる	Tiễn	Tập hợp		
+N3	が　纏まる	まとまる	Triền	Tập hợp, thống nhất		
+N3	纏める	まとめる	Triền	Tập hợp		
+N3	が付く	つく	Phó	Dính, gắn, có		
+N3	付ける	つける	Phó	Gắn, thêm vào		
+N3	が貯まる	たまる	Trữ	Tiết kiệm		
+N3	貯める	ためる	Trữ	Tiết kiệm		
+N3	が交じる/混じる	まじる	Giao/Hỗn	Giao vào, lẫn vào		
+N3	が交ざる/混ざる	まざる	Giao/Hỗn	Lẫn vào		
+N3	交ぜる/混ぜる	まぜる	Giao/Hỗn	Trộn vào		
+N3	が溶ける/解ける	とける	Dong/Giải	Giải quyết, giải đông chảy tan ra		
+N3	解く/溶く/溶かす	とく/とかす	Dong/Giải	Giải quyết, giải đông		
+N3	含む	ふくむ	Hàm	Bao gồm		
+N3	含める	ふくめる	Hàm	Bao gồm		
+N3	が　抜ける	ぬける	Bạt	Tháo, tuột		
+N3	抜く	ぬく	Bạt	Lấy ra		
+N3	が現れる	あらわれる	Hiện	Xuất hiện, hiện ra		
+N3	現す	あらわす	Hiện	Đã xuất hiện		
+N3	が表れる	あらわれる	Biểu	Hiện ra		
+N3	表す	あらわす	Biểu	Biểu thị, biểu lộ		
+N3	が散る	ちる	Tàn	Tàn		
+N3	散らす	ちらす	Tàn	Tàn		
+N3	差す	さす	Sai	Giương, giơ		
+N3	時間	じかん	thời gian	thời gian		
+N3	現在	げんざい	hiện tại	hiện tai		
+N3	将来の夢	しょうらいのゆめ	tương lai mộng	ước mơ của tương lai		
+N3	早朝	そうちょう	tảo triều	sáng sớm		
+N3	昼間は暖かい	ひるまはあたたかい	trú gian noãn	sự ấm áp của buổi trưa		
+N3	日中	にっちゅう	NHẬT TRUNG	ban ngày		
+N3	夜中	やちゅう	dạ trung	ban đêm		
+N3	真夜中	まよなか	chân dạ trung	nữa đêm		
+N3	深夜	しんや	thâm dạ	nửa đêm		
+N3	平日	へいじつ	bình nhật	ngày thường		
+N3	休日	きゅうじつ	hưu nhật	ngày nghỉ		
+N3	祝日	しゅくじつ	lễ nhật	ngày lễ		
+N3	年末年始	ねんまつねんし	niên mạt niên thủy	đầu năm cuối năm		
+N3	上旬	じょうじゅん	thượng tuần	thượng tuần 10 ngày đầu tháng		
+N3	初旬	しょじゅ	sơ tuần	thượng tuần 10 ngày đầu tháng		
+N3	中旬	ちゅうじゅ	trung tuần	trung tuần 10 ngày giữa tháng		
+N3	下旬	げじゅん	hạ tuần	hạ tuần 10 ngày cuối tháng		
+N3	連休	れんきゅう	liên hưu	kì nghỉ dài		
+N3	お盆休み	おぼんやすみ	bồn hưu	nghỉ lễ obon		
+N3	年中無休	ねんちゅうむきゅう	niên trung vô hưu	cả năm không nghỉ		
+N3	家族	かぞく	gia tộc	gia định		
+N3	父親	ちちおや	phụ thân	phụ thân		
+N3	母親	ははおや	mẫu thân	mẫu thân		
+N3	親	おや	thân	cha mẹ		
+N3	両親	りょうしん	lưỡng thân	cha mẹ		
+N3	祖父	そふ	tổ phụ	ông		
+N3	祖母	そぼ	tổ mẫu	bà		
+N3	叔父	おじ	thúc phụ	bác ,chú, cậu		
+N3	叔母	おば	thúc mẫu	bác cô dì		
+N3	息子	むすこ	tức tử	con trai		
+N3	娘	むすめ	nương	con gái		
+N3	姪	めい	điệt	cháu gái		
+N3	甥	おい	sanh	cháu trai		
+N3	孫	まご	tôn	cháu( nói chung cách ông bà gọi)		
+N3	嫁	よめ	giá	con dâu		
+N3	長男	ちょうなん	trường nam	trưởng nam con trai cả		
+N3	次男	じなん	thứ nam	thứ nam		
+N3	三男	さんなん	tam nam	con trai thứ 3		
+N3	長女	ちょうじょ	trưởng nữ	trưởng nữ con gái đầu		
+N3	次女	じじょ	thứ nữ	thứ nữ		
+N3	三女	さんじょ	tam nữ	con gái thứ 3		
+N3	親戚	しんせき	thân thích	thân thích thân thuộc thân quen		
+N3	親類	しんるい	thân loại	họ hàng		
+N3	友人	ゆうじん	hữu nhân	bạn thân		
+N3	知人	ちじん	tri nhân	người quen		
+N3	知り合い	しりあい	tri hợp	người quen		
+N3	先輩	せんぱい	tiền bối	tiền bối		
+N3	後輩	こうはい	hậu bối	hậu bối		
+N3	上司	じょうし	thượng khả	cấp trên		
+N3	部下	ぶか	bộ hạ	bền dưới cấp dưới		
+N3	同僚	どうりょう	đồng niêu	bạn đồng nghiệp		
+N3	仲間	まなか	trọng gian	bạn bè bạn cùng cty		
+N3	同級生	どうきゅうせい	đồng cấp sinh	bạn học cùng lớp		
+N3	家庭	かてい	gia đình	gia đình		
+N3	家	うち	gia	nhà		
+N3	実家	じっか	thực gia	nhà riêng( nhà của bố mẹ đẻ)		
+N3	独身	どくしん	độc thân	độc thân		
+N3	食べる	たべる	thực	ăn		
+N3	飲む	のむ	ẩm	uống		
+N3	噛む	かむ	giảo	cắn		
+N3	齧る	かじる	niết	ngoạm gặm nhấm		
+N3	舐める	なめる	thỉ	liếm		
+N3	食事を取る	しょくじをとる	thực sự thụ	ăn uống,dùng bữa		
+N3	酔う	よう	túy	say		
+N3	酔っ払う	よっぱらう	túy phất	say rượu bia		
+N3	朝食	ちょうしょく	triều thực	bữa sáng		
+N3	朝ごはん	あさごはん	triều	bữa sáng		
+N3	昼食	ちゅうしょく	trú thực	bữa trưa		
+N3	昼ごはん	ひるごはん	trú	bữa trưa		
+N3	夕食	ゆうしょく	tịch thực	bữa tối		
+N3	晩ごはん	ばんごはん	văn	bữa tối		
+N3	おやつ			đồ nhắm đồ ăn vặt		
+N3	夜食	やしょく	dạ thưc	ăn đêm		
+N3	弁当	べんとう	biện dương	cơm hộp		
+N3	定食	ていしょく	định thực	suất ăn		
+N3	惣菜	そうざい	vật thái	món ăn thường ngày, thức ăn thường ngày		
+N3	食品	しょくひん	thực phẩm	thực phẩm		
+N3	冷凍食品	れいとうしょくひん	lãnh đông thực phẩm	đồ ăn đông lạnh		
+N3	インスタント食品	インスタントしょくひん	thực phẩm	đồ ăn liền		
+N3	お腹が空く	おなかがすく	phúc không	đói bụng		
+N3	喉が渇く	のどがかわく	hầu khát	khát nước		
+N3	食欲がある	しょくよくがある	thực dục	thèm ăn		

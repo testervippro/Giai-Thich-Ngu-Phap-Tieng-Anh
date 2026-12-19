@@ -26,6 +26,8 @@
     .tchip b { font-weight:600; color:var(--muted); margin-left:4px; font-size:12px; }
     .tchip.on { background:var(--accentbg); border-color:var(--accent); color:var(--accent); font-weight:700; }
     .tchip.on b { color:var(--accent); }
+    .books { margin-top:-2px; }
+    .books .lbl { font-size:13px; color:var(--muted); align-self:center; margin-right:2px; }
     .desc { font-size:13.5px; color:var(--muted); margin:0 0 10px; padding:7px 11px; border-left:3px solid var(--accent); border-radius:6px; background:var(--card); }
     .cnt { font-size:13px; color:var(--muted); margin:0 0 8px; }
     .it { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin:0 0 8px; display:grid; grid-template-columns:3.4em minmax(0,1fr); gap:0 10px; content-visibility:auto; contain-intrinsic-size:auto 92px; }
@@ -65,6 +67,7 @@
     <select id="vid" aria-label="Video" title="Lọc theo video người bản xứ nói cụm"><option value="0">🎬 Mọi cụm</option><option value="1">🎬 Có video (kể cả clip bù)</option><option value="2">🎬 Video đúng nguyên cụm</option><option value="3">🎬 Đủ 10 video đúng cụm</option><option value="-1">🚫 Chưa có video nào</option><option value="-2">🔸 Chỉ có clip bù (chưa đúng cụm)</option></select>
   </div>
   <div class="chips" id="types" role="group" aria-label="Loại"></div>
+  <div class="chips books" id="books" role="group" aria-label="Bộ sách / nguồn"></div>
   <div class="desc" id="desc" hidden></div>
   <div class="cnt" id="cnt"></div>
   <div id="loading">Đang tải…</div>
@@ -114,6 +117,10 @@
     order.map(t => `<button class="tchip" data-t="${t}">${esc(T[t])}<b>${fmt(typeCount[t])}</b></button>`).join('');
   const srcCount = {}; I.forEach(x => x.ss.forEach(s => srcCount[s] = (srcCount[s] || 0) + 1));
   $('src').innerHTML = '<option value="">Mọi nguồn</option>' + Object.keys(S).filter(s => srcCount[s]).map(s => `<option value="${s}">${esc(S[s].name)} (${fmt(srcCount[s])})</option>`).join('');
+  // hàng chip "Bộ sách": bấm để chỉ hiện cụm của một nguồn (bấm lại để bỏ) — đồng bộ với ô chọn nguồn
+  const shortName = s => S[s].name.replace(/\s*\(.*?\)\s*/g, ' ').trim();
+  $('books').innerHTML = '<span class="lbl">📚 Bộ sách:</span>' + Object.keys(S).filter(s => srcCount[s]).sort((a, b) => srcCount[b] - srcCount[a])
+    .map(s => `<button class="tchip schip" data-s="${s}" title="${esc(S[s].name)}">${esc(shortName(s))}<b>${fmt(srcCount[s])}</b></button>`).join('');
   $('src').value = st.src; $('q').value = st.q;
   $('lead').innerHTML = `<b>${fmt(I.length)} cụm</b> từ ${Object.keys(srcCount).length} bộ — một ô tìm duy nhất cho thành ngữ, phrasal verb, collocation, mẫu câu IELTS, câu hàng ngày, cụm trong phim, câu theo tình huống, cấu trúc nói và tiếng Anh IT.`;
 
@@ -180,7 +187,9 @@
   function render(reset) {
     const terms = filter();
     const sel = [...st.types];
-    document.querySelectorAll('.tchip').forEach(b => b.classList.toggle('on', b.dataset.t === '*' ? !st.types.size : st.types.has(b.dataset.t)));
+    document.querySelectorAll('#types .tchip').forEach(b => b.classList.toggle('on', b.dataset.t === '*' ? !st.types.size : st.types.has(b.dataset.t)));
+    document.querySelectorAll('#books .schip').forEach(b => b.classList.toggle('on', b.dataset.s === st.src));
+    $('src').value = st.src;
     $('exOnly').classList.toggle('on', st.ex); $('viOnly').classList.toggle('on', st.vi); $('vid').value = st.vid;
     const dtxt = sel.length === 1 ? DESC[sel[0]] : sel.length > 1 ? sel.map(t => `<b>${esc(T[t])}</b>`).join(' + ') + ' (gộp các loại đã chọn).' : '';
     $('desc').hidden = !dtxt; $('desc').innerHTML = sel.length === 1 ? `<b>${esc(T[sel[0]])}</b> — ${esc(DESC[sel[0]].split(' — ').slice(1).join(' — '))}` : dtxt;
@@ -196,6 +205,10 @@
   $('exOnly').onclick = () => { st.ex = !st.ex; render(true); };
   $('viOnly').onclick = () => { st.vi = !st.vi; render(true); };
   $('vid').addEventListener('change', e => { st.vid = +e.target.value; store.set('vidLv', st.vid); render(true); });
+  $('books').addEventListener('click', e => {
+    const b = e.target.closest('.schip'); if (!b) return;
+    st.src = st.src === b.dataset.s ? '' : b.dataset.s; render(true);
+  });
   $('types').addEventListener('click', e => {
     const b = e.target.closest('.tchip'); if (!b) return;
     const t = b.dataset.t;

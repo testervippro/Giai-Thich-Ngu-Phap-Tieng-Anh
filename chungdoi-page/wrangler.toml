@@ -1,0 +1,10 @@
+name = "minhvuong-dieulinh"
+compatibility_date = "2025-01-01"
+
+routes = [
+  { pattern = "minhvuongdieulinh.date", custom_domain = true },
+  { pattern = "www.minhvuongdieulinh.date", custom_domain = true }
+]
+
+[assets]
+directory = "./web"

@@ -51,14 +51,24 @@
     .card .done { font-size:12px; color:var(--good,#15803d); }
     .card.ok { opacity:.55; }
     .note { color:var(--muted); font-size:13px; margin-top:12px; }
+    .mode { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
+    .wl span { display:inline-block; font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:14.5px; color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:0 5px; margin:2px 3px 0 0; cursor:help; letter-spacing:0; }
+    .wcard .k { font-size:26px; }
+    .hidden { display:none; }
     @media (max-width:560px) { .arts li { grid-template-columns:2em 1fr; } .arts .src { grid-column:2; width:fit-content; } .arts a, .arts .nk, .arts .vg { grid-column:2; } .lv th, .lv td { padding:8px 8px; } }
   </style>
 <link rel="stylesheet" href="../assets/ui.css">
+<script src="doc-bao-1000.js"></script>
 <script src="../assets/ui.js" data-section="Tiếng Nhật" data-title="Đọc bài gặp đủ Kanji"></script>
 </head>
 <body>
 <main>
   <h1>📰 Đọc ít bài nhất mà gặp đủ Kanji</h1>
+  <div class="mode" id="mode">
+    <button class="btn on" data-m="kanji">🈶 Gặp đủ 2136 Kanji</button>
+    <button class="btn" data-m="w1k">💬 Gặp đủ 1000 từ thông dụng</button>
+  </div>
+  <section id="secKanji">
   <p class="lead" id="lead"></p>
 
   <table class="lv" id="lv">
@@ -77,6 +87,19 @@
     <span id="okCount" class="note" style="margin:0"></span>
   </div>
   <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="secW1k" class="hidden">
+  <p class="lead" id="wLead"></p>
+  <table class="lv">
+    <thead><tr><th>Đọc từ bài 1 đến</th><th>Số từ đã gặp</th><th>% trong 1000 từ</th><th>Trong 300 từ hay gặp nhất</th></tr></thead>
+    <tbody id="wBody"></tbody>
+  </table>
+  <p class="note">Bấm vào từng mức để xem bài cần đọc thêm. Mỗi bài ghi các <b>từ mới gặp</b>; rê chuột / chạm vào từ để xem cách đọc và nghĩa. Danh sách từ: 1000 từ đầu của bộ <a href="../jp2000-full/">2000 từ tiếng Nhật thông dụng</a> (xếp theo tần suất); động từ và tính từ -i khớp cả dạng chia.</p>
+  <h2 id="wMissTitle"></h2>
+  <div class="grid" id="wGrid"></div>
+  </section>
+
   <p class="note">Nguồn bài: Qiita (IT) và Hatena Blog (đời sống), quét phần chữ của bài (bỏ khối code, bỏ bài tác giả đặt noai/noindex). Mỗi lượt chọn bài có nhiều chữ chưa gặp nhất, rồi bỏ bài thừa (bài toán set cover).</p>
 </main>
 <script>
@@ -141,6 +164,44 @@
   $('quizBtn').onclick = () => { quiz = !quiz; document.body.classList.toggle('quiz', quiz); $('quizBtn').classList.toggle('on', quiz); };
   $('hideOk').onclick = () => { hideOk = !hideOk; ls.set('docbao.hideOk', hideOk); draw(); };
   draw();
+
+  // ---- lộ trình 1000 từ thông dụng ----
+  const W = window.DOCBAO_1K;
+  const setMode = m => {
+    if (m === 'w1k' && !W) m = 'kanji';
+    $('secKanji').classList.toggle('hidden', m !== 'kanji');
+    $('secW1k').classList.toggle('hidden', m !== 'w1k');
+    document.querySelectorAll('#mode .btn').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+    ls.set('docbao.mode', m);
+  };
+  $('mode').addEventListener('click', e => { const b = e.target.closest('[data-m]'); if (b) setMode(b.dataset.m); });
+  if (!W) { document.querySelector('[data-m="w1k"]').disabled = true; }
+  else {
+    const wl = W.levels[W.levels.length - 1];
+    const wd = i => { const [w, r, m] = W.words[i]; return `<span title="#${i + 1} · ${esc(r)} — ${esc(m)}">${esc(w)}</span>`; };
+    $('wLead').innerHTML = `Trong <b>${fmt(W.scanned)} bài</b> đã quét, đọc <b>${fmt(wl.n)} bài</b> là gặp <b>${fmt(wl.seen)}/${fmt(W.total)} từ thông dụng (${String(wl.pct).replace('.', ',')}%)</b>`
+      + (W.miss.length ? `; còn <b>${W.miss.length} từ</b> không bài nào có — học riêng ở cuối trang.` : ' — đủ cả 1000 từ.');
+    $('wBody').innerHTML = W.levels.map((L, ix) => {
+      const items = W.arts.slice(L.a - 1, L.n).map((a, k) => {
+        const no = L.a + k;
+        return `<li><span class="no">${no}</span><span class="src ${esc(a.s)}">${esc(a.s)}</span>`
+          + `<a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.t || a.u)}</a>`
+          + `<div class="nk wl">+${a.w.length} từ mới: ${a.w.map(wd).join('')}</div>`
+          + (a.kn ? `<div class="vg"><a class="vgl" href="bai.html?n=${a.kn}">📖 Từ vựng &amp; ngữ pháp</a></div>` : '') + `</li>`;
+      }).join('');
+      const head = L.a === 1 ? `Bài 1–${L.n}` : `Thêm bài ${L.a}–${L.n} (bài 1–${L.a - 1} ở các mức trên)`;
+      return `<tr class="row${L.n === 10 || L === wl ? ' hi' : ''}" data-i="${ix}"><td>${fmt(L.n)} bài</td><td>${fmt(L.seen)}</td><td>${String(L.pct).replace('.', ',')}%</td><td>${fmt(L.top)}/300</td></tr>`
+        + `<tr class="list hidden" id="wl${ix}"><td colspan="4"><div class="note" style="margin:8px 14px 0">${head}</div><ul class="arts">${items}</ul></td></tr>`;
+    }).join('');
+    $('wBody').addEventListener('click', e => {
+      const tr = e.target.closest('tr.row'); if (!tr) return;
+      $('wl' + tr.dataset.i).classList.toggle('hidden', !tr.classList.toggle('open'));
+    });
+    $('wMissTitle').textContent = W.miss.length ? `🎯 ${W.miss.length} từ không gặp trong bài nào — học thuộc` : '';
+    $('wGrid').innerHTML = W.miss.map(i => { const [w, r, m] = W.words[i];
+      return `<div class="card wcard"><span class="k">${esc(w)}</span><span class="hv">${esc(r)}</span><span class="m">${esc(m)}</span><span class="j">Hạng ${i + 1}/1000</span></div>`; }).join('');
+  }
+  setMode(new URLSearchParams(location.search).get('mode') || ls.get('docbao.mode', 'kanji'));
 })();
 </script>
 </body>

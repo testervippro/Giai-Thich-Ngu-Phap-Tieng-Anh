@@ -1,0 +1,23 @@
+# Thẻ Hán tự mờ — câu chuyện do Claude DỰ ĐOÁN, cần kiểm tra
+# số thẻ | chữ | âm | nghĩa | câu chuyện dự đoán
+
+0105 | 计 | CỨU |  | Nói (讠) 10 (十) lần ra kế hoạch (计)
+0129 | 雕 | ĐIỀU | điêu khắc | Xung quanh chu vi (周) tượng con chim (隹) cần điêu khắc (雕) lại
+0373 | 敛 | LIỄM, LIỆM | gom lại, thu lại | Tất cả tiền gom lại đều (佥) mang đi đánh (攵) bạc
+0453 | 雹 | BẠC | mưa đá | Mưa (雨) to như bao (包) là mưa đá (雹)
+0542 | 注 | CHÓ | chú ý | Chú ý (注) đừng để nước (氵) bắn vào ông chủ (主)
+0558 | 浩 | HẠO | lớn, nhiều | Đất nước (氵) đầy biển quảng cáo (告) mênh mông (浩)
+0613 | 谊 | NGHỊ | hữu nghị | Nói (讠) chuyện không nghi (宜) ngờ mới là tình hữu nghị (谊)
+0684 | 间 | GIAN, DẢN | thời gian | Cửa (门) ở Nhật (日) là cánh cửa thời gian (间)
+0692 | 见 | 1RI | gặp, thấy | Ở nhà, nhi đồng (儿) chạy đến gặp (见) mẹ
+0700 | 规 | QU" | quy định | Quy định (规) chồng (夫) gặp (见) ai phải báo vợ
+0707 | 祈 | NÍ | cầu nguyện | Thần (礻) gian lận cân (斤) phải cầu nguyện (祈)
+0715 | 晰 | ESLEE | rõ ràng | Cả ngày (日) phân tích (析) rõ ràng (晰) mọi việc
+0721 | 推 | VH. | đẩy | Tay (扌) đẩy (推) con chim (隹) đi
+0729 | 雇 | CÔ | thuê, mướn | Cố thuê (雇) cánh cửa (户) để nhốt con chim (隹)
+0737 | 淮 | THAN | bãi | Nước (氵) sông Hoài (淮) có nhiều chim (隹)
+0745 | 戳 | PRAC | chọc, đâm | Lông (羽) chim (隹) đi qua (戈) chọc (戳) vào người
+0752 | 蕾 | LÔI | nụ hoa | Cỏ (艹) bị sấm sét (雷) đánh vẫn nở nụ hoa (蕾)
+0760 | 站 | TRẠM | trạm, ga | Người đứng (立) chiếm (占) hết chỗ ở trạm (站) tàu điện
+0768 | 钻 | TOÁN | kim cương, khoan, đào sâu | Kim cương (钻) vàng (钅) chiếm (占) ưu thế
+0775 | 居 | LỦ | ở, cư trú | Xác chết (尸) tìm mộ cổ (古) để ở (居)

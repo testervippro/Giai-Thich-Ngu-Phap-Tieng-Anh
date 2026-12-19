@@ -1,0 +1,42 @@
+# Câu chuyện còn (?) — chưa điền được chữ Hán
+# số thẻ | chữ | âm | câu chuyện
+
+0197 | 也 | DÃ | Cỏ 4 (?) Lá (?) cũng (也) là cỏ may mắn
+0297 | 良 | LƯƠNG | Da trắng (白) là 1 (丶) ngom (?) rất tốt (只)
+0466 | 头 | THẾ | Em trai (?) dùng đao (?) cạo râu (到)
+0644 | 握 | VẢỆ | Nấm (缶) trụ (?) em đưa vào nhà (握)
+0656 | 今 | KIM | Người (人) chủ (亻) lớn (?) bây giờ (今) ở đâu
+0703 | 斤 | CÂN | Vác rìu nặng một cân (斤) lên sườn núi (厂) Tê (?) hết cả tay
+0745 | 戳 | PRAC | ờng ong chin (?) ai qua (戈) chạo (戳) vên sguệnh
+0828 | 发 | PHÁT | Phát (发) wifi 4 (?) G lại (又) từ máy chủ (丶)
+0847 | 氏 | THỊ | Đích thị họ (氏) của Em (?) Là (?)...
+0861 | 长 | TRƯỜNG, TRƯỞNG | Dài (长) 1 (一) Kilomet (?)
+1123 | 函 | HÀM | Tính hàm số (函) rồi (了) cãi nhau tung tóe (?) há mồm (工) há miệng
+1496 | 擅 | THIỆN | 1489 Sở trường (擅) của tay (回) đó là ra đầu (才) hôi (?) chơi vào dịp tết Nguyên Đán (旦)
+1586 | 夜 | DẠ | Lần đầu (一) nhìn thấy người (亻) cá (?) vào ban đêm (夜)
+1708 | 祭 | TÊ | Nguyệt (月) cầm cờ (?) để chỉ thị (示) cúng tế (祭)
+1825 | 肃 | TÚC | Nếu nghiêm túc (肃) với 1 mình Em (彐) thì 2 (?) đứa ra kia tám (八) chuyện
+1842 | 片 | PHIẾN | Tớ (上) còn 4 (?) miếng (片) khoai tây chiên
+1843 | 鼎 | ĐÍNH | Cái đỉnh (鼎) có mắt (目) và 4 chân (?)
+1852 | 牙 | NHA | 14 (一丁) tuổi bắt đâu mọc (?) răng (牙) khôn
+1880 | 丐 | GÁI | Dưới (下) nhà có 5 (?) người ăn xin (丐)
+1883 | 瓦 | NGÕA | 12 (?) viên (?) ngói (瓦)
+2059 | 刁 | ĐIÊU | Lớn (?) đâm (?) ra điêu (刁)
+2061 | 习 | TẬP | Bé không chịu học tập (冫) lớn (?) đi cướp nhà băng (习)
+2162 | 业 | NGHIỆP | 28 (?) tuổi mới có 1 (一) nghề nghiệp (业) ổn định
+2166 | 凿 | TẠC | Nghề nghiệp (业) kiếm tiền (?) mà há miệng (二) chờ sung chỉ có đục (凿) khoét
+2187 | 乔 | KIỂU | Yêu (天) quái 2 bờ (?) |) sông cải trang Thúy Kiều (乔)
+2350 | 曲 | KHÚC | Cả ngày (日) hát 2 (?) ca khúc (曲)
+2373 | 海 | QUY | Móc (刀) cát cả ngày (日) Là (?) con rùa (龟)
+2425 | 率 | SUẤT | Hiệu suất (率) làm việc của Huyền (玄) bằng 4 (?) mươi (十) người khác
+2583 | 疑 | NGHI | Nghi ngờ (疑) có thìa (匕) và mũi tên (矢) trên 1 (疋) tấm vải (?)
+2608 | 巨 | CỰ | Tủ (仁) nhỏ (?) biến thành tủ khổng lồ (巨)
+2659 | 么 | MA | Mua iPhone 1 (厶)4(?) làm cái gì (公)
+2809 | 聚 | TỤ | Chọn lẩy (取) người đứng (亻) vững cùng 2 (亻) người bay bay (?) để tụ tập (聚)
+2810 | 骤 | SẬU | Bồng nhiên (?) ngựa (马) tụ tập (聚) rất đông
+2833 | 幸 | HẠNH | Có đất (土) có tiền (?) là hạnh phúc (幸)
+2847 | 世 | THẾ | Cốc nước (女) Lớn (?) nhất thế giới (世)
+2885 | 鼠 | THỬ | Dưới cối (白) thấy 4 hạt gạo (臼) và 3 cái đuôi (?) chuột (鼠)
+2967 | 鹿 | LỘC | Hươu (鹿) chạy từ mái hiên (广) ra hàng rào (?) nhiều hơn (比)
+3061 | 衣 | Y | Chi tiêu hàng đầu (一) của 1 (亻) người (?) là mua quần áo (衣)
+3110 | 丹 | ĐAN, ĐƠN | ở biên giới (冂) đau đầu (?) nên uống 1 viên linh đan (丹)

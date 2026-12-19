@@ -37,6 +37,8 @@ VIDS = B / "videos.tsv"
 BAD = B / "bad.txt"
 OUT = ROOT / "docs/assets/clips"
 SHARDS = 64
+# yt-dlp cạnh python đang chạy (venv cũ 2025.10 trên PATH trả duration = NA → lọc mất hết video)
+YTDLP = str(Path(sys.executable).with_name("yt-dlp")) if Path(sys.executable).with_name("yt-dlp").exists() else "yt-dlp"
 MAX_CLIPS = 10
 SUB_CLIPS = 5           # cụm phụ (dạng khác / cụm trong câu / phần lõi) chỉ để bù
 MIN_DUR, MAX_DUR = 120, 4 * 3600
@@ -84,6 +86,16 @@ CHANNELS = [
     ("CNBC", 250), ("guardiannews", 200), ("YCombinator", 250), ("a16z", 150), ("GaryVee", 150),
     ("ScrumOrg", 200), ("DevelopmentThatPays", 150), ("AgileForHumans", 100), ("ProductSchool", 200),
     ("LennysPodcast", 150), ("theprimeagen", 0), ("TechLead", 100), ("ThePragmaticEngineer", 100),
+    # bù thành ngữ / collocation kiểu Anh còn thiếu: panel show, tin tức, tranh biện, talk Anh–Mỹ
+    ("Taskmaster", 400), ("ThisMorning", 400), ("PiersMorganUncensored", 400), ("Channel4News", 400), ("SkyNews", 400),
+    ("UKParliament", 300), ("OxfordUnion", 400), ("TheRoyalInstitution", 400), ("restishistorypod", 400),
+    ("BigThink", 400), ("theschooloflifetv", 400), ("talksatgoogle", 400), ("TEDx", 400), ("stanfordgsb", 300),
+    ("harvard", 250), ("BBC", 300), ("channel4", 300), ("itv", 200), ("TheOneShow", 100), ("LouisTheroux", 50),
+    ("ConanOBrien", 400), ("CBSMornings", 350), ("PBSNewsHour", 350), ("NPR", 400), ("AmericasTestKitchen", 400),
+    # dạy thành ngữ / cụm từ
+    ("LearnEnglishwithBobtheCanadian", 400), ("linguamarina", 300), ("SpeakEnglishWithTiffani", 400),
+    ("EnglishLikeANative", 400), ("CrownAcademyEnglish", 400), ("EnglishClass101", 300), ("PapaTeachMe", 400),
+    ("SimpleEnglishVideos", 300), ("VOALearningEnglish", 230), ("ETJEnglish", 170),
 ]
 
 
@@ -106,13 +118,13 @@ def norm_words(t):
 def cmd_list(a):
     """--add h1,h2: chỉ lấy các kênh này và THÊM vào videos.tsv (không ghi đè video đã có / video tìm được / bài hát)."""
     B.mkdir(parents=True, exist_ok=True)
-    rows = []
     add = set(a.add.split(",")) if a.add else None
-    for h, n in CHANNELS:
-        if add is not None and h not in add or not n:
-            continue
+    todo = [(h, n) for h, n in dict(CHANNELS).items() if n and (add is None or h in add)]
+
+    def one(hn):                                       # mỗi kênh 1 luồng (chạy song song)
+        h, n = hn
         try:
-            out = subprocess.run(["yt-dlp", "--flat-playlist", "--no-warnings", "--playlist-end", str(n * 2),
+            out = subprocess.run([YTDLP, "--flat-playlist", "--no-warnings", "--playlist-end", str(n * 2),
                                   "--print", "%(id)s\t%(duration)s", f"https://www.youtube.com/@{h}/videos"],
                                  capture_output=True, text=True, timeout=600).stdout
         except subprocess.TimeoutExpired:
@@ -126,8 +138,11 @@ def cmd_list(a):
                 continue
             if MIN_DUR <= d <= MAX_DUR:
                 got.append((vid, h, int(d)))
-        rows += got[:n]
         print(f"{h}: {len(got[:n])}", flush=True)
+        return got[:n]
+
+    with ThreadPoolExecutor(a.jobs) as ex:
+        rows = [r for got in ex.map(one, todo) for r in got]
     if add is not None:
         have = {l.split("\t")[0] for l in VIDS.read_text().splitlines() if l.strip()}
         rows = [r for r in rows if r[0] not in have]
@@ -202,7 +217,7 @@ def cmd_search(a):
 
     def one(q):
         try:
-            out = subprocess.run(["yt-dlp", "--flat-playlist", "--no-warnings", "--print", "%(id)s\t%(channel)s\t%(duration)s",
+            out = subprocess.run([YTDLP, "--flat-playlist", "--no-warnings", "--print", "%(id)s\t%(channel)s\t%(duration)s",
                                   f'ytsearch{a.n}:"{q}"'], capture_output=True, text=True, timeout=120).stdout
         except subprocess.TimeoutExpired:
             out = ""
@@ -447,7 +462,7 @@ def shard(q):
 def main():
     ap = argparse.ArgumentParser()
     sp = ap.add_subparsers(dest="cmd", required=True)
-    sp.add_parser("list").add_argument("--add", default="")
+    l = sp.add_parser("list"); l.add_argument("--add", default=""); l.add_argument("--jobs", type=int, default=12)
     f = sp.add_parser("fetch"); f.add_argument("--jobs", type=int, default=4); f.add_argument("--sleep", type=float, default=1.0)
     sp.add_parser("index").add_argument("--jobs", type=int, default=0)
     sp.add_parser("songs")

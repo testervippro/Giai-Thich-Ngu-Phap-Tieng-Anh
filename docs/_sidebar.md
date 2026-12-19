@@ -3,6 +3,7 @@
 - [🗂️ Mục lục đầy đủ ngữ pháp (26 chương)](muc-luc-ngu-phap.md)
 - [📐 Bảng công thức ngữ pháp (503 công thức)](cong-thuc-ngu-phap.md)
 - [📚 Ngữ pháp tổng hợp — 1 file (mục lục + 503 công thức đánh số)](Ng%E1%BB%AF%20Ph%C3%A1p%20T%E1%BB%95ng%20H%E1%BB%A3p.md)
+- [🔁 372 động từ bất quy tắc (theo nhóm)](dong-tu-bat-quy-tac.md)
 
 # 📘 Ngữ pháp tiếng Anh
 
@@ -19,8 +20,8 @@
   - [Động từ nguyên mẫu và danh động từ](%C4%90%E1%BB%99ng%20T%E1%BB%AB%20Nguy%C3%AAn%20M%E1%BA%ABu%20V%C3%A0%20Danh%20%C4%90%E1%BB%99ng%20T%E1%BB%AB.md)
   - [🧠 Phân biệt V-ing và tính từ -ing/-ed](phan-biet-v-ing-va-tinh-tu-ing.md)
   - [Giới từ](Gi%E1%BB%9Bi%20T%E1%BB%AB.md)
-  - [Liên từ](Li%C3%AAn%20T%E1%BB%AB.md)
   - [🧭 Giới từ dễ nhầm: cùng chữ, khác nghĩa (at/in the hospital…)](phan-biet-gioi-tu-de-nham.md)
+  - [Liên từ](Li%C3%AAn%20T%E1%BB%AB.md)
   - [Mạo từ](M%E1%BA%A1o%20T%E1%BB%AB.md)
   - [Lượng từ](L%C6%B0%E1%BB%A3ng%20T%E1%BB%AB.md)
 - [Chương 2: Các thì](TENSES.md)
@@ -32,6 +33,7 @@
 - **❌ Lỗi sai thường gặp**
   - [📕 Collins Common Errors in English (lỗi của người học, ✅/❌ theo từ loại)](collins-common-errors.md)
   - [❌ 100 Tragically Common Mistakes (100 lỗi kinh điển, có câu sửa)](100-tragically-common-mistakes.md)
+  - [⚖️ Phân biệt từ & cấu trúc dễ nhầm (680+ cặp)](phan-biet-tu-de-nham.md)
 - **📐 Dạng bảng (tra nhanh)**
   - [Danh từ](Danh%20T%E1%BB%AB%20%28B%E1%BA%A3ng%29.md)
   - [Đại từ](%C4%90%E1%BA%A1i%20T%E1%BB%AB%20%28B%E1%BA%A3ng%29.md)
@@ -87,6 +89,8 @@
 - **Word families**
   - [Word families & đồng nghĩa (5000 từ)](WordFamilies.md)
   - [🔧 Word Families 5000 (tra cứu tương tác)](tools/word-families-5000.html)
+- **Giới từ & dạng động từ**
+  - [🧩 Top 5 collocations + giới từ đi kèm + to V / V-ing — Oxford 3000/5000](tools/gioi-tu-di-kem-5000.html)
   - [🔧 10.000 từ vựng theo chủ đề](tools/word-families-by-topic.html)
   - [🎮 Game 3D: 8.949 từ DK Illustrated Dictionary](tools/vocab-3d-game.html)
 
@@ -109,11 +113,11 @@
   - [Part 7 — Pattern đáp án đúng](toeic-part7-answer-patterns.md)
   - [Part 7 — Phân tích từng câu (phụ lục)](toeic-part7-per-question-analysis.md)
   - [📖 Luyện đọc — chọn bộ đề (ETS 2026 · Collection 2 Target 900+)](toeic-reading-practice.md)
+  - [📝 TOEIC LR Collection 2 — làm đề (Test 1–10, Part 5–7)](toeic-collection2-reading.md)
   - [Đáp án & giải thích (10 test)](toeic-ets-2026-reading-solutions.md)
 - **🗺️ Bản đồ ngữ pháp ETS (3.645 câu)**
   - [Tổng quan — map vào 19 chương](ets-ngu-phap-ban-do.md)
   - [Test 1](ets-ngu-phap-test-01.md)
-  - [📝 TOEIC LR Collection 2 — làm đề (Test 1–10, Part 5–7)](toeic-collection2-reading.md)
   - [Test 2](ets-ngu-phap-test-02.md)
   - [Test 3](ets-ngu-phap-test-03.md)
   - [Test 4](ets-ngu-phap-test-04.md)
