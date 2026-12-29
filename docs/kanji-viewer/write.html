@@ -226,7 +226,7 @@
     <div id="aWrap">
       <div class="astage"><canvas id="aCv" width="800" height="240" aria-label="Hoạt hình câu chuyện Kanji"></canvas></div>
       <div class="aprog"><i id="aBar"></i></div>
-      <div class="astat"><span id="aWhere"></span><span id="aLoop"></span></div>
+      <div class="astat"><span><span id="aWhere"></span> <b id="aPos" title="Vị trí trong bộ chữ đang chọn" style="margin-left:.6em"></b></span><span id="aLoop"></span></div>
     </div>
     <div class="tools" style="margin-top:8px">
       <button class="btn" id="aPrev" title="Chữ trước">⏮ Trước</button>
@@ -903,6 +903,7 @@
     else $('kImg').removeAttribute('src');
     [list[i+1], list[i-1]].forEach(y => { if (y && y.img){ const im = new Image(); im.src = y.img; } });
     $('pos').textContent = `${i + 1} / ${list.length}`;
+    $('aPos').textContent = `${i + 1}/${list.length}`;   // cạnh số thẻ, dưới khung chuyển động
     if (st.lite) renderLite();
     showWords(x.k);
     crossZh(x);
